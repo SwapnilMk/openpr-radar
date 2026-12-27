@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-27T22:29:45.975Z_
+_Last updated: 2026-12-27T22:30:42.373Z_
 
 ## Repo Mergeability Scores
 
@@ -74,12 +74,17 @@ _Last updated: 2026-12-27T22:29:45.975Z_
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | **LOW** | 20/100 | 0/1 | 0% | n/a | Open to external PRs |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | **LOW** | 20/100 | 0/1 | 0% | n/a | Open to external PRs |
 
+## Your Recent Pull Requests
+
+| PR | State | Review | Comments |
+| :--- | :--- | :--- | ---: |
+| [TanStack/table#6752: fix(table-core): return empty array from getPageOptions for non-finite pageCount](https://github.com/TanStack/table/pull/6752) | OPEN | PENDING | 3 |
+
 ## Latest Unclaimed Issues (0 Open PRs)
 
 | Score | Issue | Labels | Confirmed | Repro |
 | ---: | :--- | :--- | :--- | :--- |
 | 100/100 | [thedotmack/claude-mem#6908: Windows: worker stuck on "Service initializing" — setup page can't save, hooks report worker unreachable](https://github.com/thedotmack/claude-mem/issues/6908) | bug, onboarding | Yes | Yes |
-| 100/100 | [vitejs/vite#24527: Concurrent dynamic imports over a diamond chunk graph hit WebKit bug 258540 on Safari <= 16.6](https://github.com/vitejs/vite/issues/24527) | bug: upstream, p3-minor-bug | Yes | Yes |
 | 100/100 | [cheaper-inference/OmniRoute#24118: fix(): Previously saved provider authentications and API keys intermittently disappear after restarting OmniRoute](https://github.com/cheaper-inference/OmniRoute/issues/24118) | bug | Yes | Yes |
 | 100/100 | [cheaper-inference/OmniRoute#24117: fix(): ChatGPT OAuth sign-in flow does not open or work](https://github.com/cheaper-inference/OmniRoute/issues/24117) | bug | Yes | Yes |
 | 85/100 | [TanStack/form#2462: [v2] Error: has circular dependencies in this project](https://github.com/TanStack/form/issues/2462) | type: bug, v2, scope: react, scope: preact, area: runtime | No | Yes |
@@ -103,3 +108,4 @@ _Last updated: 2026-12-27T22:29:45.975Z_
 | 85/100 | [mui/base-ui#6701: [combobox] Escape during an IME composition clears the selected value when the list is closed](https://github.com/mui/base-ui/issues/6701) | type: bug, has workaround | No | Yes |
 | 85/100 | [mui/base-ui#6699: [dialog] Focus is not returned to the trigger in a closed shadow root since 1.10.0](https://github.com/mui/base-ui/issues/6699) | type: bug, has workaround | No | Yes |
 | 85/100 | [mui/base-ui#6635: [dialog] A modal dialog reopened during its exit transition stays aria-hidden while another modal dialog is open](https://github.com/mui/base-ui/issues/6635) | type: bug | No | Yes |
+| 85/100 | [mui/base-ui#6585: [alert dialog] Clicking the backdrop moves focus to the body while the dialog stays open](https://github.com/mui/base-ui/issues/6585) | type: bug, has workaround | No | Yes |
