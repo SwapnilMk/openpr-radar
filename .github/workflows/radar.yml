@@ -1,0 +1,48 @@
+name: OpenPR Radar
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Run OpenPR Radar (discover + analyze daily, watch every 15m)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          HOUR=$(date -u +%H)
+          MIN=$(date -u +%M)
+          if [ "$HOUR" = "00" ] && [ "$MIN" -lt "15" ]; then
+            node dist/src/index.js --discover --analyze --watch --track-prs
+          else
+            node dist/src/index.js --watch --track-prs
+          fi
+
+      - name: Commit updated state, dashboard, and contributions export
+        run: |
+          git config user.name "openpr-radar[bot]"
+          git config user.email "openpr-radar@users.noreply.github.com"
+          git add state/seen.json state/contributions.json state/contributions.md watchlist.json DASHBOARD.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update openpr-radar state and dashboard"
+            git push
+          fi

@@ -1,0 +1,12 @@
+[
+  {
+    "repo": "TanStack/table",
+    "number": 6752,
+    "title": "fix(table-core): return empty array from getPageOptions for non-finite pageCount",
+    "url": "https://github.com/TanStack/table/pull/6752",
+    "state": "OPEN",
+    "reviewDecision": null,
+    "commentsCount": 3,
+    "updatedAt": "2026-12-27T21:25:04Z"
+  }
+]
