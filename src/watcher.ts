@@ -167,7 +167,8 @@ export async function fetchUnclaimedIssuesBatched(
       if (!node) return;
 
       const openPrIssueRefs = new Set<number>();
-      for (const pr of node.pullRequests.nodes) {
+      for (const pr of node.pullRequests?.nodes ?? []) {
+        if (!pr) continue;
         for (const num of extractReferencedIssueNumbers(
           `${pr.title} ${pr.headRefName}`,
         )) {
@@ -175,14 +176,15 @@ export async function fetchUnclaimedIssuesBatched(
         }
       }
 
-      for (const issue of node.issues.nodes) {
-        const openLinkedPrs = issue.timelineItems.nodes.filter(
+      for (const issue of node.issues?.nodes ?? []) {
+        if (!issue) continue;
+        const openLinkedPrs = (issue.timelineItems?.nodes ?? []).filter(
           (item) =>
-            item.source?.__typename === "PullRequest" &&
+            item?.source?.__typename === "PullRequest" &&
             item.source.state === "OPEN",
         ).length;
 
-        const assigneesCount = issue.assignees.totalCount;
+        const assigneesCount = issue.assignees?.totalCount ?? 0;
         if (
           openLinkedPrs > 0 ||
           assigneesCount > 0 ||
@@ -191,11 +193,12 @@ export async function fetchUnclaimedIssuesBatched(
           continue;
         }
 
-        const labels = issue.labels.nodes.map((l) => l.name);
-        const hasClaimComment = issue.comments.nodes.some((c) =>
+        const labels = (issue.labels?.nodes ?? []).filter(Boolean).map((l) => l.name);
+        const commentNodes = (issue.comments?.nodes ?? []).filter(Boolean);
+        const hasClaimComment = commentNodes.some((c) =>
           CLAIM_COMMENT_PATTERN.test(c.body),
         );
-        const maintainerConfirmed = issue.comments.nodes.some((c) =>
+        const maintainerConfirmed = commentNodes.some((c) =>
           MAINTAINER_ASSOCIATIONS.has(c.authorAssociation),
         );
 

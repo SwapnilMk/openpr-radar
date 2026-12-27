@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-27T22:19:28.507Z_
+_Last updated: 2026-12-27T22:29:45.975Z_
 
 ## Repo Mergeability Scores
 
@@ -73,3 +73,33 @@ _Last updated: 2026-12-27T22:19:28.507Z_
 | [emilkowalski/vaul](https://github.com/emilkowalski/vaul) | **LOW** | 20/100 | 0/0 | 0% | n/a | Open to external PRs |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | **LOW** | 20/100 | 0/1 | 0% | n/a | Open to external PRs |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | **LOW** | 20/100 | 0/1 | 0% | n/a | Open to external PRs |
+
+## Latest Unclaimed Issues (0 Open PRs)
+
+| Score | Issue | Labels | Confirmed | Repro |
+| ---: | :--- | :--- | :--- | :--- |
+| 100/100 | [thedotmack/claude-mem#6908: Windows: worker stuck on "Service initializing" — setup page can't save, hooks report worker unreachable](https://github.com/thedotmack/claude-mem/issues/6908) | bug, onboarding | Yes | Yes |
+| 100/100 | [vitejs/vite#24527: Concurrent dynamic imports over a diamond chunk graph hit WebKit bug 258540 on Safari <= 16.6](https://github.com/vitejs/vite/issues/24527) | bug: upstream, p3-minor-bug | Yes | Yes |
+| 100/100 | [cheaper-inference/OmniRoute#24118: fix(): Previously saved provider authentications and API keys intermittently disappear after restarting OmniRoute](https://github.com/cheaper-inference/OmniRoute/issues/24118) | bug | Yes | Yes |
+| 100/100 | [cheaper-inference/OmniRoute#24117: fix(): ChatGPT OAuth sign-in flow does not open or work](https://github.com/cheaper-inference/OmniRoute/issues/24117) | bug | Yes | Yes |
+| 85/100 | [TanStack/form#2462: [v2] Error: has circular dependencies in this project](https://github.com/TanStack/form/issues/2462) | type: bug, v2, scope: react, scope: preact, area: runtime | No | Yes |
+| 85/100 | [hoppscotch/hoppscotch#6961: [bug]: CLI signs requests without the Parameters tab entries (AWS Signature, Digest, HAWK)](https://github.com/hoppscotch/hoppscotch/issues/6961) | bug, need testing | No | Yes |
+| 85/100 | [hoppscotch/hoppscotch#6956: [bug]: predefined variable tooltip shows on every second hover only](https://github.com/hoppscotch/hoppscotch/issues/6956) | bug, need testing | No | Yes |
+| 85/100 | [hoppscotch/hoppscotch#6942: [bug]: OpenAPI import leaves JSON string request bodies unquoted](https://github.com/hoppscotch/hoppscotch/issues/6942) | bug, need testing | No | Yes |
+| 85/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18527: [Bug]: Draft order screens in the admin are not translated](https://github.com/medusajs/medusa/issues/18527) | type: bug, status: needs triaging, version: 2.0, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18259: [Bug]: Skipping a `when` branch reverses the compensation order of two dependent steps](https://github.com/medusajs/medusa/issues/18259) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18258: [Bug]: An interrupted draft conversion can leave a captured payment on a draft with no reservation](https://github.com/medusajs/medusa/issues/18258) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18247: [Bug]: Redis workflow engine checkpoint inconsistency breaks resume-by-transactionId after SIGKILL](https://github.com/medusajs/medusa/issues/18247) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18200: [Bug]: Nested parent_category.parent_category loads only one level since the BALANCED load strategy](https://github.com/medusajs/medusa/issues/18200) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18171: `@medusajs/test-utils` requires `--experimental-vm-modules`, which makes Jest heap grow ~100 MB per integration test file](https://github.com/medusajs/medusa/issues/18171) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#18161: [Bug]: Repeated variant image adds create duplicate link rows, and getVariantImages loads a full variant per link row (heap OOM)](https://github.com/medusajs/medusa/issues/18161) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#17970: Promotions (2.22.7): computeActions returns [] for an active standard promotion — store promotions route silently attaches nothing](https://github.com/medusajs/medusa/issues/17970) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#17948: [Bug]: compensatePaymentIfNeededStep refunds the captured payment, then re-creates the payment session with the old session `data` (fails on Stripe) and logs "Error was thrown trying to refund payment … [object Object]" although the refund succeeded](https://github.com/medusajs/medusa/issues/17948) | type: bug, requires-team | No | Yes |
+| 85/100 | [mui/base-ui#6701: [combobox] Escape during an IME composition clears the selected value when the list is closed](https://github.com/mui/base-ui/issues/6701) | type: bug, has workaround | No | Yes |
+| 85/100 | [mui/base-ui#6699: [dialog] Focus is not returned to the trigger in a closed shadow root since 1.10.0](https://github.com/mui/base-ui/issues/6699) | type: bug, has workaround | No | Yes |
+| 85/100 | [mui/base-ui#6635: [dialog] A modal dialog reopened during its exit transition stays aria-hidden while another modal dialog is open](https://github.com/mui/base-ui/issues/6635) | type: bug | No | Yes |
