@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-27T22:30:42.373Z_
+_Last updated: 2026-12-28T02:16:14.517Z_
 
 ## Repo Mergeability Scores
 
@@ -85,9 +85,8 @@ _Last updated: 2026-12-27T22:30:42.373Z_
 | Score | Issue | Labels | Confirmed | Repro |
 | ---: | :--- | :--- | :--- | :--- |
 | 100/100 | [thedotmack/claude-mem#6908: Windows: worker stuck on "Service initializing" — setup page can't save, hooks report worker unreachable](https://github.com/thedotmack/claude-mem/issues/6908) | bug, onboarding | Yes | Yes |
-| 100/100 | [cheaper-inference/OmniRoute#24118: fix(): Previously saved provider authentications and API keys intermittently disappear after restarting OmniRoute](https://github.com/cheaper-inference/OmniRoute/issues/24118) | bug | Yes | Yes |
-| 100/100 | [cheaper-inference/OmniRoute#24117: fix(): ChatGPT OAuth sign-in flow does not open or work](https://github.com/cheaper-inference/OmniRoute/issues/24117) | bug | Yes | Yes |
 | 85/100 | [TanStack/form#2462: [v2] Error: has circular dependencies in this project](https://github.com/TanStack/form/issues/2462) | type: bug, v2, scope: react, scope: preact, area: runtime | No | Yes |
+| 85/100 | [hoppscotch/hoppscotch#6971: [bug]: A team can end up with no owner when two owners leave together](https://github.com/hoppscotch/hoppscotch/issues/6971) | bug, need testing | No | Yes |
 | 85/100 | [hoppscotch/hoppscotch#6961: [bug]: CLI signs requests without the Parameters tab entries (AWS Signature, Digest, HAWK)](https://github.com/hoppscotch/hoppscotch/issues/6961) | bug, need testing | No | Yes |
 | 85/100 | [hoppscotch/hoppscotch#6956: [bug]: predefined variable tooltip shows on every second hover only](https://github.com/hoppscotch/hoppscotch/issues/6956) | bug, need testing | No | Yes |
 | 85/100 | [hoppscotch/hoppscotch#6942: [bug]: OpenAPI import leaves JSON string request bodies unquoted](https://github.com/hoppscotch/hoppscotch/issues/6942) | bug, need testing | No | Yes |
@@ -109,3 +108,4 @@ _Last updated: 2026-12-27T22:30:42.373Z_
 | 85/100 | [mui/base-ui#6699: [dialog] Focus is not returned to the trigger in a closed shadow root since 1.10.0](https://github.com/mui/base-ui/issues/6699) | type: bug, has workaround | No | Yes |
 | 85/100 | [mui/base-ui#6635: [dialog] A modal dialog reopened during its exit transition stays aria-hidden while another modal dialog is open](https://github.com/mui/base-ui/issues/6635) | type: bug | No | Yes |
 | 85/100 | [mui/base-ui#6585: [alert dialog] Clicking the backdrop moves focus to the body while the dialog stays open](https://github.com/mui/base-ui/issues/6585) | type: bug, has workaround | No | Yes |
+| 85/100 | [mui/base-ui#6564: [menu] When an item unmounts the trigger, focus moves away from the element the item focused](https://github.com/mui/base-ui/issues/6564) | type: bug, has workaround | No | Yes |
