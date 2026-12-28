@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-28T10:02:25.778Z_
+_Last updated: 2026-12-28T20:48:11.472Z_
 
 ## Repo Mergeability Scores
 
@@ -78,6 +78,7 @@ _Last updated: 2026-12-28T10:02:25.778Z_
 
 | PR | State | Review | Comments |
 | :--- | :--- | :--- | ---: |
+| [openclaw/openclaw#234707: fix: pass direct Telegram DM origin to before_prompt_build hooks](https://github.com/openclaw/openclaw/pull/234707) | OPEN | PENDING | 3 |
 | [TanStack/table#6752: fix(table-core): return empty array from getPageOptions for non-finite pageCount](https://github.com/TanStack/table/pull/6752) | OPEN | PENDING | 3 |
 
 ## Latest Unclaimed Issues (0 Open PRs)
@@ -94,7 +95,6 @@ _Last updated: 2026-12-28T10:02:25.778Z_
 | 85/100 | [hoppscotch/hoppscotch#6956: [bug]: predefined variable tooltip shows on every second hover only](https://github.com/hoppscotch/hoppscotch/issues/6956) | bug, need testing | No | Yes |
 | 85/100 | [hoppscotch/hoppscotch#6942: [bug]: OpenAPI import leaves JSON string request bodies unquoted](https://github.com/hoppscotch/hoppscotch/issues/6942) | bug, need testing | No | Yes |
 | 85/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18527: [Bug]: Draft order screens in the admin are not translated](https://github.com/medusajs/medusa/issues/18527) | type: bug, status: needs triaging, version: 2.0, requires-team | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | No | Yes |
 | 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | No | Yes |
 | 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | No | Yes |
@@ -104,8 +104,9 @@ _Last updated: 2026-12-28T10:02:25.778Z_
 | 85/100 | [medusajs/medusa#18247: [Bug]: Redis workflow engine checkpoint inconsistency breaks resume-by-transactionId after SIGKILL](https://github.com/medusajs/medusa/issues/18247) | type: bug, requires-team | No | Yes |
 | 85/100 | [medusajs/medusa#18200: [Bug]: Nested parent_category.parent_category loads only one level since the BALANCED load strategy](https://github.com/medusajs/medusa/issues/18200) | type: bug, requires-team | No | Yes |
 | 85/100 | [medusajs/medusa#18171: `@medusajs/test-utils` requires `--experimental-vm-modules`, which makes Jest heap grow ~100 MB per integration test file](https://github.com/medusajs/medusa/issues/18171) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18161: [Bug]: Repeated variant image adds create duplicate link rows, and getVariantImages loads a full variant per link row (heap OOM)](https://github.com/medusajs/medusa/issues/18161) | type: bug, requires-team | No | Yes |
 | 85/100 | [medusajs/medusa#17970: Promotions (2.22.7): computeActions returns [] for an active standard promotion — store promotions route silently attaches nothing](https://github.com/medusajs/medusa/issues/17970) | type: bug, requires-team | No | Yes |
 | 85/100 | [medusajs/medusa#17948: [Bug]: compensatePaymentIfNeededStep refunds the captured payment, then re-creates the payment session with the old session `data` (fails on Stripe) and logs "Error was thrown trying to refund payment … [object Object]" although the refund succeeded](https://github.com/medusajs/medusa/issues/17948) | type: bug, requires-team | No | Yes |
-| 85/100 | [mui/base-ui#6635: [dialog] A modal dialog reopened during its exit transition stays aria-hidden while another modal dialog is open](https://github.com/mui/base-ui/issues/6635) | type: bug | No | Yes |
-| 85/100 | [mui/base-ui#6585: [alert dialog] Clicking the backdrop moves focus to the body while the dialog stays open](https://github.com/mui/base-ui/issues/6585) | type: bug, has workaround | No | Yes |
+| 85/100 | [medusajs/medusa#17878: [Bug]: Unassigning a product option is rolled back without the variants' option values](https://github.com/medusajs/medusa/issues/17878) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#17865: Concurrent payment recovery can delete a valid provider customer](https://github.com/medusajs/medusa/issues/17865) | type: bug, requires-team | No | Yes |
+| 85/100 | [medusajs/medusa#17840: [Bug]: Marco como enviado y cancelado uno envio y da error 500 cuando los articulos no tienen inventory_item_id](https://github.com/medusajs/medusa/issues/17840) | type: bug, status: needs triaging, version: 2.0, requires-team | No | Yes |
+| 85/100 | [mui/base-ui#6719: [tabs] No-op scrollTo on mount cancels WebKit's scroll to the focused element](https://github.com/mui/base-ui/issues/6719) | type: bug, has workaround | No | Yes |

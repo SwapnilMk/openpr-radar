@@ -1,5 +1,15 @@
 [
   {
+    "repo": "openclaw/openclaw",
+    "number": 234707,
+    "title": "fix: pass direct Telegram DM origin to before_prompt_build hooks",
+    "url": "https://github.com/openclaw/openclaw/pull/234707",
+    "state": "OPEN",
+    "reviewDecision": null,
+    "commentsCount": 3,
+    "updatedAt": "2026-12-28T16:42:53Z"
+  },
+  {
     "repo": "TanStack/table",
     "number": 6752,
     "title": "fix(table-core): return empty array from getPageOptions for non-finite pageCount",
@@ -7,6 +17,6 @@
     "state": "OPEN",
     "reviewDecision": null,
     "commentsCount": 3,
-    "updatedAt": "2026-12-27T21:25:04Z"
+    "updatedAt": "2026-12-28T10:08:36Z"
   }
 ]
