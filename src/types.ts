@@ -9,6 +9,7 @@ export interface WatchlistConfig {
   keywords: string[];
   minRepoScore: number;
   discover?: DiscoverConfig;
+  pinnedRepos?: string[];
   repos: string[];
 }
 
@@ -17,6 +18,7 @@ export interface PullRequestSummary {
   merged: boolean;
   createdAt: string;
   mergedAt: string | null;
+  closedAt?: string | null;
   authorAssociation: string;
   isBot: boolean;
 }
@@ -61,6 +63,54 @@ export interface TrackedPrStatus {
   reviewDecision: string | null;
   commentsCount: number;
   updatedAt: string;
+  createdAt?: string;
+  mergedAt?: string | null;
+  closingIssueNumbers?: number[];
+}
+
+export interface IssueFeatureSnapshot {
+  repo: string;
+  number: number;
+  labels: string[];
+  maintainerConfirmed: boolean;
+  hasReproHints: boolean;
+  keywordMatches: string[];
+  commentsCount: number;
+  hasClaimComment: boolean;
+  alertedAt: string;
+}
+
+export interface LearnedWeights {
+  base: number;
+  bugLabel: number;
+  goodFirstIssue: number;
+  maintainerConfirmed: number;
+  reproHints: number;
+  keywordPerMatch: number;
+  freshIssue: number;
+  highCommentsPenalty: number;
+  claimCommentPenalty: number;
+}
+
+export interface RepoOutcomeStats {
+  merged: number;
+  closed: number;
+}
+
+export interface RadarHealthStats {
+  totalAlerted: number;
+  totalMergedPrs: number;
+  totalClosedPrs: number;
+  attributedOutcomes: number;
+  lastLearnedAt: string;
+}
+
+export interface LearnerState {
+  version: number;
+  weights: LearnedWeights;
+  repoOutcomes: Record<string, RepoOutcomeStats>;
+  processedPrOutcomes: Record<string, "MERGED" | "CLOSED">;
+  health: RadarHealthStats;
 }
 
 export interface SeenState {
@@ -68,4 +118,6 @@ export interface SeenState {
   trackedPrSignatures: Record<string, string>;
   lastRunAt: string;
   repoAnalyses: Record<string, RepoAnalysis>;
+  issueSnapshots?: Record<string, IssueFeatureSnapshot>;
+  consecutiveLowRepoRuns?: Record<string, number>;
 }

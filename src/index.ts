@@ -1,25 +1,43 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { analyzeReposBatched, discoverRepos } from "./analyzer.js";
-import { prepareIssueBranch } from "./claim.js";
+import {
+  fetchIssueBrief,
+  parseIssueRef,
+  prepareIssueBranch,
+} from "./claim.js";
 import {
   buildContributionsMarkdown,
   buildDashboardMarkdown,
 } from "./dashboard.js";
-import { sendDigestNotification } from "./notify.js";
+import {
+  createInitialLearnerState,
+  evaluateWatchlistPruning,
+  getRepoPersonalAdjustment,
+  normalizeLearnerState,
+  updateLearnerFromPrs,
+} from "./learner.js";
+import { formatDigestMessage, sendDigestNotification } from "./notify.js";
 import type {
   IssueCandidate,
+  IssueFeatureSnapshot,
+  LearnerState,
   RepoAnalysis,
   SeenState,
   TrackedPrStatus,
   WatchlistConfig,
 } from "./types.js";
-import { fetchUnclaimedIssuesBatched, fetchUserTrackedPrs } from "./watcher.js";
+import {
+  fetchUnclaimedIssuesBatched,
+  fetchUserTrackedPrs,
+  getPrActionNeeded,
+} from "./watcher.js";
 
 const ROOT = process.cwd();
 const WATCHLIST_PATH = resolve(ROOT, "watchlist.json");
 const STATE_DIR = resolve(ROOT, "state");
 const SEEN_PATH = resolve(STATE_DIR, "seen.json");
+const WEIGHTS_PATH = resolve(STATE_DIR, "weights.json");
 const DASHBOARD_PATH = resolve(ROOT, "DASHBOARD.md");
 
 function loadDotEnvIfPresent(): void {
@@ -48,6 +66,8 @@ function loadState(): SeenState {
       trackedPrSignatures: {},
       lastRunAt: "",
       repoAnalyses: {},
+      issueSnapshots: {},
+      consecutiveLowRepoRuns: {},
     };
   }
   const parsed = JSON.parse(readFileSync(SEEN_PATH, "utf8")) as Partial<SeenState>;
@@ -56,12 +76,29 @@ function loadState(): SeenState {
     trackedPrSignatures: parsed.trackedPrSignatures ?? {},
     lastRunAt: parsed.lastRunAt ?? "",
     repoAnalyses: parsed.repoAnalyses ?? {},
+    issueSnapshots: parsed.issueSnapshots ?? {},
+    consecutiveLowRepoRuns: parsed.consecutiveLowRepoRuns ?? {},
   };
 }
 
 function saveState(state: SeenState): void {
   mkdirSync(STATE_DIR, { recursive: true });
   writeFileSync(SEEN_PATH, JSON.stringify(state, null, 2) + "\n", "utf8");
+}
+
+function loadLearnerState(): LearnerState {
+  if (!existsSync(WEIGHTS_PATH)) {
+    return createInitialLearnerState();
+  }
+  const parsed = JSON.parse(
+    readFileSync(WEIGHTS_PATH, "utf8"),
+  ) as Partial<LearnerState>;
+  return normalizeLearnerState(parsed);
+}
+
+function saveLearnerState(learner: LearnerState): void {
+  mkdirSync(STATE_DIR, { recursive: true });
+  writeFileSync(WEIGHTS_PATH, JSON.stringify(learner, null, 2) + "\n", "utf8");
 }
 
 export function isCreatedWithinHours(
@@ -98,6 +135,25 @@ async function main(): Promise<void> {
     if (testCommands.length > 0) {
       console.log(`Verify:  ${testCommands.join(" | ")}`);
     }
+    const tokenForBrief = process.env.GITHUB_TOKEN?.trim();
+    if (tokenForBrief) {
+      try {
+        const { owner, name, number } = parseIssueRef(issueRef);
+        const brief = await fetchIssueBrief(owner, name, number, tokenForBrief);
+        if (brief) {
+          console.log(`\nIssue:   ${brief.title} (${brief.url})`);
+          if (brief.labels.length > 0) {
+            console.log(`Labels:  ${brief.labels.join(", ")}`);
+          }
+          const preview = brief.body.trim().slice(0, 600);
+          if (preview) {
+            console.log(`\n${preview}${brief.body.length > 600 ? "\n..." : ""}`);
+          }
+        }
+      } catch {
+        // non-fatal if brief fetch fails
+      }
+    }
     return;
   }
 
@@ -118,12 +174,15 @@ async function main(): Promise<void> {
   const runWatch = args.has("--watch") || !hasExplicit;
   const runTrackPrs = args.has("--track-prs") || !hasExplicit;
   const seedOnly = args.has("--seed");
+  const dryRun = args.has("--dry-run");
 
   const watchlist = JSON.parse(
     readFileSync(WATCHLIST_PATH, "utf8"),
   ) as WatchlistConfig;
   const state = loadState();
+  const learner = loadLearnerState();
   const isFirstRun = state.seenIssueKeys.length === 0;
+  let prunedRepos: Array<{ repo: string; reason: string }> = [];
 
   if (runDiscover && watchlist.discover) {
     console.log(`\nDiscovering active repos: "${watchlist.discover.query}"...`);
@@ -131,9 +190,14 @@ async function main(): Promise<void> {
       watchlist.discover.query,
       watchlist.discover.maxRepos,
       token,
+      watchlist.keywords,
     );
     const existingSet = new Set(watchlist.repos);
-    const candidates = discovered.filter((r) => !existingSet.has(r));
+    const candidates = discovered.filter((r) => {
+      if (existingSet.has(r)) return false;
+      const cached = state.repoAnalyses[r];
+      return !cached || cached.externalPrsAllowed;
+    });
     if (candidates.length > 0) {
       const analyses = await analyzeReposBatched(candidates, token);
       for (const a of analyses) {
@@ -147,11 +211,13 @@ async function main(): Promise<void> {
           console.log(`+ Added ${a.repo} (${a.score}/100 ${a.verdict})`);
         }
       }
-      writeFileSync(
-        WATCHLIST_PATH,
-        JSON.stringify(watchlist, null, 2) + "\n",
-        "utf8",
-      );
+      if (!dryRun) {
+        writeFileSync(
+          WATCHLIST_PATH,
+          JSON.stringify(watchlist, null, 2) + "\n",
+          "utf8",
+        );
+      }
     }
   }
 
@@ -172,6 +238,27 @@ async function main(): Promise<void> {
         `[${r.verdict.padEnd(7)}] ${String(r.score).padStart(3)}/100 | ${r.repo.padEnd(26)} | 14d ext merged: ${r.externalMerged14d}/${r.externalClosed14d} (${rate}) | median: ${median}${note}`,
       );
     }
+
+    const pruning = evaluateWatchlistPruning({
+      watchlist,
+      analyses: state.repoAnalyses,
+      consecutiveLowRuns: state.consecutiveLowRepoRuns ?? {},
+    });
+    state.consecutiveLowRepoRuns = pruning.consecutiveLowRuns;
+    prunedRepos = pruning.prunedRepos;
+    if (prunedRepos.length > 0) {
+      watchlist.repos = pruning.keptRepos;
+      for (const p of prunedRepos) {
+        console.log(`- Pruned ${p.repo} (${p.reason})`);
+      }
+      if (!dryRun) {
+        writeFileSync(
+          WATCHLIST_PATH,
+          JSON.stringify(watchlist, null, 2) + "\n",
+          "utf8",
+        );
+      }
+    }
   }
 
   let latestCandidates: IssueCandidate[] = [];
@@ -181,8 +268,10 @@ async function main(): Promise<void> {
     const eligibleRepos = watchlist.repos.filter((repo) => {
       const analysis = state.repoAnalyses[repo];
       if (!analysis) return true;
+      const adjustedScore =
+        analysis.score + getRepoPersonalAdjustment(learner, repo);
       return (
-        analysis.externalPrsAllowed && analysis.score >= watchlist.minRepoScore
+        analysis.externalPrsAllowed && adjustedScore >= watchlist.minRepoScore
       );
     });
 
@@ -194,19 +283,39 @@ async function main(): Promise<void> {
       eligibleRepos,
       watchlist.keywords,
       token,
+      learner.weights,
     );
 
     const seenSet = new Set(state.seenIssueKeys);
+    const snapshots: Record<string, IssueFeatureSnapshot> = {
+      ...(state.issueSnapshots ?? {}),
+    };
+    const nowSnapIso = new Date().toISOString();
+
     for (const issue of latestCandidates) {
       const key = `${issue.repo}#${issue.number}`;
       if (!seenSet.has(key)) {
         seenSet.add(key);
         if (!seedOnly && (!isFirstRun || isCreatedWithinHours(issue.createdAt, 24))) {
           notifyIssues.push(issue);
+          snapshots[key] = {
+            repo: issue.repo,
+            number: issue.number,
+            labels: issue.labels,
+            maintainerConfirmed: issue.maintainerConfirmed,
+            hasReproHints: issue.hasReproHints,
+            keywordMatches: issue.keywordMatches,
+            commentsCount: issue.commentsCount,
+            hasClaimComment: issue.hasClaimComment,
+            alertedAt: nowSnapIso,
+          };
+          learner.health.totalAlerted += 1;
         }
       }
     }
     state.seenIssueKeys = Array.from(seenSet).slice(-2000);
+    const snapshotEntries = Object.entries(snapshots).slice(-500);
+    state.issueSnapshots = Object.fromEntries(snapshotEntries);
 
     if (notifyIssues.length === 0) {
       console.log(
@@ -226,9 +335,11 @@ async function main(): Promise<void> {
 
   let trackedPrs: TrackedPrStatus[] = [];
   const prUpdates: TrackedPrStatus[] = [];
+  let actionablePrs: TrackedPrStatus[] = [];
 
   if (runTrackPrs && watchlist.githubUsername) {
     trackedPrs = await fetchUserTrackedPrs(watchlist.githubUsername, token);
+    actionablePrs = trackedPrs.filter((pr) => getPrActionNeeded(pr) !== null);
     for (const pr of trackedPrs) {
       const key = `${pr.repo}#${pr.number}`;
       const sig = `${pr.state}|${pr.reviewDecision ?? ""}|${pr.commentsCount}`;
@@ -241,25 +352,62 @@ async function main(): Promise<void> {
     if (prUpdates.length > 0) {
       console.log(`\n${prUpdates.length} PR status update(s) detected.`);
     }
+    if (actionablePrs.length > 0) {
+      console.log(
+        `Actionable PRs (${actionablePrs.length}): ${actionablePrs.map((p) => `${p.repo}#${p.number} [${getPrActionNeeded(p)}]`).join(", ")}`,
+      );
+    }
+
+    const learned = updateLearnerFromPrs(
+      learner,
+      trackedPrs,
+      state.issueSnapshots ?? {},
+    );
+    if (learned.updatedCount > 0) {
+      console.log(
+        `Learned from ${learned.updatedCount} resolved PR(s) (${learned.attributedCount} linked to alerted issues).`,
+      );
+    }
   }
 
   if (!seedOnly && (notifyIssues.length > 0 || prUpdates.length > 0)) {
-    await sendDigestNotification({
-      issues: notifyIssues,
-      prUpdates,
-      analyses: state.repoAnalyses,
-    });
+    if (dryRun) {
+      console.log(
+        "\n[dry-run] Digest preview:\n\n" +
+          formatDigestMessage({
+            issues: notifyIssues,
+            prUpdates,
+            actionablePrs,
+            analyses: state.repoAnalyses,
+          }),
+      );
+    } else {
+      await sendDigestNotification({
+        issues: notifyIssues,
+        prUpdates,
+        actionablePrs,
+        analyses: state.repoAnalyses,
+      });
+    }
+  }
+
+  if (dryRun) {
+    console.log("\n[dry-run] Skipping state, dashboard, and contributions writes.");
+    return;
   }
 
   const nowIso = new Date().toISOString();
   state.lastRunAt = nowIso;
   saveState(state);
+  saveLearnerState(learner);
 
   const dashboardMd = buildDashboardMarkdown({
     updatedAt: nowIso,
     analyses: Object.values(state.repoAnalyses) as RepoAnalysis[],
     issues: latestCandidates,
     trackedPrs,
+    learner,
+    prunedRepos,
   });
   writeFileSync(DASHBOARD_PATH, dashboardMd, "utf8");
 

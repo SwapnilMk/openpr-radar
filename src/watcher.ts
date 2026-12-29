@@ -1,5 +1,10 @@
 import { chunkArray, githubGraphQL, splitRepo } from "./github.js";
-import type { IssueCandidate, TrackedPrStatus } from "./types.js";
+import { DEFAULT_WEIGHTS } from "./learner.js";
+import type {
+  IssueCandidate,
+  LearnedWeights,
+  TrackedPrStatus,
+} from "./types.js";
 
 const CLAIM_COMMENT_PATTERN =
   /\b(i(?:'ll| will| would like to|'d like to| am going to)? (?:open|submit|create|take|work on) (?:a )?pr|pr opened|assign (?:this )?to me|taking this)\b/i;
@@ -9,12 +14,17 @@ const MAINTAINER_ASSOCIATIONS = new Set(["OWNER", "MEMBER", "COLLABORATOR"]);
 const REPRO_HINT_PATTERN =
   /(steps to reproduce|repro|stackblitz|codesandbox|rangeerror|typeerror|expected|actual|```)/i;
 
+const NOISE_LABEL_PATTERN =
+  /^(duplicate|wontfix|won't fix|invalid|stale|question|needs[- ]triage)$/i;
+
 /**
- * Extract issue numbers referenced in PR titles or branch names (e.g. "#6742", "fix/6742").
+ * Extract issue numbers referenced in PR titles, branch names, or bodies (e.g. "#6742", "fix/6742", "/issues/6742").
  */
 export function extractReferencedIssueNumbers(text: string): number[] {
   const nums = new Set<number>();
-  for (const match of text.matchAll(/(?:#|issue[-_/]?|fix[-_/])(\d{2,6})\b/gi)) {
+  for (const match of text.matchAll(
+    /(?:#|issue[-_/]?|fix[-_/]|\/issues\/)(\d{2,6})\b/gi,
+  )) {
     const n = Number(match[1]);
     if (Number.isInteger(n) && n > 0) nums.add(n);
   }
@@ -26,6 +36,7 @@ interface RawRepoIssuesNode {
     nodes: Array<{
       title: string;
       headRefName: string;
+      body: string | null;
     }>;
   };
   issues: {
@@ -35,6 +46,7 @@ interface RawRepoIssuesNode {
       url: string;
       body: string;
       createdAt: string;
+      locked: boolean;
       assignees: { totalCount: number };
       labels: { nodes: Array<{ name: string }> };
       comments: {
@@ -45,6 +57,7 @@ interface RawRepoIssuesNode {
         nodes: Array<{
           __typename: string;
           source?: { __typename: string; state?: string };
+          subject?: { __typename: string; state?: string };
         }>;
       };
     }>;
@@ -62,12 +75,18 @@ export function scoreIssueCandidate(input: {
   assigneesCount: number;
   hasClaimComment: boolean;
   maintainerConfirmed?: boolean;
+  locked?: boolean;
+  commentsCount?: number;
+  createdAt?: string;
+  nowMs?: number;
   keywords: string[];
+  weights?: Partial<LearnedWeights>;
 }): {
   hasReproHints: boolean;
   keywordMatches: string[];
   winnabilityScore: number;
 } {
+  const w: LearnedWeights = { ...DEFAULT_WEIGHTS, ...(input.weights ?? {}) };
   const combined =
     `${input.title}\n${input.body}\n${input.labels.join(" ")}`.toLowerCase();
   const hasReproHints = REPRO_HINT_PATTERN.test(input.body);
@@ -75,19 +94,38 @@ export function scoreIssueCandidate(input: {
     combined.includes(kw.toLowerCase()),
   );
 
-  if (input.openLinkedPrs > 0 || input.assigneesCount > 0) {
+  const hasNoiseLabel = input.labels.some((l) =>
+    NOISE_LABEL_PATTERN.test(l.trim()),
+  );
+
+  if (
+    input.locked ||
+    hasNoiseLabel ||
+    input.openLinkedPrs > 0 ||
+    input.assigneesCount > 0
+  ) {
     return { hasReproHints, keywordMatches, winnabilityScore: 0 };
   }
 
-  let score = 40;
-  if (input.labels.some((l) => /bug/i.test(l))) score += 20;
+  let score = w.base;
+  if (input.labels.some((l) => /bug/i.test(l))) score += w.bugLabel;
   if (input.labels.some((l) => /good first issue|help wanted/i.test(l))) {
-    score += 15;
+    score += w.goodFirstIssue;
   }
-  if (input.maintainerConfirmed) score += 15;
-  if (hasReproHints) score += 15;
-  score += Math.min(10, keywordMatches.length * 5);
-  if (input.hasClaimComment) score -= 25;
+  if (input.maintainerConfirmed) score += w.maintainerConfirmed;
+  if (hasReproHints) score += w.reproHints;
+  score += Math.min(10, keywordMatches.length * w.keywordPerMatch);
+
+  if (input.createdAt) {
+    const createdMs = Date.parse(input.createdAt);
+    const nowMs = input.nowMs ?? Date.now();
+    if (Number.isFinite(createdMs) && createdMs >= nowMs - 7 * 86_400_000) {
+      score += w.freshIssue;
+    }
+  }
+
+  if ((input.commentsCount ?? 0) >= 10) score += w.highCommentsPenalty;
+  if (input.hasClaimComment) score += w.claimCommentPenalty;
 
   return {
     hasReproHints,
@@ -103,9 +141,10 @@ export async function fetchUnclaimedIssuesBatched(
   repos: string[],
   keywords: string[],
   token: string,
+  weights?: Partial<LearnedWeights>,
 ): Promise<IssueCandidate[]> {
   const candidates: IssueCandidate[] = [];
-  const chunks = chunkArray(repos, 8);
+  const chunks = chunkArray(repos, 4);
 
   for (const chunk of chunks) {
     const varDefs: string[] = [];
@@ -123,26 +162,34 @@ export async function fetchUnclaimedIssuesBatched(
             nodes {
               title
               headRefName
+              body
             }
           }
-          issues(states: OPEN, first: 20, orderBy: { field: CREATED_AT, direction: DESC }) {
+          issues(states: OPEN, first: 15, orderBy: { field: CREATED_AT, direction: DESC }) {
             nodes {
               number
               title
               url
               body
               createdAt
+              locked
               assignees(first: 1) { totalCount }
-              labels(first: 8) { nodes { name } }
-              comments(last: 5) {
+              labels(first: 6) { nodes { name } }
+              comments(last: 3) {
                 totalCount
                 nodes { body authorAssociation }
               }
-              timelineItems(first: 15, itemTypes: [CROSS_REFERENCED_EVENT, CONNECTED_EVENT]) {
+              timelineItems(first: 8, itemTypes: [CROSS_REFERENCED_EVENT, CONNECTED_EVENT]) {
                 nodes {
                   __typename
                   ... on CrossReferencedEvent {
                     source {
+                      __typename
+                      ... on PullRequest { state }
+                    }
+                  }
+                  ... on ConnectedEvent {
+                    subject {
                       __typename
                       ... on PullRequest { state }
                     }
@@ -170,18 +217,20 @@ export async function fetchUnclaimedIssuesBatched(
       for (const pr of node.pullRequests?.nodes ?? []) {
         if (!pr) continue;
         for (const num of extractReferencedIssueNumbers(
-          `${pr.title} ${pr.headRefName}`,
+          `${pr.title} ${pr.headRefName} ${pr.body ?? ""}`,
         )) {
           openPrIssueRefs.add(num);
         }
       }
 
       for (const issue of node.issues?.nodes ?? []) {
-        if (!issue) continue;
+        if (!issue || issue.locked) continue;
         const openLinkedPrs = (issue.timelineItems?.nodes ?? []).filter(
           (item) =>
-            item?.source?.__typename === "PullRequest" &&
-            item.source.state === "OPEN",
+            (item?.source?.__typename === "PullRequest" &&
+              item.source.state === "OPEN") ||
+            (item?.subject?.__typename === "PullRequest" &&
+              item.subject.state === "OPEN"),
         ).length;
 
         const assigneesCount = issue.assignees?.totalCount ?? 0;
@@ -210,7 +259,11 @@ export async function fetchUnclaimedIssuesBatched(
           assigneesCount,
           hasClaimComment,
           maintainerConfirmed,
+          locked: issue.locked,
+          commentsCount: issue.comments.totalCount,
+          createdAt: issue.createdAt,
           keywords,
+          weights,
         });
 
         if (scored.winnabilityScore >= 40) {
@@ -247,8 +300,11 @@ interface RawTrackedPrSearch {
       state?: "OPEN" | "MERGED" | "CLOSED";
       reviewDecision?: string | null;
       updatedAt?: string;
+      createdAt?: string;
+      mergedAt?: string | null;
       comments?: { totalCount: number };
       repository?: { nameWithOwner: string };
+      closingIssuesReferences?: { nodes: Array<{ number: number }> };
     }>;
   };
 }
@@ -276,8 +332,13 @@ export async function fetchUserTrackedPrs(
             state
             reviewDecision
             updatedAt
+            createdAt
+            mergedAt
             comments { totalCount }
             repository { nameWithOwner }
+            closingIssuesReferences(first: 5) {
+              nodes { number }
+            }
           }
         }
       }
@@ -297,5 +358,26 @@ export async function fetchUserTrackedPrs(
       reviewDecision: n.reviewDecision ?? null,
       commentsCount: n.comments?.totalCount ?? 0,
       updatedAt: n.updatedAt ?? "",
+      createdAt: n.createdAt,
+      mergedAt: n.mergedAt ?? null,
+      closingIssueNumbers: (n.closingIssuesReferences?.nodes ?? [])
+        .map((r) => r.number)
+        .filter((num) => Number.isInteger(num) && num > 0),
     }));
+}
+
+/**
+ * Determine whether an open PR needs immediate user attention.
+ */
+export function getPrActionNeeded(
+  pr: TrackedPrStatus,
+  nowMs = Date.now(),
+): "CHANGES_REQUESTED" | "STALE_7D" | null {
+  if (pr.state !== "OPEN") return null;
+  if (pr.reviewDecision === "CHANGES_REQUESTED") return "CHANGES_REQUESTED";
+  const updatedMs = Date.parse(pr.updatedAt);
+  if (Number.isFinite(updatedMs) && updatedMs <= nowMs - 7 * 86_400_000) {
+    return "STALE_7D";
+  }
+  return null;
 }

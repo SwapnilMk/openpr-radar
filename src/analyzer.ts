@@ -90,12 +90,13 @@ export function scoreRepoAnalysis(input: {
     };
   }
 
-  const recentExternal = input.recentPrs.filter(
-    (pr) =>
-      !pr.isBot &&
-      EXTERNAL_ASSOCIATIONS.has(pr.authorAssociation) &&
-      Date.parse(pr.createdAt) >= cutoff14d,
-  );
+  const recentExternal = input.recentPrs.filter((pr) => {
+    if (pr.isBot || !EXTERNAL_ASSOCIATIONS.has(pr.authorAssociation)) {
+      return false;
+    }
+    const activityIso = pr.mergedAt ?? pr.closedAt ?? pr.createdAt;
+    return Date.parse(activityIso) >= cutoff14d;
+  });
 
   const mergedExternal = recentExternal.filter((pr) => pr.merged && pr.mergedAt);
   const externalMerged14d = mergedExternal.length;
@@ -151,6 +152,7 @@ interface RawRepoNode {
       merged: boolean;
       createdAt: string;
       mergedAt: string | null;
+      closedAt: string | null;
       authorAssociation: string;
       author: { __typename: string; login: string } | null;
     }>;
@@ -193,6 +195,7 @@ export async function analyzeReposBatched(
               merged
               createdAt
               mergedAt
+              closedAt
               authorAssociation
               author {
                 __typename
@@ -222,6 +225,7 @@ export async function analyzeReposBatched(
           merged: pr.merged,
           createdAt: pr.createdAt,
           mergedAt: pr.mergedAt,
+          closedAt: pr.closedAt,
           authorAssociation: pr.authorAssociation,
           isBot:
             pr.author?.__typename === "Bot" ||
@@ -251,17 +255,36 @@ interface RawSearchRepos {
 }
 
 /**
- * Discover active repositories matching a GitHub search query.
+ * Build rotated discovery queries so repeated runs explore beyond the top 25 results.
+ */
+export function buildDiscoveryQueries(
+  baseQuery: string,
+  keywords: string[],
+  dayIndex = Math.floor(Date.now() / 86_400_000),
+): string[] {
+  const queries = [baseQuery];
+  if (keywords.length > 0) {
+    const kw = keywords[Math.abs(dayIndex) % keywords.length];
+    if (kw && !baseQuery.toLowerCase().includes(kw.toLowerCase())) {
+      queries.push(`${baseQuery} ${kw}`);
+    }
+  }
+  return queries;
+}
+
+/**
+ * Discover active repositories matching a GitHub search query (with keyword rotation).
  */
 export async function discoverRepos(
   baseQuery: string,
   maxRepos: number,
   token: string,
+  keywords: string[] = [],
+  dayIndex?: number,
 ): Promise<string[]> {
   const cutoff = new Date(Date.now() - 14 * 24 * 60 * 60 * 1000)
     .toISOString()
     .slice(0, 10);
-  const fullQuery = `${baseQuery} pushed:>=${cutoff} sort:updated-desc`;
 
   const gql = `
     query DiscoverRepos($q: String!, $first: Int!) {
@@ -275,13 +298,25 @@ export async function discoverRepos(
     }
   `;
 
-  const data = await githubGraphQL<RawSearchRepos>(
-    gql,
-    { q: fullQuery, first: Math.min(25, maxRepos) },
-    token,
-  );
+  const seen = new Set<string>();
+  const queries = buildDiscoveryQueries(baseQuery, keywords, dayIndex);
 
-  return data.search.nodes
-    .map((n) => n.nameWithOwner)
-    .filter((name): name is string => Boolean(name));
+  for (const qBase of queries) {
+    if (seen.size >= maxRepos) break;
+    const fullQuery = `${qBase} pushed:>=${cutoff} sort:updated-desc`;
+    const remaining = Math.min(25, maxRepos - seen.size);
+    const data = await githubGraphQL<RawSearchRepos>(
+      gql,
+      { q: fullQuery, first: remaining },
+      token,
+    );
+
+    for (const node of data.search.nodes) {
+      if (node.nameWithOwner) {
+        seen.add(node.nameWithOwner);
+      }
+    }
+  }
+
+  return Array.from(seen).slice(0, maxRepos);
 }

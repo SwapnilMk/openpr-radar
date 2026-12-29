@@ -20,7 +20,7 @@ jobs:
           cache: "npm"
 
       - run: npm ci
-      - run: npm run build
+      - run: npm test
 
       - name: Run OpenPR Radar (discover + analyze daily, watch every 15m)
         env:
@@ -41,8 +41,9 @@ jobs:
         run: |
           git config user.name "openpr-radar[bot]"
           git config user.email "openpr-radar@users.noreply.github.com"
-          git add state/seen.json state/contributions.json state/contributions.md watchlist.json DASHBOARD.md
+          git add state/seen.json state/weights.json state/contributions.json state/contributions.md watchlist.json DASHBOARD.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: update openpr-radar state and dashboard"
+            git pull --rebase origin HEAD
             git push
           fi

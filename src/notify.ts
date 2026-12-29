@@ -3,6 +3,7 @@ import type {
   RepoAnalysis,
   TrackedPrStatus,
 } from "./types.js";
+import { getPrActionNeeded } from "./watcher.js";
 
 /**
  * Format a single grouped digest message for new issues and PR updates.
@@ -10,6 +11,7 @@ import type {
 export function formatDigestMessage(input: {
   issues: IssueCandidate[];
   prUpdates: TrackedPrStatus[];
+  actionablePrs?: TrackedPrStatus[];
   analyses: Record<string, RepoAnalysis>;
 }): string {
   const parts: string[] = [];
@@ -20,6 +22,16 @@ export function formatDigestMessage(input: {
       const review = pr.reviewDecision ? ` (${pr.reviewDecision})` : "";
       parts.push(
         `• [${pr.state}${review}] ${pr.repo}#${pr.number}: ${pr.title}\n  ${pr.url}`,
+      );
+    }
+  }
+
+  if (input.actionablePrs && input.actionablePrs.length > 0) {
+    parts.push("ACTIONABLE PRs (NEEDS ATTENTION):");
+    for (const pr of input.actionablePrs.slice(0, 5)) {
+      const action = getPrActionNeeded(pr) ?? "OPEN";
+      parts.push(
+        `• [${action}] ${pr.repo}#${pr.number}: ${pr.title}\n  ${pr.url}`,
       );
     }
   }
@@ -43,12 +55,28 @@ export function formatDigestMessage(input: {
   return parts.join("\n\n");
 }
 
+/**
+ * Truncate text at a line boundary so URLs and bullets are never cut mid-line.
+ */
+export function truncateAtLineBoundary(text: string, maxLen: number): string {
+  if (text.length <= maxLen) return text;
+  const suffix = "\n...(truncated)";
+  const budget = Math.max(0, maxLen - suffix.length);
+  const slice = text.slice(0, budget);
+  const lastNewline = slice.lastIndexOf("\n");
+  const head = lastNewline > 0 ? slice.slice(0, lastNewline) : slice;
+  return `${head}${suffix}`;
+}
+
 async function postChecked(
   name: string,
   url: string,
   init: RequestInit,
 ): Promise<void> {
-  const res = await fetch(url, init);
+  const res = await fetch(url, {
+    ...init,
+    signal: AbortSignal.timeout(15_000),
+  });
   if (!res.ok) {
     const body = await res.text();
     throw new Error(`${name} failed (${res.status}): ${body.slice(0, 200)}`);
@@ -58,6 +86,7 @@ async function postChecked(
 export async function sendDigestNotification(input: {
   issues: IssueCandidate[];
   prUpdates: TrackedPrStatus[];
+  actionablePrs?: TrackedPrStatus[];
   analyses: Record<string, RepoAnalysis>;
 }): Promise<void> {
   if (input.issues.length === 0 && input.prUpdates.length === 0) return;
@@ -68,27 +97,44 @@ export async function sendDigestNotification(input: {
   const tgToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
   const tgChatId = process.env.TELEGRAM_CHAT_ID?.trim();
 
-  if (discordWebhook) {
-    await postChecked("Discord", discordWebhook, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ content: message.slice(0, 1950) }),
-    });
-  }
+  const deliveries: Array<Promise<void>> = [];
 
-  if (tgToken && tgChatId) {
-    await postChecked(
-      "Telegram",
-      `https://api.telegram.org/bot${tgToken}/sendMessage`,
-      {
+  if (discordWebhook) {
+    deliveries.push(
+      postChecked("Discord", discordWebhook, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          chat_id: tgChatId,
-          text: message.slice(0, 4000),
-          disable_web_page_preview: true,
+          content: truncateAtLineBoundary(message, 1950),
         }),
-      },
+      }),
     );
+  }
+
+  if (tgToken && tgChatId) {
+    deliveries.push(
+      postChecked(
+        "Telegram",
+        `https://api.telegram.org/bot${tgToken}/sendMessage`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            chat_id: tgChatId,
+            text: truncateAtLineBoundary(message, 4000),
+            disable_web_page_preview: true,
+          }),
+        },
+      ),
+    );
+  }
+
+  const results = await Promise.allSettled(deliveries);
+  const failures = results
+    .filter((r): r is PromiseRejectedResult => r.status === "rejected")
+    .map((r) => (r.reason instanceof Error ? r.reason.message : String(r.reason)));
+
+  if (failures.length > 0) {
+    throw new Error(`Notification delivery failed: ${failures.join("; ")}`);
   }
 }
