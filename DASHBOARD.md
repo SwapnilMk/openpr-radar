@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-29T03:19:09.854Z_
+_Last updated: 2026-12-29T11:26:16.691Z_
 
 ## Repo Mergeability Scores
 
@@ -76,37 +76,42 @@ _Last updated: 2026-12-29T03:19:09.854Z_
 
 ## Your Recent Pull Requests
 
-| PR | State | Review | Comments |
-| :--- | :--- | :--- | ---: |
-| [openclaw/openclaw#234707: fix: pass direct Telegram DM origin to before_prompt_build hooks](https://github.com/openclaw/openclaw/pull/234707) | OPEN | PENDING | 3 |
-| [TanStack/table#6752: fix(table-core): return empty array from getPageOptions for non-finite pageCount](https://github.com/TanStack/table/pull/6752) | OPEN | PENDING | 3 |
+| PR | State | Review | Action | Comments |
+| :--- | :--- | :--- | :--- | ---: |
+| [TanStack/table#6752: fix(table-core): return empty array from getPageOptions for non-finite pageCount](https://github.com/TanStack/table/pull/6752) | OPEN | PENDING | — | 3 |
+| [openclaw/openclaw#234707: fix: pass direct Telegram DM origin to before_prompt_build hooks](https://github.com/openclaw/openclaw/pull/234707) | OPEN | PENDING | — | 3 |
 
 ## Latest Unclaimed Issues (0 Open PRs)
 
-| Score | Issue | Labels | Confirmed | Repro |
-| ---: | :--- | :--- | :--- | :--- |
-| 100/100 | [thedotmack/claude-mem#6908: Windows: worker stuck on "Service initializing" — setup page can't save, hooks report worker unreachable](https://github.com/thedotmack/claude-mem/issues/6908) | bug, onboarding | Yes | Yes |
-| 100/100 | [cheaper-inference/OmniRoute#24118: fix(): Previously saved provider authentications and API keys intermittently disappear after restarting OmniRoute](https://github.com/cheaper-inference/OmniRoute/issues/24118) | bug | Yes | Yes |
-| 100/100 | [cheaper-inference/OmniRoute#24117: fix(): ChatGPT OAuth sign-in flow does not open or work](https://github.com/cheaper-inference/OmniRoute/issues/24117) | bug | Yes | Yes |
-| 85/100 | [TanStack/form#2462: [v2] Error: has circular dependencies in this project](https://github.com/TanStack/form/issues/2462) | type: bug, v2, scope: react, scope: preact, area: runtime | No | Yes |
-| 85/100 | [hoppscotch/hoppscotch#6974: [bug]: CLI drops repeated form fields and sends disabled ones](https://github.com/hoppscotch/hoppscotch/issues/6974) | bug, need testing | No | Yes |
-| 85/100 | [hoppscotch/hoppscotch#6971: [bug]: A team can end up with no owner when two owners leave together](https://github.com/hoppscotch/hoppscotch/issues/6971) | bug, need testing | No | Yes |
-| 85/100 | [hoppscotch/hoppscotch#6961: [bug]: CLI signs requests without the Parameters tab entries (AWS Signature, Digest, HAWK)](https://github.com/hoppscotch/hoppscotch/issues/6961) | bug, need testing | No | Yes |
-| 85/100 | [hoppscotch/hoppscotch#6956: [bug]: predefined variable tooltip shows on every second hover only](https://github.com/hoppscotch/hoppscotch/issues/6956) | bug, need testing | No | Yes |
-| 85/100 | [hoppscotch/hoppscotch#6942: [bug]: OpenAPI import leaves JSON string request bodies unquoted](https://github.com/hoppscotch/hoppscotch/issues/6942) | bug, need testing | No | Yes |
-| 85/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18259: [Bug]: Skipping a `when` branch reverses the compensation order of two dependent steps](https://github.com/medusajs/medusa/issues/18259) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18258: [Bug]: An interrupted draft conversion can leave a captured payment on a draft with no reservation](https://github.com/medusajs/medusa/issues/18258) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18247: [Bug]: Redis workflow engine checkpoint inconsistency breaks resume-by-transactionId after SIGKILL](https://github.com/medusajs/medusa/issues/18247) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18200: [Bug]: Nested parent_category.parent_category loads only one level since the BALANCED load strategy](https://github.com/medusajs/medusa/issues/18200) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#18171: `@medusajs/test-utils` requires `--experimental-vm-modules`, which makes Jest heap grow ~100 MB per integration test file](https://github.com/medusajs/medusa/issues/18171) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#17970: Promotions (2.22.7): computeActions returns [] for an active standard promotion — store promotions route silently attaches nothing](https://github.com/medusajs/medusa/issues/17970) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#17948: [Bug]: compensatePaymentIfNeededStep refunds the captured payment, then re-creates the payment session with the old session `data` (fails on Stripe) and logs "Error was thrown trying to refund payment … [object Object]" although the refund succeeded](https://github.com/medusajs/medusa/issues/17948) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#17878: [Bug]: Unassigning a product option is rolled back without the variants' option values](https://github.com/medusajs/medusa/issues/17878) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#17865: Concurrent payment recovery can delete a valid provider customer](https://github.com/medusajs/medusa/issues/17865) | type: bug, requires-team | No | Yes |
-| 85/100 | [medusajs/medusa#17840: [Bug]: Marco como enviado y cancelado uno envio y da error 500 cuando los articulos no tienen inventory_item_id](https://github.com/medusajs/medusa/issues/17840) | type: bug, status: needs triaging, version: 2.0, requires-team | No | Yes |
-| 85/100 | [mui/base-ui#6719: [tabs] No-op scrollTo on mount cancels WebKit's scroll to the focused element](https://github.com/mui/base-ui/issues/6719) | type: bug, has workaround | No | Yes |
+| Score | Issue | Labels | Keywords | Comments | Confirmed | Repro |
+| ---: | :--- | :--- | :--- | ---: | :--- | :--- |
+| 100/100 | [cheaper-inference/OmniRoute#24118: fix(): Previously saved provider authentications and API keys intermittently disappear after restarting OmniRoute](https://github.com/cheaper-inference/OmniRoute/issues/24118) | bug | next, bug, ui | 1 | Yes | Yes |
+| 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 1 | No | Yes |
+| 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 3 | No | Yes |
+| 90/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
+| 90/100 | [stablyai/orca#92300: [Bug]: Recovering a finished Claude image turn can add a false “Claude stopped” error after restart](https://github.com/stablyai/orca/issues/92300) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [langwatch/langwatch#11513: evals preview: a kept online evaluation verdict loses the "input was shortened" notice](https://github.com/langwatch/langwatch/issues/11513) | bug, P3 - low, post-deploy-verifier | bug, ui | 0 | No | Yes |
+| 90/100 | [langwatch/langwatch#11512: docs: five in-app docs links open a 404 page (evaluator picker, scenario mapping, SCIM)](https://github.com/langwatch/langwatch/issues/11512) | bug, P3 - low, post-deploy-verifier | next, bug, ui | 0 | No | Yes |
+| 90/100 | [langwatch/langwatch#11511: Gateway: a Google Search on Gemini 2.5 is priced at 0.014 USD, Google charges 0.035 USD](https://github.com/langwatch/langwatch/issues/11511) | bug, P3 - low, post-deploy-verifier, F18:gateway | next, bug, ui | 0 | No | Yes |
+| 90/100 | [langwatch/langwatch#11510: Gateway: OpenAI page opens and in-page finds are counted and charged as web searches](https://github.com/langwatch/langwatch/issues/11510) | bug, P2 - medium, post-deploy-verifier, F18:gateway | bug, ui | 0 | No | Yes |
+| 90/100 | [langwatch/langwatch#11509: Strict PII: a surname after initials, and big cities such as Paris and Tokyo, stay readable](https://github.com/langwatch/langwatch/issues/11509) | bug, P2 - medium, post-deploy-verifier | bug, ui | 0 | No | Yes |
+| 90/100 | [langwatch/langwatch#11508: Strict PII: words like TO, IN and FROM in capitals are replaced by [LOCATION], which damages prompts and SQL](https://github.com/langwatch/langwatch/issues/11508) | bug, P2 - medium, post-deploy-verifier | bug, ui | 0 | No | Yes |
+| 90/100 | [elie222/rakazo#11252: Bot background processes can run indefinitely, with no limit or cleanup](https://github.com/elie222/rakazo/issues/11252) | bug, size:medium | bug, ui | 0 | No | Yes |
+| 85/100 | [hoppscotch/hoppscotch#6973: [bug]: Trying to login with the same account in the web app just creates a new account in the desktop app on current](https://github.com/hoppscotch/hoppscotch/issues/6973) | bug, need testing | bug | 1 | No | Yes |
+| 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
+| 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | bug, ui | 2 | No | Yes |
+| 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | bug, ui | 4 | No | Yes |
+| 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | typescript, react, bug, ui | 2 | No | Yes |
+| 85/100 | [medusajs/medusa#18259: [Bug]: Skipping a `when` branch reverses the compensation order of two dependent steps](https://github.com/medusajs/medusa/issues/18259) | type: bug, requires-team | bug, ui | 2 | No | Yes |
+| 85/100 | [medusajs/medusa#18258: [Bug]: An interrupted draft conversion can leave a captured payment on a draft with no reservation](https://github.com/medusajs/medusa/issues/18258) | type: bug, requires-team | bug, ui | 1 | No | Yes |
+| 85/100 | [medusajs/medusa#18247: [Bug]: Redis workflow engine checkpoint inconsistency breaks resume-by-transactionId after SIGKILL](https://github.com/medusajs/medusa/issues/18247) | type: bug, requires-team | bug, ui | 1 | No | Yes |
+| 85/100 | [medusajs/medusa#18200: [Bug]: Nested parent_category.parent_category loads only one level since the BALANCED load strategy](https://github.com/medusajs/medusa/issues/18200) | type: bug, requires-team | bug, ui | 2 | No | Yes |
+| 85/100 | [medusajs/medusa#18171: `@medusajs/test-utils` requires `--experimental-vm-modules`, which makes Jest heap grow ~100 MB per integration test file](https://github.com/medusajs/medusa/issues/18171) | type: bug, requires-team | bug, ui | 1 | No | Yes |
+| 85/100 | [mui/base-ui#6722: [dialog] Dragging non-scrollable content moves the page behind a modal Dialog while the iOS keyboard is open](https://github.com/mui/base-ui/issues/6722) | has workaround | bug, ui | 1 | Yes | Yes |
+| 85/100 | [mui/base-ui#6709: [scroll area] Hydration restyles the whole page because of CSS.registerProperty()](https://github.com/mui/base-ui/issues/6709) | has workaround | react, next, bug, ui | 1 | Yes | Yes |
+| 85/100 | [storybookjs/storybook#38487: [Tracking]: Prevent silent configuration failures in Storybook](https://github.com/storybookjs/storybook/issues/38487) | discussion | typescript, bug, ui | 6 | Yes | Yes |
+
+## Self-Learning & Radar Health
+
+- **Personal PR Merge Rate:** 0/0 (n/a) | **Attributed Issues:** 0 | **Total Alerted:** 60
+- **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "weights": {
+    "base": 40,
+    "bugLabel": 20,
+    "goodFirstIssue": 15,
+    "maintainerConfirmed": 15,
+    "reproHints": 15,
+    "keywordPerMatch": 5,
+    "freshIssue": 5,
+    "highCommentsPenalty": -15,
+    "claimCommentPenalty": -25
+  },
+  "repoOutcomes": {},
+  "processedPrOutcomes": {},
+  "health": {
+    "totalAlerted": 60,
+    "totalMergedPrs": 0,
+    "totalClosedPrs": 0,
+    "attributedOutcomes": 0,
+    "lastLearnedAt": ""
+  }
+}

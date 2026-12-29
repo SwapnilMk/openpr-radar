@@ -765,13 +765,73 @@
     "makecindy/cindy#28109",
     "makecindy/cindy#28076",
     "langwatch/langwatch#11475",
-    "langwatch/langwatch#11474"
+    "langwatch/langwatch#11474",
+    "medusajs/medusa#18629",
+    "stablyai/orca#92300",
+    "langwatch/langwatch#11513",
+    "langwatch/langwatch#11512",
+    "langwatch/langwatch#11511",
+    "langwatch/langwatch#11510",
+    "langwatch/langwatch#11509",
+    "langwatch/langwatch#11508",
+    "supabase/supabase#56028",
+    "stablyai/orca#92305",
+    "anywhere-labs/Agents-Anywhere#1471",
+    "pingdotgg/t3code#68477",
+    "mvschwarz/openrig#5782",
+    "radix-ui/primitives#4487",
+    "radix-ui/primitives#4486",
+    "radix-ui/primitives#4485",
+    "openclaw/openclaw#235576",
+    "openclaw/openclaw#235575",
+    "openclaw/openclaw#235484",
+    "pingdotgg/t3code#68517",
+    "pingdotgg/t3code#68516",
+    "pingdotgg/t3code#68515",
+    "pingdotgg/t3code#68469",
+    "pingdotgg/t3code#68452",
+    "pingdotgg/t3code#68404",
+    "anywhere-labs/Agents-Anywhere#1475",
+    "anywhere-labs/Agents-Anywhere#1472",
+    "langwatch/langwatch#11507",
+    "langwatch/langwatch#11491",
+    "paperclipai/paperclip#27760",
+    "paperclipai/paperclip#27740",
+    "pingdotgg/t3code#68528",
+    "mvschwarz/openrig#5771",
+    "paperclipai/paperclip#27742",
+    "thedotmack/claude-mem#8430",
+    "mvschwarz/openrig#5774",
+    "anywhere-labs/Agents-Anywhere#1476",
+    "anywhere-labs/Agents-Anywhere#1473",
+    "anywhere-labs/Agents-Anywhere#1470",
+    "koala73/worldmonitor#13039",
+    "paperclipai/paperclip#27779",
+    "paperclipai/paperclip#27771",
+    "paperclipai/paperclip#27769",
+    "paperclipai/paperclip#27768",
+    "paperclipai/paperclip#27767",
+    "paperclipai/paperclip#27741",
+    "openclaw/openclaw#235550",
+    "paperclipai/paperclip#27772",
+    "makecindy/cindy#28476",
+    "makecindy/cindy#28472",
+    "makecindy/cindy#28425",
+    "makecindy/cindy#28420",
+    "langwatch/langwatch#11505",
+    "langwatch/langwatch#11490",
+    "paperclipai/paperclip#27750",
+    "paperclipai/paperclip#27744",
+    "makecindy/cindy#28473",
+    "makecindy/cindy#28464",
+    "makecindy/cindy#28439",
+    "makecindy/cindy#28423"
   ],
   "trackedPrSignatures": {
     "TanStack/table#6752": "OPEN||3",
     "openclaw/openclaw#234707": "OPEN||3"
   },
-  "lastRunAt": "2026-12-29T03:19:09.854Z",
+  "lastRunAt": "2026-12-29T11:26:16.691Z",
   "repoAnalyses": {
     "TanStack/query": {
       "repo": "TanStack/query",
@@ -1644,5 +1704,884 @@
       "score": 100,
       "verdict": "HIGH"
     }
-  }
+  },
+  "issueSnapshots": {
+    "medusajs/medusa#18629": {
+      "repo": "medusajs/medusa",
+      "number": 18629,
+      "labels": [
+        "type: bug",
+        "status: needs triaging",
+        "version: 2.0",
+        "requires-team"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "stablyai/orca#92300": {
+      "repo": "stablyai/orca",
+      "number": 92300,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11513": {
+      "repo": "langwatch/langwatch",
+      "number": 11513,
+      "labels": [
+        "bug",
+        "P3 - low",
+        "post-deploy-verifier"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11512": {
+      "repo": "langwatch/langwatch",
+      "number": 11512,
+      "labels": [
+        "bug",
+        "P3 - low",
+        "post-deploy-verifier"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11511": {
+      "repo": "langwatch/langwatch",
+      "number": 11511,
+      "labels": [
+        "bug",
+        "P3 - low",
+        "post-deploy-verifier",
+        "F18:gateway"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11510": {
+      "repo": "langwatch/langwatch",
+      "number": 11510,
+      "labels": [
+        "bug",
+        "P2 - medium",
+        "post-deploy-verifier",
+        "F18:gateway"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11509": {
+      "repo": "langwatch/langwatch",
+      "number": 11509,
+      "labels": [
+        "bug",
+        "P2 - medium",
+        "post-deploy-verifier"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11508": {
+      "repo": "langwatch/langwatch",
+      "number": 11508,
+      "labels": [
+        "bug",
+        "P2 - medium",
+        "post-deploy-verifier"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "supabase/supabase#56028": {
+      "repo": "supabase/supabase",
+      "number": 56028,
+      "labels": [
+        "bug",
+        "external-issue",
+        "to-triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "stablyai/orca#92305": {
+      "repo": "stablyai/orca",
+      "number": 92305,
+      "labels": [
+        "bug",
+        "os:linux"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "anywhere-labs/Agents-Anywhere#1471": {
+      "repo": "anywhere-labs/Agents-Anywhere",
+      "number": 1471,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "pingdotgg/t3code#68477": {
+      "repo": "pingdotgg/t3code",
+      "number": 68477,
+      "labels": [
+        "needs more info"
+      ],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "mvschwarz/openrig#5782": {
+      "repo": "mvschwarz/openrig",
+      "number": 5782,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "radix-ui/primitives#4487": {
+      "repo": "radix-ui/primitives",
+      "number": 4487,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "radix-ui/primitives#4486": {
+      "repo": "radix-ui/primitives",
+      "number": 4486,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "radix-ui/primitives#4485": {
+      "repo": "radix-ui/primitives",
+      "number": 4485,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "openclaw/openclaw#235576": {
+      "repo": "openclaw/openclaw",
+      "number": 235576,
+      "labels": [
+        "P1",
+        "clawsweeper:no-new-fix-pr",
+        "clawsweeper:needs-maintainer-review",
+        "clawsweeper:needs-product-decision",
+        "clawsweeper:needs-security-review",
+        "clawsweeper:source-repro"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "openclaw/openclaw#235575": {
+      "repo": "openclaw/openclaw",
+      "number": 235575,
+      "labels": [
+        "P1",
+        "clawsweeper:no-new-fix-pr",
+        "clawsweeper:needs-maintainer-review",
+        "clawsweeper:needs-product-decision",
+        "clawsweeper:source-repro",
+        "impact:session-state"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "openclaw/openclaw#235484": {
+      "repo": "openclaw/openclaw",
+      "number": 235484,
+      "labels": [
+        "P1",
+        "clawsweeper:no-new-fix-pr",
+        "clawsweeper:needs-maintainer-review",
+        "clawsweeper:source-repro",
+        "impact:message-loss",
+        "issue-rating: 🦞 diamond lobster"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "pingdotgg/t3code#68517": {
+      "repo": "pingdotgg/t3code",
+      "number": 68517,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "pingdotgg/t3code#68516": {
+      "repo": "pingdotgg/t3code",
+      "number": 68516,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "pingdotgg/t3code#68515": {
+      "repo": "pingdotgg/t3code",
+      "number": 68515,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "pingdotgg/t3code#68469": {
+      "repo": "pingdotgg/t3code",
+      "number": 68469,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "pingdotgg/t3code#68452": {
+      "repo": "pingdotgg/t3code",
+      "number": 68452,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "pingdotgg/t3code#68404": {
+      "repo": "pingdotgg/t3code",
+      "number": 68404,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "anywhere-labs/Agents-Anywhere#1475": {
+      "repo": "anywhere-labs/Agents-Anywhere",
+      "number": 1475,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "anywhere-labs/Agents-Anywhere#1472": {
+      "repo": "anywhere-labs/Agents-Anywhere",
+      "number": 1472,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11507": {
+      "repo": "langwatch/langwatch",
+      "number": 11507,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11491": {
+      "repo": "langwatch/langwatch",
+      "number": 11491,
+      "labels": [
+        "bug",
+        "P2 - medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27760": {
+      "repo": "paperclipai/paperclip",
+      "number": 27760,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27740": {
+      "repo": "paperclipai/paperclip",
+      "number": 27740,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "pingdotgg/t3code#68528": {
+      "repo": "pingdotgg/t3code",
+      "number": 68528,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "mvschwarz/openrig#5771": {
+      "repo": "mvschwarz/openrig",
+      "number": 5771,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27742": {
+      "repo": "paperclipai/paperclip",
+      "number": 27742,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "thedotmack/claude-mem#8430": {
+      "repo": "thedotmack/claude-mem",
+      "number": 8430,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "mvschwarz/openrig#5774": {
+      "repo": "mvschwarz/openrig",
+      "number": 5774,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "anywhere-labs/Agents-Anywhere#1476": {
+      "repo": "anywhere-labs/Agents-Anywhere",
+      "number": 1476,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "anywhere-labs/Agents-Anywhere#1473": {
+      "repo": "anywhere-labs/Agents-Anywhere",
+      "number": 1473,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "anywhere-labs/Agents-Anywhere#1470": {
+      "repo": "anywhere-labs/Agents-Anywhere",
+      "number": 1470,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "koala73/worldmonitor#13039": {
+      "repo": "koala73/worldmonitor",
+      "number": 13039,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27779": {
+      "repo": "paperclipai/paperclip",
+      "number": 27779,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27771": {
+      "repo": "paperclipai/paperclip",
+      "number": 27771,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27769": {
+      "repo": "paperclipai/paperclip",
+      "number": 27769,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27768": {
+      "repo": "paperclipai/paperclip",
+      "number": 27768,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27767": {
+      "repo": "paperclipai/paperclip",
+      "number": 27767,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27741": {
+      "repo": "paperclipai/paperclip",
+      "number": 27741,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "openclaw/openclaw#235550": {
+      "repo": "openclaw/openclaw",
+      "number": 235550,
+      "labels": [
+        "P3",
+        "clawsweeper:no-new-fix-pr",
+        "clawsweeper:needs-maintainer-review",
+        "clawsweeper:needs-product-decision",
+        "clawsweeper:needs-security-review",
+        "impact:security"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "react",
+        "next",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27772": {
+      "repo": "paperclipai/paperclip",
+      "number": 27772,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "react",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "makecindy/cindy#28476": {
+      "repo": "makecindy/cindy",
+      "number": 28476,
+      "labels": [
+        "feature"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "makecindy/cindy#28472": {
+      "repo": "makecindy/cindy",
+      "number": 28472,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "makecindy/cindy#28425": {
+      "repo": "makecindy/cindy",
+      "number": 28425,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "makecindy/cindy#28420": {
+      "repo": "makecindy/cindy",
+      "number": 28420,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11505": {
+      "repo": "langwatch/langwatch",
+      "number": 11505,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "langwatch/langwatch#11490": {
+      "repo": "langwatch/langwatch",
+      "number": 11490,
+      "labels": [
+        "chore",
+        "tech-debt",
+        "P3 - low"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27750": {
+      "repo": "paperclipai/paperclip",
+      "number": 27750,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "paperclipai/paperclip#27744": {
+      "repo": "paperclipai/paperclip",
+      "number": 27744,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "makecindy/cindy#28473": {
+      "repo": "makecindy/cindy",
+      "number": 28473,
+      "labels": [
+        "feature"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "makecindy/cindy#28464": {
+      "repo": "makecindy/cindy",
+      "number": 28464,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "makecindy/cindy#28439": {
+      "repo": "makecindy/cindy",
+      "number": 28439,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "makecindy/cindy#28423": {
+      "repo": "makecindy/cindy",
+      "number": 28423,
+      "labels": [
+        "feature"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:26:15.271Z"
+    }
+  },
+  "consecutiveLowRepoRuns": {}
 }
