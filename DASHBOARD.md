@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-29T11:32:13.790Z_
+_Last updated: 2026-12-29T18:58:48.962Z_
 
 ## Repo Mergeability Scores
 
@@ -95,40 +95,40 @@ _Last updated: 2026-12-29T11:32:13.790Z_
 
 | PR | State | Review | Action | Comments |
 | :--- | :--- | :--- | :--- | ---: |
-| [TanStack/table#6752: fix(table-core): return empty array from getPageOptions for non-finite pageCount](https://github.com/TanStack/table/pull/6752) | OPEN | PENDING | — | 3 |
 | [openclaw/openclaw#234707: fix: pass direct Telegram DM origin to before_prompt_build hooks](https://github.com/openclaw/openclaw/pull/234707) | OPEN | PENDING | — | 3 |
+| [TanStack/table#6752: fix(table-core): return empty array from getPageOptions for non-finite pageCount](https://github.com/TanStack/table/pull/6752) | OPEN | PENDING | — | 3 |
 
 ## Latest Unclaimed Issues (0 Open PRs)
 
 | Score | Issue | Labels | Keywords | Comments | Confirmed | Repro |
 | ---: | :--- | :--- | :--- | ---: | :--- | :--- |
 | 100/100 | [cheaper-inference/OmniRoute#24118: fix(): Previously saved provider authentications and API keys intermittently disappear after restarting OmniRoute](https://github.com/cheaper-inference/OmniRoute/issues/24118) | bug | next, bug, ui | 1 | Yes | Yes |
+| 100/100 | [cheaper-inference/OmniRoute#24117: fix(): ChatGPT OAuth sign-in flow does not open or work](https://github.com/cheaper-inference/OmniRoute/issues/24117) | bug | next, bug, ui | 1 | Yes | Yes |
+| 100/100 | [l0ng-ai/openidea#14866: Ctrl/Command + Mouse Wheel does not adjust font size.](https://github.com/l0ng-ai/openidea/issues/14866) | bug, needs-info | bug | 2 | Yes | Yes |
+| 100/100 | [l0ng-ai/openidea#14840: [Windows] Java 服务运行时，从 Git 历史的文件 Diff 点击「跳转到源码」导致 IDE 卡死](https://github.com/l0ng-ai/openidea/issues/14840) | bug, needs-info | bug | 2 | Yes | Yes |
+| 90/100 | [medusajs/medusa#18652: [Bug]: Several admin dashboard texts are hardcoded in English and not translated](https://github.com/medusajs/medusa/issues/18652) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
+| 90/100 | [medusajs/medusa#18644: [Bug]: Admin order list "Order Total" excludes gift card / store credit, and shows "-" for orders fully covered by credit lines](https://github.com/medusajs/medusa/issues/18644) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 1 | No | Yes |
-| 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 3 | No | Yes |
+| 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
-| 90/100 | [openclaw/openclaw#235582: Backgrounded exec exits wake heartbeat polls for ALL heartbeat-enabled agents (no agent targeting in requestHeartbeatNow)](https://github.com/openclaw/openclaw/issues/235582) | clawsweeper:intake:bug, clawsweeper:intake:needs-repro | next, bug, ui | 1 | No | Yes |
-| 90/100 | [stablyai/orca#92344: [Bug]: Russian desktop UI lacks the remaining unified-sidebar, host-selection and thread-snooze messages](https://github.com/stablyai/orca/issues/92344) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#92343: [Bug]: German desktop UI lacks the remaining unified-sidebar, host-selection and thread-snooze messages](https://github.com/stablyai/orca/issues/92343) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#92341: [Bug]: Turkish desktop UI lacks the remaining unified-sidebar, host-selection and thread-snooze messages](https://github.com/stablyai/orca/issues/92341) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#92340: [Bug]: Simplified Chinese workerDock labels say 工作智能体 instead of 工作者](https://github.com/stablyai/orca/issues/92340) | bug | next, bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#92337: [Bug]: Simplified Chinese uses 源代码管理 and 源代码控制 for Source Control](https://github.com/stablyai/orca/issues/92337) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#92336: [Bug]: Simplified Chinese settings search keywords for Orchestration and SSH use the wrong terms](https://github.com/stablyai/orca/issues/92336) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#92335: [Bug]: Simplified Chinese search keywords for Notifications, Integrations and Repository settings are mistranslated](https://github.com/stablyai/orca/issues/92335) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#92334: [Bug]: Simplified Chinese settings search keywords for Terminal and Shortcuts are mistranslated](https://github.com/stablyai/orca/issues/92334) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#92333: [Bug]: Simplified Chinese settings search keywords for Browser, General and Experimental are mistranslated](https://github.com/stablyai/orca/issues/92333) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [langwatch/langwatch#11513: evals preview: a kept online evaluation verdict loses the "input was shortened" notice](https://github.com/langwatch/langwatch/issues/11513) | bug, P3 - low, post-deploy-verifier | bug, ui | 0 | No | Yes |
-| 90/100 | [langwatch/langwatch#11512: docs: five in-app docs links open a 404 page (evaluator picker, scenario mapping, SCIM)](https://github.com/langwatch/langwatch/issues/11512) | bug, P3 - low, post-deploy-verifier | next, bug, ui | 0 | No | Yes |
-| 90/100 | [langwatch/langwatch#11511: Gateway: a Google Search on Gemini 2.5 is priced at 0.014 USD, Google charges 0.035 USD](https://github.com/langwatch/langwatch/issues/11511) | bug, P3 - low, post-deploy-verifier, F18:gateway | next, bug, ui | 0 | No | Yes |
-| 90/100 | [langwatch/langwatch#11510: Gateway: OpenAI page opens and in-page finds are counted and charged as web searches](https://github.com/langwatch/langwatch/issues/11510) | bug, P2 - medium, post-deploy-verifier, F18:gateway | bug, ui | 0 | No | Yes |
-| 90/100 | [langwatch/langwatch#11509: Strict PII: a surname after initials, and big cities such as Paris and Tokyo, stay readable](https://github.com/langwatch/langwatch/issues/11509) | bug, P2 - medium, post-deploy-verifier | bug, ui | 0 | No | Yes |
-| 90/100 | [langwatch/langwatch#11508: Strict PII: words like TO, IN and FROM in capitals are replaced by [LOCATION], which damages prompts and SQL](https://github.com/langwatch/langwatch/issues/11508) | bug, P2 - medium, post-deploy-verifier | bug, ui | 0 | No | Yes |
+| 90/100 | [openclaw/openclaw#235787: Telegram: full reply appears twice with a local Markdown attachment, table and usage footer](https://github.com/openclaw/openclaw/issues/235787) | clawsweeper:intake:bug | bug, ui | 1 | No | Yes |
+| 90/100 | [openclaw/openclaw#235750: [Bug]: Telegram group: ask_user fails with FORBIDDEN after sessions_yield resumes the parent](https://github.com/openclaw/openclaw/issues/235750) | bug, bug:behavior, P2, clawsweeper:no-new-fix-pr, clawsweeper:needs-security-review, clawsweeper:needs-live-repro | bug, ui | 1 | No | Yes |
+| 90/100 | [openclaw/openclaw#235738: [Bug]: gateway Talk relay kills session mid-conversation](https://github.com/openclaw/openclaw/issues/235738) | bug, bug:crash, P2, clawsweeper:needs-info, impact:session-state, issue-rating: 🦪 silver shellfish | next, bug | 1 | No | Yes |
 | 90/100 | [elie222/rakazo#11252: Bot background processes can run indefinitely, with no limit or cleanup](https://github.com/elie222/rakazo/issues/11252) | bug, size:medium | bug, ui | 0 | No | Yes |
-| 90/100 | [agentes-chat/agentes-chat#3978: Chat attachments all pile up in the Drive root and bury the files agents make](https://github.com/agentes-chat/agentes-chat/issues/3978) | bug | next, bug | 0 | No | Yes |
+| 90/100 | [agentes-chat/agentes-chat#3978: Chat attachments all pile up in the Drive root and bury the files agents make](https://github.com/agentes-chat/agentes-chat/issues/3978) | bug | next, bug | 1 | No | Yes |
 | 90/100 | [nexu-io/opentv#1211: Windows library replacement test intermittently reports library_missing during a waiting metadata save](https://github.com/nexu-io/opentv/issues/1211) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#14907: Java 格式化忽略设置的 Hard wrap at，仍按 120 列自动换行](https://github.com/l0ng-ai/openidea/issues/14907) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [milind-soni/OpenMausBot#11101: Links to another bot’s chat in replies fail on mobile and sometimes on desktop](https://github.com/milind-soni/OpenMausBot/issues/11101) | bug | bug, ui | 1 | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
 | 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | bug, ui | 2 | No | Yes |
+| 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | bug, ui | 4 | No | Yes |
+| 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | typescript, react, bug, ui | 2 | No | Yes |
+| 85/100 | [medusajs/medusa#18259: [Bug]: Skipping a `when` branch reverses the compensation order of two dependent steps](https://github.com/medusajs/medusa/issues/18259) | type: bug, requires-team | bug, ui | 2 | No | Yes |
+| 85/100 | [medusajs/medusa#18258: [Bug]: An interrupted draft conversion can leave a captured payment on a draft with no reservation](https://github.com/medusajs/medusa/issues/18258) | type: bug, requires-team | bug, ui | 1 | No | Yes |
+| 85/100 | [medusajs/medusa#18247: [Bug]: Redis workflow engine checkpoint inconsistency breaks resume-by-transactionId after SIGKILL](https://github.com/medusajs/medusa/issues/18247) | type: bug, requires-team | bug, ui | 1 | No | Yes |
+| 85/100 | [medusajs/medusa#18200: [Bug]: Nested parent_category.parent_category loads only one level since the BALANCED load strategy](https://github.com/medusajs/medusa/issues/18200) | type: bug, requires-team | bug, ui | 2 | No | Yes |
 
 ## Self-Learning & Radar Health
 
-- **Personal PR Merge Rate:** 0/0 (n/a) | **Attributed Issues:** 0 | **Total Alerted:** 157
+- **Personal PR Merge Rate:** 0/0 (n/a) | **Attributed Issues:** 0 | **Total Alerted:** 212
 - **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5
