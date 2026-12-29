@@ -73,6 +73,14 @@
     "chibisafe/chibisafe",
     "paperclipai/paperclip",
     "elie222/rakazo",
-    "kriasoft/react-starter-kit"
+    "kriasoft/react-starter-kit",
+    "happier-dev/happier",
+    "agentes-chat/agentes-chat",
+    "nexu-io/opentv",
+    "n8n-io/n8n",
+    "openobserve/openobserve",
+    "l0ng-ai/openidea",
+    "milind-soni/OpenMausBot",
+    "openbot-hub/openbot"
   ]
 }

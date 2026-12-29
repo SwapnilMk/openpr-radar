@@ -825,35 +825,132 @@
     "makecindy/cindy#28473",
     "makecindy/cindy#28464",
     "makecindy/cindy#28439",
-    "makecindy/cindy#28423"
+    "makecindy/cindy#28423",
+    "openclaw/openclaw#235582",
+    "stablyai/orca#92344",
+    "stablyai/orca#92343",
+    "stablyai/orca#92341",
+    "stablyai/orca#92340",
+    "stablyai/orca#92337",
+    "stablyai/orca#92336",
+    "stablyai/orca#92335",
+    "stablyai/orca#92334",
+    "stablyai/orca#92333",
+    "agentes-chat/agentes-chat#3978",
+    "nexu-io/opentv#1211",
+    "happier-dev/happier#1299",
+    "nexu-io/opentv#1223",
+    "nexu-io/opentv#1195",
+    "l0ng-ai/openidea#14774",
+    "TanStack/charts#278",
+    "vitest-dev/vitest#12350",
+    "TanStack/charts#292",
+    "TanStack/charts#286",
+    "TanStack/charts#291",
+    "vitest-dev/vitest#12435",
+    "vitest-dev/vitest#12419",
+    "vitest-dev/vitest#12417",
+    "vitest-dev/vitest#12416",
+    "vitest-dev/vitest#12402",
+    "vitest-dev/vitest#12388",
+    "vitest-dev/vitest#12387",
+    "vercel/ai#26883",
+    "vercel/ai#26870",
+    "vercel/ai#26853",
+    "stablyai/orca#92328",
+    "pingdotgg/t3code#68536",
+    "pingdotgg/t3code#68535",
+    "happier-dev/happier#1341",
+    "happier-dev/happier#1338",
+    "happier-dev/happier#1337",
+    "nexu-io/opentv#1196",
+    "nexu-io/opentv#1194",
+    "n8n-io/n8n#48879",
+    "n8n-io/n8n#48848",
+    "n8n-io/n8n#48830",
+    "l0ng-ai/openidea#14792",
+    "l0ng-ai/openidea#14782",
+    "milind-soni/OpenMausBot#11089",
+    "milind-soni/OpenMausBot#10986",
+    "TanStack/charts#288",
+    "TanStack/charts#282",
+    "TanStack/charts#271",
+    "vitest-dev/vitest#12425",
+    "vitest-dev/vitest#12369",
+    "vitest-dev/vitest#12329",
+    "vercel/ai#26898",
+    "stablyai/orca#92350",
+    "happier-dev/happier#1302",
+    "happier-dev/happier#1297",
+    "happier-dev/happier#1295",
+    "agentes-chat/agentes-chat#3311",
+    "nexu-io/opentv#1210",
+    "l0ng-ai/openidea#14806",
+    "TanStack/charts#284",
+    "paperclipai/paperclip#27785",
+    "happier-dev/happier#1316",
+    "nexu-io/opentv#1209",
+    "nexu-io/opentv#1208",
+    "l0ng-ai/openidea#14764",
+    "l0ng-ai/openidea#14763",
+    "milind-soni/OpenMausBot#11086",
+    "TanStack/charts#281",
+    "vitest-dev/vitest#12389",
+    "stablyai/orca#92338",
+    "agentes-chat/agentes-chat#3956",
+    "agentes-chat/agentes-chat#3805",
+    "agentes-chat/agentes-chat#3265",
+    "milind-soni/OpenMausBot#11092",
+    "milind-soni/OpenMausBot#11088",
+    "milind-soni/OpenMausBot#11080",
+    "milind-soni/OpenMausBot#11069",
+    "TanStack/charts#279",
+    "stablyai/orca#92339",
+    "stablyai/orca#92331",
+    "agentes-chat/agentes-chat#3959",
+    "l0ng-ai/openidea#14765",
+    "milind-soni/OpenMausBot#11094",
+    "milind-soni/OpenMausBot#11093",
+    "milind-soni/OpenMausBot#11087",
+    "milind-soni/OpenMausBot#11034",
+    "milind-soni/OpenMausBot#10992",
+    "agentes-chat/agentes-chat#3957",
+    "agentes-chat/agentes-chat#3955",
+    "agentes-chat/agentes-chat#3851",
+    "agentes-chat/agentes-chat#3806",
+    "agentes-chat/agentes-chat#3363",
+    "TanStack/charts#283",
+    "TanStack/charts#280",
+    "TanStack/charts#272",
+    "vitest-dev/vitest#12351"
   ],
   "trackedPrSignatures": {
     "TanStack/table#6752": "OPEN||3",
     "openclaw/openclaw#234707": "OPEN||3"
   },
-  "lastRunAt": "2026-12-29T11:26:16.691Z",
+  "lastRunAt": "2026-12-29T11:32:13.790Z",
   "repoAnalyses": {
     "TanStack/query": {
       "repo": "TanStack/query",
-      "stars": 50898,
+      "stars": 50918,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 5,
-      "externalClosed14d": 9,
-      "externalMergeRate": 0.56,
-      "medianMergeHours": 286.4,
-      "score": 72,
+      "externalMerged14d": 11,
+      "externalClosed14d": 20,
+      "externalMergeRate": 0.55,
+      "medianMergeHours": 5.7,
+      "score": 87,
       "verdict": "HIGH"
     },
     "TanStack/table": {
       "repo": "TanStack/table",
-      "stars": 28912,
+      "stars": 28920,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 5,
+      "externalClosed14d": 14,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -865,11 +962,11 @@
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 5,
-      "externalClosed14d": 7,
-      "externalMergeRate": 0.71,
-      "medianMergeHours": 4.7,
-      "score": 91,
+      "externalMerged14d": 8,
+      "externalClosed14d": 12,
+      "externalMergeRate": 0.67,
+      "medianMergeHours": 18.6,
+      "score": 90,
       "verdict": "HIGH"
     },
     "TanStack/cli": {
@@ -878,34 +975,34 @@
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 4,
-      "externalClosed14d": 4,
+      "externalMerged14d": 9,
+      "externalClosed14d": 9,
       "externalMergeRate": 1,
-      "medianMergeHours": 121.3,
-      "score": 86,
+      "medianMergeHours": 1.4,
+      "score": 100,
       "verdict": "HIGH"
     },
     "hoppscotch/hoppscotch": {
       "repo": "hoppscotch/hoppscotch",
-      "stars": 81228,
-      "archived": false,
-      "externalPrsAllowed": true,
-      "blockReason": null,
-      "externalMerged14d": 1,
-      "externalClosed14d": 3,
-      "externalMergeRate": 0.33,
-      "medianMergeHours": 7.2,
-      "score": 52,
-      "verdict": "MEDIUM"
-    },
-    "refinedev/refine": {
-      "repo": "refinedev/refine",
-      "stars": 36174,
+      "stars": 81246,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 0,
+      "externalClosed14d": 6,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "refinedev/refine": {
+      "repo": "refinedev/refine",
+      "stars": 36179,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 5,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -913,171 +1010,171 @@
     },
     "mantinedev/mantine": {
       "repo": "mantinedev/mantine",
-      "stars": 32148,
-      "archived": false,
-      "externalPrsAllowed": true,
-      "blockReason": null,
-      "externalMerged14d": 17,
-      "externalClosed14d": 22,
-      "externalMergeRate": 0.77,
-      "medianMergeHours": 68.5,
-      "score": 86,
-      "verdict": "HIGH"
-    },
-    "calcom/cal.com": {
-      "repo": "calcom/cal.com",
-      "stars": 51145,
+      "stars": 32154,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 1,
+      "externalClosed14d": 25,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
       "verdict": "LOW"
     },
-    "medusajs/medusa": {
-      "repo": "medusajs/medusa",
-      "stars": 37936,
+    "calcom/cal.com": {
+      "repo": "calcom/cal.com",
+      "stars": 51180,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 1,
-      "externalClosed14d": 2,
-      "externalMergeRate": 0.5,
-      "medianMergeHours": 20,
-      "score": 57,
-      "verdict": "MEDIUM"
+      "externalClosed14d": 19,
+      "externalMergeRate": 0.05,
+      "medianMergeHours": 1359.9,
+      "score": 29,
+      "verdict": "LOW"
     },
-    "stablyai/orca": {
-      "repo": "stablyai/orca",
-      "stars": 216940,
+    "medusajs/medusa": {
+      "repo": "medusajs/medusa",
+      "stars": 37961,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 15,
-      "externalClosed14d": 17,
-      "externalMergeRate": 0.88,
-      "medianMergeHours": 1.5,
-      "score": 96,
+      "externalMerged14d": 4,
+      "externalClosed14d": 6,
+      "externalMergeRate": 0.67,
+      "medianMergeHours": 119.8,
+      "score": 76,
+      "verdict": "HIGH"
+    },
+    "stablyai/orca": {
+      "repo": "stablyai/orca",
+      "stars": 221796,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 17,
+      "externalClosed14d": 25,
+      "externalMergeRate": 0.68,
+      "medianMergeHours": 1.6,
+      "score": 90,
       "verdict": "HIGH"
     },
     "meta/astryx": {
       "repo": "meta/astryx",
-      "stars": 38061,
+      "stars": 38205,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 20,
+      "externalMerged14d": 19,
       "externalClosed14d": 22,
-      "externalMergeRate": 0.91,
-      "medianMergeHours": 16.4,
-      "score": 97,
+      "externalMergeRate": 0.86,
+      "medianMergeHours": 75.4,
+      "score": 89,
       "verdict": "HIGH"
     },
     "pingdotgg/t3code": {
       "repo": "pingdotgg/t3code",
-      "stars": 114187,
+      "stars": 116249,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 12,
       "externalClosed14d": 18,
       "externalMergeRate": 0.67,
-      "medianMergeHours": 6,
+      "medianMergeHours": 4.8,
       "score": 90,
       "verdict": "HIGH"
     },
     "makecindy/cindy": {
       "repo": "makecindy/cindy",
-      "stars": 11659,
+      "stars": 11763,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 18,
-      "externalClosed14d": 18,
+      "externalMerged14d": 11,
+      "externalClosed14d": 11,
       "externalMergeRate": 1,
-      "medianMergeHours": 5,
+      "medianMergeHours": 3.9,
       "score": 100,
       "verdict": "HIGH"
     },
     "morluto/rea": {
       "repo": "morluto/rea",
-      "stars": 512654,
+      "stars": 514931,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 5,
+      "externalClosed14d": 5,
+      "externalMergeRate": 1,
+      "medianMergeHours": 2.3,
+      "score": 100,
+      "verdict": "HIGH"
+    },
+    "openbot-hub/openbot": {
+      "repo": "openbot-hub/openbot",
+      "stars": 20226,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 4,
       "externalClosed14d": 4,
       "externalMergeRate": 1,
-      "medianMergeHours": 22.6,
+      "medianMergeHours": 17.5,
       "score": 93,
       "verdict": "HIGH"
     },
-    "openbot-hub/openbot": {
-      "repo": "openbot-hub/openbot",
-      "stars": 19790,
-      "archived": false,
-      "externalPrsAllowed": true,
-      "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 1,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
-    },
     "twentyhq/twenty": {
       "repo": "twentyhq/twenty",
-      "stars": 62822,
+      "stars": 62927,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 0,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
+      "externalMerged14d": 1,
+      "externalClosed14d": 1,
+      "externalMergeRate": 1,
+      "medianMergeHours": 307.5,
+      "score": 57,
+      "verdict": "MEDIUM"
     },
     "antares-sql/antares": {
       "repo": "antares-sql/antares",
-      "stars": 2689,
+      "stars": 2690,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 10,
-      "externalClosed14d": 10,
+      "externalMerged14d": 16,
+      "externalClosed14d": 16,
       "externalMergeRate": 1,
-      "medianMergeHours": 18.9,
+      "medianMergeHours": 7.4,
       "score": 100,
       "verdict": "HIGH"
     },
     "mvschwarz/openrig": {
       "repo": "mvschwarz/openrig",
-      "stars": 9193,
+      "stars": 9205,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 21,
-      "externalClosed14d": 21,
-      "externalMergeRate": 1,
-      "medianMergeHours": 36.5,
-      "score": 100,
+      "externalMerged14d": 14,
+      "externalClosed14d": 15,
+      "externalMergeRate": 0.93,
+      "medianMergeHours": 148.2,
+      "score": 91,
       "verdict": "HIGH"
     },
     "anywhere-labs/Agents-Anywhere": {
       "repo": "anywhere-labs/Agents-Anywhere",
-      "stars": 4334,
+      "stars": 4380,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 25,
+      "externalMerged14d": 24,
       "externalClosed14d": 25,
-      "externalMergeRate": 1,
-      "medianMergeHours": 0.4,
-      "score": 100,
+      "externalMergeRate": 0.96,
+      "medianMergeHours": 0.5,
+      "score": 99,
       "verdict": "HIGH"
     },
     "garrytan/gbrain": {
@@ -1095,42 +1192,42 @@
     },
     "koala73/worldmonitor": {
       "repo": "koala73/worldmonitor",
-      "stars": 96283,
+      "stars": 96409,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 1,
-      "externalClosed14d": 1,
-      "externalMergeRate": 1,
-      "medianMergeHours": 8.1,
-      "score": 72,
-      "verdict": "HIGH"
+      "externalMerged14d": 0,
+      "externalClosed14d": 3,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
     },
     "cheaper-inference/OmniRoute": {
       "repo": "cheaper-inference/OmniRoute",
-      "stars": 97004,
+      "stars": 97537,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 24,
-      "externalClosed14d": 25,
-      "externalMergeRate": 0.96,
-      "medianMergeHours": 202.1,
-      "score": 84,
+      "externalMerged14d": 8,
+      "externalClosed14d": 9,
+      "externalMergeRate": 0.89,
+      "medianMergeHours": 18.5,
+      "score": 97,
       "verdict": "HIGH"
     },
     "QwenLM/qwen-code": {
       "repo": "QwenLM/qwen-code",
-      "stars": 31617,
+      "stars": 31668,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 1,
-      "externalClosed14d": 1,
-      "externalMergeRate": 1,
-      "medianMergeHours": 1.8,
-      "score": 72,
-      "verdict": "HIGH"
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
     },
     "ParadevAI/Paradev": {
       "repo": "ParadevAI/Paradev",
@@ -1160,15 +1257,15 @@
     },
     "langwatch/langwatch": {
       "repo": "langwatch/langwatch",
-      "stars": 5108,
+      "stars": 5113,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 12,
-      "externalClosed14d": 17,
-      "externalMergeRate": 0.71,
-      "medianMergeHours": 11.4,
-      "score": 91,
+      "externalMerged14d": 10,
+      "externalClosed14d": 18,
+      "externalMergeRate": 0.56,
+      "medianMergeHours": 23.4,
+      "score": 87,
       "verdict": "HIGH"
     },
     "chibisafe/chibisafe": {
@@ -1199,15 +1296,15 @@
     },
     "paperclipai/paperclip": {
       "repo": "paperclipai/paperclip",
-      "stars": 124790,
+      "stars": 125128,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 10,
-      "externalClosed14d": 10,
-      "externalMergeRate": 1,
+      "externalMerged14d": 3,
+      "externalClosed14d": 4,
+      "externalMergeRate": 0.75,
       "medianMergeHours": 0.3,
-      "score": 100,
+      "score": 79,
       "verdict": "HIGH"
     },
     "lidge-jun/opencodex": {
@@ -1238,28 +1335,28 @@
     },
     "elie222/rakazo": {
       "repo": "elie222/rakazo",
-      "stars": 12714,
+      "stars": 12814,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 7,
-      "externalClosed14d": 8,
-      "externalMergeRate": 0.88,
-      "medianMergeHours": 0.2,
-      "score": 96,
+      "externalMerged14d": 1,
+      "externalClosed14d": 1,
+      "externalMergeRate": 1,
+      "medianMergeHours": 0.1,
+      "score": 72,
       "verdict": "HIGH"
     },
     "kriasoft/react-starter-kit": {
       "repo": "kriasoft/react-starter-kit",
-      "stars": 23749,
+      "stars": 23754,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 3,
-      "externalClosed14d": 3,
-      "externalMergeRate": 1,
-      "medianMergeHours": 1.8,
-      "score": 86,
+      "externalMerged14d": 4,
+      "externalClosed14d": 5,
+      "externalMergeRate": 0.8,
+      "medianMergeHours": 5.5,
+      "score": 87,
       "verdict": "HIGH"
     },
     "mattpocock/sandcastle": {
@@ -1277,12 +1374,12 @@
     },
     "TanStack/router": {
       "repo": "TanStack/router",
-      "stars": 15503,
+      "stars": 15508,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 1,
+      "externalClosed14d": 2,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -1290,14 +1387,14 @@
     },
     "TanStack/form": {
       "repo": "TanStack/form",
-      "stars": 6795,
+      "stars": 6796,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 10,
-      "externalClosed14d": 17,
-      "externalMergeRate": 0.59,
-      "medianMergeHours": 53.1,
+      "externalMerged14d": 9,
+      "externalClosed14d": 25,
+      "externalMergeRate": 0.36,
+      "medianMergeHours": 17.8,
       "score": 81,
       "verdict": "HIGH"
     },
@@ -1308,7 +1405,7 @@
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 0,
+      "externalClosed14d": 4,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -1320,29 +1417,29 @@
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 0,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
+      "externalMerged14d": 2,
+      "externalClosed14d": 3,
+      "externalMergeRate": 0.67,
+      "medianMergeHours": 357.4,
+      "score": 54,
+      "verdict": "MEDIUM"
     },
     "shadcn-ui/ui": {
       "repo": "shadcn-ui/ui",
-      "stars": 131780,
+      "stars": 131935,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 8,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
+      "externalMerged14d": 1,
+      "externalClosed14d": 24,
+      "externalMergeRate": 0.04,
+      "medianMergeHours": 222.7,
+      "score": 28,
       "verdict": "LOW"
     },
     "chakra-ui/chakra-ui": {
       "repo": "chakra-ui/chakra-ui",
-      "stars": 40842,
+      "stars": 40846,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1355,12 +1452,12 @@
     },
     "excalidraw/excalidraw": {
       "repo": "excalidraw/excalidraw",
-      "stars": 138204,
+      "stars": 138290,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 6,
+      "externalClosed14d": 17,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -1368,59 +1465,59 @@
     },
     "lucide-icons/lucide": {
       "repo": "lucide-icons/lucide",
-      "stars": 26803,
-      "archived": false,
-      "externalPrsAllowed": true,
-      "blockReason": null,
-      "externalMerged14d": 1,
-      "externalClosed14d": 4,
-      "externalMergeRate": 0.25,
-      "medianMergeHours": 23.8,
-      "score": 50,
-      "verdict": "MEDIUM"
-    },
-    "storybookjs/storybook": {
-      "repo": "storybookjs/storybook",
-      "stars": 92109,
+      "stars": 26841,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 6,
-      "externalClosed14d": 6,
-      "externalMergeRate": 1,
-      "medianMergeHours": 53.8,
-      "score": 93,
+      "externalClosed14d": 9,
+      "externalMergeRate": 0.67,
+      "medianMergeHours": 20.5,
+      "score": 90,
+      "verdict": "HIGH"
+    },
+    "storybookjs/storybook": {
+      "repo": "storybookjs/storybook",
+      "stars": 92123,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 18,
+      "externalClosed14d": 20,
+      "externalMergeRate": 0.9,
+      "medianMergeHours": 562,
+      "score": 82,
       "verdict": "HIGH"
     },
     "supabase/supabase": {
       "repo": "supabase/supabase",
-      "stars": 116500,
+      "stars": 116587,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 3,
-      "externalClosed14d": 6,
-      "externalMergeRate": 0.5,
-      "medianMergeHours": 21.6,
-      "score": 71,
-      "verdict": "HIGH"
+      "externalMerged14d": 2,
+      "externalClosed14d": 11,
+      "externalMergeRate": 0.18,
+      "medianMergeHours": 1412.3,
+      "score": 39,
+      "verdict": "LOW"
     },
     "trpc/trpc": {
       "repo": "trpc/trpc",
-      "stars": 41130,
+      "stars": 41148,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 8,
-      "externalClosed14d": 11,
-      "externalMergeRate": 0.73,
-      "medianMergeHours": 68.4,
-      "score": 85,
+      "externalMerged14d": 14,
+      "externalClosed14d": 21,
+      "externalMergeRate": 0.67,
+      "medianMergeHours": 79.8,
+      "score": 83,
       "verdict": "HIGH"
     },
     "pmndrs/zustand": {
       "repo": "pmndrs/zustand",
-      "stars": 59174,
+      "stars": 59177,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1433,59 +1530,59 @@
     },
     "vitejs/vite": {
       "repo": "vitejs/vite",
-      "stars": 85089,
+      "stars": 85123,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 3,
-      "externalClosed14d": 15,
-      "externalMergeRate": 0.2,
-      "medianMergeHours": 0.3,
-      "score": 62,
+      "externalMerged14d": 6,
+      "externalClosed14d": 20,
+      "externalMergeRate": 0.3,
+      "medianMergeHours": 971.4,
+      "score": 64,
       "verdict": "MEDIUM"
     },
     "vitest-dev/vitest": {
       "repo": "vitest-dev/vitest",
-      "stars": 17699,
+      "stars": 17707,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 5,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
+      "externalMerged14d": 1,
+      "externalClosed14d": 6,
+      "externalMergeRate": 0.17,
+      "medianMergeHours": 66.2,
+      "score": 40,
+      "verdict": "MEDIUM"
     },
     "withastro/astro": {
       "repo": "withastro/astro",
-      "stars": 64948,
+      "stars": 64991,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 3,
-      "externalClosed14d": 11,
-      "externalMergeRate": 0.27,
+      "externalMerged14d": 8,
+      "externalClosed14d": 17,
+      "externalMergeRate": 0.47,
       "medianMergeHours": 139.8,
-      "score": 57,
-      "verdict": "MEDIUM"
+      "score": 77,
+      "verdict": "HIGH"
     },
     "vercel/ai": {
       "repo": "vercel/ai",
-      "stars": 28752,
+      "stars": 28786,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 0,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
+      "externalMerged14d": 1,
+      "externalClosed14d": 6,
+      "externalMergeRate": 0.17,
+      "medianMergeHours": 11.4,
+      "score": 47,
+      "verdict": "MEDIUM"
     },
     "triggerdotdev/trigger.dev": {
       "repo": "triggerdotdev/trigger.dev",
-      "stars": 17025,
+      "stars": 17038,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1498,7 +1595,7 @@
     },
     "dubinc/dub": {
       "repo": "dubinc/dub",
-      "stars": 25363,
+      "stars": 25368,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1524,28 +1621,28 @@
     },
     "TanStack/charts": {
       "repo": "TanStack/charts",
-      "stars": 895,
+      "stars": 896,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 0,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
+      "externalMerged14d": 1,
+      "externalClosed14d": 1,
+      "externalMergeRate": 1,
+      "medianMergeHours": 1969.1,
+      "score": 57,
+      "verdict": "MEDIUM"
     },
     "TanStack/ai": {
       "repo": "TanStack/ai",
-      "stars": 3451,
+      "stars": 3457,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 21,
-      "externalClosed14d": 24,
-      "externalMergeRate": 0.88,
-      "medianMergeHours": 19.5,
-      "score": 96,
+      "externalMerged14d": 24,
+      "externalClosed14d": 25,
+      "externalMergeRate": 0.96,
+      "medianMergeHours": 51.2,
+      "score": 92,
       "verdict": "HIGH"
     },
     "TanStack/ranger": {
@@ -1563,33 +1660,33 @@
     },
     "radix-ui/primitives": {
       "repo": "radix-ui/primitives",
-      "stars": 19883,
+      "stars": 19907,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 15,
-      "externalClosed14d": 17,
-      "externalMergeRate": 0.88,
-      "medianMergeHours": 6.2,
-      "score": 96,
+      "externalMerged14d": 12,
+      "externalClosed14d": 15,
+      "externalMergeRate": 0.8,
+      "medianMergeHours": 13.9,
+      "score": 94,
       "verdict": "HIGH"
     },
     "mui/base-ui": {
       "repo": "mui/base-ui",
-      "stars": 11763,
+      "stars": 11770,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 17,
-      "externalClosed14d": 19,
-      "externalMergeRate": 0.89,
-      "medianMergeHours": 14.6,
-      "score": 97,
+      "externalMerged14d": 19,
+      "externalClosed14d": 22,
+      "externalMergeRate": 0.86,
+      "medianMergeHours": 26.1,
+      "score": 96,
       "verdict": "HIGH"
     },
     "pacocoursey/cmdk": {
       "repo": "pacocoursey/cmdk",
-      "stars": 13543,
+      "stars": 13560,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1602,12 +1699,12 @@
     },
     "emilkowalski/sonner": {
       "repo": "emilkowalski/sonner",
-      "stars": 13838,
+      "stars": 13856,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 0,
+      "externalClosed14d": 1,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -1615,7 +1712,7 @@
     },
     "emilkowalski/vaul": {
       "repo": "emilkowalski/vaul",
-      "stars": 8896,
+      "stars": 8899,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1628,12 +1725,12 @@
     },
     "tailwindlabs/tailwindcss": {
       "repo": "tailwindlabs/tailwindcss",
-      "stars": 99291,
+      "stars": 99344,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 1,
+      "externalClosed14d": 9,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -1641,20 +1738,20 @@
     },
     "supabase/supabase-js": {
       "repo": "supabase/supabase-js",
-      "stars": 4651,
+      "stars": 4653,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 3,
-      "externalClosed14d": 5,
-      "externalMergeRate": 0.6,
-      "medianMergeHours": 16.3,
-      "score": 74,
+      "externalMerged14d": 8,
+      "externalClosed14d": 14,
+      "externalMergeRate": 0.57,
+      "medianMergeHours": 305.9,
+      "score": 72,
       "verdict": "HIGH"
     },
     "supabase/agent-skills": {
       "repo": "supabase/agent-skills",
-      "stars": 3302,
+      "stars": 3307,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1672,37 +1769,258 @@
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 9,
-      "externalClosed14d": 13,
-      "externalMergeRate": 0.69,
+      "externalClosed14d": 17,
+      "externalMergeRate": 0.53,
       "medianMergeHours": 44.1,
-      "score": 91,
+      "score": 86,
       "verdict": "HIGH"
     },
     "openclaw/openclaw": {
       "repo": "openclaw/openclaw",
-      "stars": 396926,
+      "stars": 397012,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 2,
-      "externalClosed14d": 2,
+      "externalMerged14d": 3,
+      "externalClosed14d": 3,
       "externalMergeRate": 1,
-      "medianMergeHours": 7.7,
+      "medianMergeHours": 53,
       "score": 79,
       "verdict": "HIGH"
     },
     "thedotmack/claude-mem": {
       "repo": "thedotmack/claude-mem",
-      "stars": 124332,
+      "stars": 124494,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 25,
-      "externalClosed14d": 25,
+      "externalMerged14d": 3,
+      "externalClosed14d": 3,
       "externalMergeRate": 1,
-      "medianMergeHours": 0.6,
+      "medianMergeHours": 0.9,
+      "score": 86,
+      "verdict": "HIGH"
+    },
+    "bytebase/dbhub": {
+      "repo": "bytebase/dbhub",
+      "stars": 4215,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "happier-dev/happier": {
+      "repo": "happier-dev/happier",
+      "stars": 2937,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 21,
+      "externalClosed14d": 23,
+      "externalMergeRate": 0.91,
+      "medianMergeHours": 48,
+      "score": 97,
+      "verdict": "HIGH"
+    },
+    "agentes-chat/agentes-chat": {
+      "repo": "agentes-chat/agentes-chat",
+      "stars": 2509,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 5,
+      "externalClosed14d": 5,
+      "externalMergeRate": 1,
+      "medianMergeHours": 1.5,
       "score": 100,
       "verdict": "HIGH"
+    },
+    "deepseek-ai/deepseek-harness": {
+      "repo": "deepseek-ai/deepseek-harness",
+      "stars": 302045,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "OrchestratorInc/agent-orchestrator": {
+      "repo": "OrchestratorInc/agent-orchestrator",
+      "stars": 16289,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 2,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "nexu-io/opentv": {
+      "repo": "nexu-io/opentv",
+      "stars": 2825,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 20,
+      "externalClosed14d": 21,
+      "externalMergeRate": 0.95,
+      "medianMergeHours": 6,
+      "score": 99,
+      "verdict": "HIGH"
+    },
+    "n8n-io/n8n": {
+      "repo": "n8n-io/n8n",
+      "stars": 215922,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 8,
+      "externalClosed14d": 9,
+      "externalMergeRate": 0.89,
+      "medianMergeHours": 165.9,
+      "score": 90,
+      "verdict": "HIGH"
+    },
+    "remotion-dev/remotion": {
+      "repo": "remotion-dev/remotion",
+      "stars": 82228,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 4,
+      "externalClosed14d": 16,
+      "externalMergeRate": 0.25,
+      "medianMergeHours": 56.5,
+      "score": 64,
+      "verdict": "MEDIUM"
+    },
+    "openobserve/openobserve": {
+      "repo": "openobserve/openobserve",
+      "stars": 23546,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 20,
+      "externalClosed14d": 21,
+      "externalMergeRate": 0.95,
+      "medianMergeHours": 22.1,
+      "score": 99,
+      "verdict": "HIGH"
+    },
+    "l0ng-ai/openidea": {
+      "repo": "l0ng-ai/openidea",
+      "stars": 17828,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 24,
+      "externalClosed14d": 24,
+      "externalMergeRate": 1,
+      "medianMergeHours": 2.2,
+      "score": 100,
+      "verdict": "HIGH"
+    },
+    "code-yeongyu/oh-my-openagent": {
+      "repo": "code-yeongyu/oh-my-openagent",
+      "stars": 71669,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "web-infra-dev/midscene": {
+      "repo": "web-infra-dev/midscene",
+      "stars": 16115,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "dream-num/univer": {
+      "repo": "dream-num/univer",
+      "stars": 32794,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 2,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "shinyobjectz/raea": {
+      "repo": "shinyobjectz/raea",
+      "stars": 7035,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "LibreChat-AI/LibreChat": {
+      "repo": "LibreChat-AI/LibreChat",
+      "stars": 48728,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 2,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "milind-soni/OpenMausBot": {
+      "repo": "milind-soni/OpenMausBot",
+      "stars": 33517,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 7,
+      "externalClosed14d": 9,
+      "externalMergeRate": 0.78,
+      "medianMergeHours": 17.3,
+      "score": 93,
+      "verdict": "HIGH"
+    },
+    "e2e-inc/e2e": {
+      "repo": "e2e-inc/e2e",
+      "stars": 15450,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
     }
   },
   "issueSnapshots": {
@@ -2581,7 +2899,1467 @@
       "commentsCount": 1,
       "hasClaimComment": false,
       "alertedAt": "2026-12-29T11:26:15.271Z"
+    },
+    "openclaw/openclaw#235582": {
+      "repo": "openclaw/openclaw",
+      "number": 235582,
+      "labels": [
+        "clawsweeper:intake:bug",
+        "clawsweeper:intake:needs-repro"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92344": {
+      "repo": "stablyai/orca",
+      "number": 92344,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92343": {
+      "repo": "stablyai/orca",
+      "number": 92343,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92341": {
+      "repo": "stablyai/orca",
+      "number": 92341,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92340": {
+      "repo": "stablyai/orca",
+      "number": 92340,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92337": {
+      "repo": "stablyai/orca",
+      "number": 92337,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92336": {
+      "repo": "stablyai/orca",
+      "number": 92336,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92335": {
+      "repo": "stablyai/orca",
+      "number": 92335,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92334": {
+      "repo": "stablyai/orca",
+      "number": 92334,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92333": {
+      "repo": "stablyai/orca",
+      "number": 92333,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3978": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3978,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "nexu-io/opentv#1211": {
+      "repo": "nexu-io/opentv",
+      "number": 1211,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "happier-dev/happier#1299": {
+      "repo": "happier-dev/happier",
+      "number": 1299,
+      "labels": [
+        "type: bug",
+        "stage:dev"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "nexu-io/opentv#1223": {
+      "repo": "nexu-io/opentv",
+      "number": 1223,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "nexu-io/opentv#1195": {
+      "repo": "nexu-io/opentv",
+      "number": 1195,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "l0ng-ai/openidea#14774": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14774,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#278": {
+      "repo": "TanStack/charts",
+      "number": 278,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "typescript",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12350": {
+      "repo": "vitest-dev/vitest",
+      "number": 12350,
+      "labels": [
+        "feat: coverage"
+      ],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "ui"
+      ],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#292": {
+      "repo": "TanStack/charts",
+      "number": 292,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#286": {
+      "repo": "TanStack/charts",
+      "number": 286,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#291": {
+      "repo": "TanStack/charts",
+      "number": 291,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12435": {
+      "repo": "vitest-dev/vitest",
+      "number": 12435,
+      "labels": [
+        "pending triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12419": {
+      "repo": "vitest-dev/vitest",
+      "number": 12419,
+      "labels": [
+        "pending triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12417": {
+      "repo": "vitest-dev/vitest",
+      "number": 12417,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12416": {
+      "repo": "vitest-dev/vitest",
+      "number": 12416,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12402": {
+      "repo": "vitest-dev/vitest",
+      "number": 12402,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12388": {
+      "repo": "vitest-dev/vitest",
+      "number": 12388,
+      "labels": [
+        "pending triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12387": {
+      "repo": "vitest-dev/vitest",
+      "number": 12387,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vercel/ai#26883": {
+      "repo": "vercel/ai",
+      "number": 26883,
+      "labels": [
+        "task-identify-issue-type-done",
+        "factory-active",
+        "task-identify-harness-labels-done",
+        "discovery:audit"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vercel/ai#26870": {
+      "repo": "vercel/ai",
+      "number": 26870,
+      "labels": [
+        "task-identify-issue-type-done",
+        "factory-active",
+        "harness/acp",
+        "task-identify-harness-labels-done"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vercel/ai#26853": {
+      "repo": "vercel/ai",
+      "number": 26853,
+      "labels": [
+        "task-identify-issue-type-done",
+        "factory-active",
+        "task-identify-harness-labels-done"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "typescript",
+        "next",
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92328": {
+      "repo": "stablyai/orca",
+      "number": 92328,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "pingdotgg/t3code#68536": {
+      "repo": "pingdotgg/t3code",
+      "number": 68536,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "pingdotgg/t3code#68535": {
+      "repo": "pingdotgg/t3code",
+      "number": 68535,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "happier-dev/happier#1341": {
+      "repo": "happier-dev/happier",
+      "number": 1341,
+      "labels": [
+        "needs:maintainer"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "happier-dev/happier#1338": {
+      "repo": "happier-dev/happier",
+      "number": 1338,
+      "labels": [
+        "needs:maintainer"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "happier-dev/happier#1337": {
+      "repo": "happier-dev/happier",
+      "number": 1337,
+      "labels": [
+        "needs:maintainer"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "nexu-io/opentv#1196": {
+      "repo": "nexu-io/opentv",
+      "number": 1196,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "nexu-io/opentv#1194": {
+      "repo": "nexu-io/opentv",
+      "number": 1194,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "n8n-io/n8n#48879": {
+      "repo": "n8n-io/n8n",
+      "number": 48879,
+      "labels": [
+        "status:in-linear"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "n8n-io/n8n#48848": {
+      "repo": "n8n-io/n8n",
+      "number": 48848,
+      "labels": [
+        "status:in-linear"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "n8n-io/n8n#48830": {
+      "repo": "n8n-io/n8n",
+      "number": 48830,
+      "labels": [
+        "status:in-linear"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "l0ng-ai/openidea#14792": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14792,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "l0ng-ai/openidea#14782": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14782,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11089": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11089,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#10986": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 10986,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#288": {
+      "repo": "TanStack/charts",
+      "number": 288,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#282": {
+      "repo": "TanStack/charts",
+      "number": 282,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#271": {
+      "repo": "TanStack/charts",
+      "number": 271,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12425": {
+      "repo": "vitest-dev/vitest",
+      "number": 12425,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12369": {
+      "repo": "vitest-dev/vitest",
+      "number": 12369,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12329": {
+      "repo": "vitest-dev/vitest",
+      "number": 12329,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vercel/ai#26898": {
+      "repo": "vercel/ai",
+      "number": 26898,
+      "labels": [
+        "task-identify-issue-type-done",
+        "factory-active",
+        "task-identify-harness-labels-done",
+        "discovery:other"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 4,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92350": {
+      "repo": "stablyai/orca",
+      "number": 92350,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "happier-dev/happier#1302": {
+      "repo": "happier-dev/happier",
+      "number": 1302,
+      "labels": [
+        "stage:dev"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "happier-dev/happier#1297": {
+      "repo": "happier-dev/happier",
+      "number": 1297,
+      "labels": [
+        "stage:dev"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "happier-dev/happier#1295": {
+      "repo": "happier-dev/happier",
+      "number": 1295,
+      "labels": [
+        "stage:dev"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3311": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3311,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "nexu-io/opentv#1210": {
+      "repo": "nexu-io/opentv",
+      "number": 1210,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "l0ng-ai/openidea#14806": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14806,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#284": {
+      "repo": "TanStack/charts",
+      "number": 284,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "paperclipai/paperclip#27785": {
+      "repo": "paperclipai/paperclip",
+      "number": 27785,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "happier-dev/happier#1316": {
+      "repo": "happier-dev/happier",
+      "number": 1316,
+      "labels": [
+        "needs:maintainer"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "nexu-io/opentv#1209": {
+      "repo": "nexu-io/opentv",
+      "number": 1209,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "nexu-io/opentv#1208": {
+      "repo": "nexu-io/opentv",
+      "number": 1208,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "l0ng-ai/openidea#14764": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14764,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "l0ng-ai/openidea#14763": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14763,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11086": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11086,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#281": {
+      "repo": "TanStack/charts",
+      "number": 281,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12389": {
+      "repo": "vitest-dev/vitest",
+      "number": 12389,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "vitest",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92338": {
+      "repo": "stablyai/orca",
+      "number": 92338,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3956": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3956,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3805": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3805,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3265": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3265,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "react",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11092": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11092,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11088": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11088,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "react",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11080": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11080,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11069": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11069,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#279": {
+      "repo": "TanStack/charts",
+      "number": 279,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92339": {
+      "repo": "stablyai/orca",
+      "number": 92339,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "stablyai/orca#92331": {
+      "repo": "stablyai/orca",
+      "number": 92331,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3959": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3959,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "l0ng-ai/openidea#14765": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14765,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11094": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11094,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11093": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11093,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11087": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11087,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#11034": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11034,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "milind-soni/OpenMausBot#10992": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 10992,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3957": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3957,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3955": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3955,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3851": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3851,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3806": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3806,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "agentes-chat/agentes-chat#3363": {
+      "repo": "agentes-chat/agentes-chat",
+      "number": 3363,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#283": {
+      "repo": "TanStack/charts",
+      "number": 283,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#280": {
+      "repo": "TanStack/charts",
+      "number": 280,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "TanStack/charts#272": {
+      "repo": "TanStack/charts",
+      "number": 272,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
+    },
+    "vitest-dev/vitest#12351": {
+      "repo": "vitest-dev/vitest",
+      "number": 12351,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "vitest",
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": true,
+      "alertedAt": "2026-12-29T11:32:12.198Z"
     }
   },
-  "consecutiveLowRepoRuns": {}
+  "consecutiveLowRepoRuns": {
+    "TanStack/query": 0,
+    "TanStack/table": 1,
+    "TanStack/virtual": 0,
+    "TanStack/cli": 0,
+    "TanStack/router": 1,
+    "TanStack/form": 0,
+    "TanStack/db": 1,
+    "TanStack/pacer": 0,
+    "TanStack/store": 0,
+    "TanStack/charts": 0,
+    "TanStack/ai": 0,
+    "TanStack/ranger": 1,
+    "hoppscotch/hoppscotch": 1,
+    "refinedev/refine": 1,
+    "mantinedev/mantine": 1,
+    "calcom/cal.com": 1,
+    "medusajs/medusa": 0,
+    "shadcn-ui/ui": 1,
+    "radix-ui/primitives": 0,
+    "mui/base-ui": 0,
+    "pacocoursey/cmdk": 1,
+    "emilkowalski/sonner": 1,
+    "emilkowalski/vaul": 1,
+    "tailwindlabs/tailwindcss": 1,
+    "chakra-ui/chakra-ui": 0,
+    "excalidraw/excalidraw": 1,
+    "lucide-icons/lucide": 0,
+    "storybookjs/storybook": 0,
+    "supabase/supabase": 1,
+    "supabase/supabase-js": 0,
+    "supabase/agent-skills": 1,
+    "supabase/mcp": 0,
+    "openclaw/openclaw": 0,
+    "thedotmack/claude-mem": 0,
+    "trpc/trpc": 0,
+    "pmndrs/zustand": 1,
+    "vitejs/vite": 0,
+    "vitest-dev/vitest": 0,
+    "withastro/astro": 0,
+    "vercel/ai": 0,
+    "triggerdotdev/trigger.dev": 1,
+    "dubinc/dub": 1,
+    "stablyai/orca": 0,
+    "meta/astryx": 0,
+    "pingdotgg/t3code": 0,
+    "makecindy/cindy": 0,
+    "morluto/rea": 0,
+    "antares-sql/antares": 0,
+    "mvschwarz/openrig": 0,
+    "anywhere-labs/Agents-Anywhere": 0,
+    "koala73/worldmonitor": 1,
+    "cheaper-inference/OmniRoute": 0,
+    "QwenLM/qwen-code": 1,
+    "langwatch/langwatch": 0,
+    "chibisafe/chibisafe": 0,
+    "paperclipai/paperclip": 0,
+    "elie222/rakazo": 0,
+    "kriasoft/react-starter-kit": 0,
+    "happier-dev/happier": 0,
+    "agentes-chat/agentes-chat": 0,
+    "nexu-io/opentv": 0,
+    "n8n-io/n8n": 0,
+    "openobserve/openobserve": 0,
+    "l0ng-ai/openidea": 0,
+    "milind-soni/OpenMausBot": 0,
+    "openbot-hub/openbot": 0
+  }
 }
