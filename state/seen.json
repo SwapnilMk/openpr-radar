@@ -977,13 +977,138 @@
     "pingdotgg/t3code#68634",
     "paperclipai/paperclip#27839",
     "makecindy/cindy#28648",
-    "l0ng-ai/openidea#14855"
+    "l0ng-ai/openidea#14855",
+    "l0ng-ai/openidea#15005",
+    "paperclipai/paperclip#27919",
+    "l0ng-ai/openidea#15056",
+    "melgarafael/DeskcommCRM#7381",
+    "nexu-io/open-design#10412",
+    "nexu-io/open-design#10343",
+    "nexu-io/open-design#10194",
+    "openclaw/openclaw#235877",
+    "morluto/rea#26582",
+    "elie222/rakazo#11310",
+    "happier-dev/happier#1344",
+    "l0ng-ai/openidea#14991",
+    "nexu-io/open-design#10413",
+    "nexu-io/open-design#10214",
+    "nexu-io/open-design#10211",
+    "nexu-io/open-design#10210",
+    "nexu-io/open-design#10209",
+    "heygen-com/hyperframes#11228",
+    "pulumi/examples#1728",
+    "mui/base-ui#6751",
+    "supabase/mcp#800",
+    "openclaw/openclaw#235904",
+    "openclaw/openclaw#235900",
+    "vitest-dev/vitest#12450",
+    "stablyai/orca#94036",
+    "pingdotgg/t3code#68913",
+    "pingdotgg/t3code#68905",
+    "pingdotgg/t3code#68876",
+    "pingdotgg/t3code#68868",
+    "pingdotgg/t3code#68863",
+    "l0ng-ai/openidea#15070",
+    "l0ng-ai/openidea#15069",
+    "l0ng-ai/openidea#15042",
+    "nexu-io/open-design#10208",
+    "nexu-io/open-design#10193",
+    "deepcoldy/botmux#6793",
+    "deepcoldy/botmux#6787",
+    "pulumi/examples#3016",
+    "twentyhq/twenty#34644",
+    "twentyhq/twenty#34588",
+    "twentyhq/twenty#34543",
+    "twentyhq/twenty#34507",
+    "CopilotKit/OpenBot#4591",
+    "supabase/mcp#806",
+    "openclaw/openclaw#235895",
+    "openclaw/openclaw#235864",
+    "pingdotgg/t3code#68884",
+    "pingdotgg/t3code#68875",
+    "anywhere-labs/Agents-Anywhere#1480",
+    "paperclipai/paperclip#27963",
+    "paperclipai/paperclip#27934",
+    "paperclipai/paperclip#27910",
+    "l0ng-ai/openidea#15057",
+    "milind-soni/OpenMausBot#11139",
+    "melgarafael/DeskcommCRM#7392",
+    "melgarafael/DeskcommCRM#7386",
+    "melgarafael/DeskcommCRM#7380",
+    "deepcoldy/botmux#6784",
+    "heygen-com/hyperframes#11151",
+    "twentyhq/twenty#34579",
+    "twentyhq/twenty#34538",
+    "twentyhq/twenty#34509",
+    "twentyhq/twenty#34508",
+    "twentyhq/twenty#34506",
+    "twentyhq/twenty#34505",
+    "twentyhq/twenty#34456",
+    "NangoHQ/nango#8624",
+    "openclaw/openclaw#235875",
+    "mvschwarz/openrig#5798",
+    "paperclipai/paperclip#27964",
+    "paperclipai/paperclip#27961",
+    "paperclipai/paperclip#27913",
+    "paperclipai/paperclip#27911",
+    "paperclipai/paperclip#27909",
+    "nexu-io/open-design#10349",
+    "deepcoldy/botmux#6808",
+    "pulumi/examples#3003",
+    "NangoHQ/nango#8828",
+    "NangoHQ/nango#8813",
+    "NangoHQ/nango#8804",
+    "NangoHQ/nango#8800",
+    "NangoHQ/nango#8623",
+    "vercel/ai#26921",
+    "stablyai/orca#94010",
+    "microsoft/rushstack#6237",
+    "NangoHQ/nango#8812",
+    "NangoHQ/nango#8782",
+    "supabase/supabase#56080",
+    "supabase/supabase#56078",
+    "openclaw/openclaw#235874",
+    "stablyai/orca#94019",
+    "stablyai/orca#94011",
+    "paperclipai/paperclip#27962",
+    "paperclipai/paperclip#27935",
+    "paperclipai/paperclip#27912",
+    "nexu-io/opentv#1256",
+    "l0ng-ai/openidea#15068",
+    "l0ng-ai/openidea#15043",
+    "melgarafael/DeskcommCRM#7393",
+    "melgarafael/DeskcommCRM#7391",
+    "melgarafael/DeskcommCRM#7390",
+    "melgarafael/DeskcommCRM#7388",
+    "melgarafael/DeskcommCRM#7384",
+    "melgarafael/DeskcommCRM#7383",
+    "melgarafael/DeskcommCRM#7382",
+    "melgarafael/DeskcommCRM#7378",
+    "deepcoldy/botmux#6791",
+    "heygen-com/hyperframes#11126",
+    "pulumi/examples#2189",
+    "NangoHQ/nango#8901",
+    "supabase/supabase#56058",
+    "paperclipai/paperclip#27965",
+    "l0ng-ai/openidea#14929",
+    "melgarafael/DeskcommCRM#7394",
+    "melgarafael/DeskcommCRM#7385",
+    "melgarafael/DeskcommCRM#7379",
+    "deepcoldy/botmux#6861",
+    "deepcoldy/botmux#6825",
+    "heygen-com/hyperframes#11167",
+    "CopilotKit/OpenBot#4594",
+    "CopilotKit/OpenBot#4574",
+    "CopilotKit/OpenBot#4573",
+    "CopilotKit/OpenBot#4564",
+    "microsoft/rushstack#6192",
+    "Lin-arm/GKD_subscription#529"
   ],
   "trackedPrSignatures": {
     "TanStack/table#6752": "OPEN||3",
     "openclaw/openclaw#234707": "OPEN||3"
   },
-  "lastRunAt": "2026-12-29T18:58:48.962Z",
+  "lastRunAt": "2026-12-30T00:06:40.512Z",
   "repoAnalyses": {
     "TanStack/query": {
       "repo": "TanStack/query",
@@ -991,16 +1116,16 @@
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 11,
-      "externalClosed14d": 20,
-      "externalMergeRate": 0.55,
-      "medianMergeHours": 5.7,
-      "score": 87,
+      "externalMerged14d": 10,
+      "externalClosed14d": 19,
+      "externalMergeRate": 0.53,
+      "medianMergeHours": 12.4,
+      "score": 86,
       "verdict": "HIGH"
     },
     "TanStack/table": {
       "repo": "TanStack/table",
-      "stars": 28920,
+      "stars": 28922,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1013,7 +1138,7 @@
     },
     "TanStack/virtual": {
       "repo": "TanStack/virtual",
-      "stars": 7274,
+      "stars": 7275,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1039,7 +1164,7 @@
     },
     "hoppscotch/hoppscotch": {
       "repo": "hoppscotch/hoppscotch",
-      "stars": 81246,
+      "stars": 81251,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1052,7 +1177,7 @@
     },
     "refinedev/refine": {
       "repo": "refinedev/refine",
-      "stars": 36179,
+      "stars": 36181,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1065,20 +1190,20 @@
     },
     "mantinedev/mantine": {
       "repo": "mantinedev/mantine",
-      "stars": 32154,
+      "stars": 32155,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
+      "externalMerged14d": 19,
       "externalClosed14d": 25,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
+      "externalMergeRate": 0.76,
+      "medianMergeHours": 64.4,
+      "score": 86,
+      "verdict": "HIGH"
     },
     "calcom/cal.com": {
       "repo": "calcom/cal.com",
-      "stars": 51180,
+      "stars": 51178,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1095,103 +1220,103 @@
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 4,
-      "externalClosed14d": 6,
-      "externalMergeRate": 0.67,
-      "medianMergeHours": 119.8,
-      "score": 76,
+      "externalMerged14d": 8,
+      "externalClosed14d": 9,
+      "externalMergeRate": 0.89,
+      "medianMergeHours": 154.9,
+      "score": 90,
       "verdict": "HIGH"
     },
     "stablyai/orca": {
       "repo": "stablyai/orca",
-      "stars": 221796,
-      "archived": false,
-      "externalPrsAllowed": true,
-      "blockReason": null,
-      "externalMerged14d": 17,
-      "externalClosed14d": 25,
-      "externalMergeRate": 0.68,
-      "medianMergeHours": 1.6,
-      "score": 90,
-      "verdict": "HIGH"
-    },
-    "meta/astryx": {
-      "repo": "meta/astryx",
-      "stars": 38205,
+      "stars": 222932,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 19,
-      "externalClosed14d": 22,
-      "externalMergeRate": 0.86,
-      "medianMergeHours": 75.4,
-      "score": 89,
+      "externalClosed14d": 23,
+      "externalMergeRate": 0.83,
+      "medianMergeHours": 1.4,
+      "score": 95,
+      "verdict": "HIGH"
+    },
+    "meta/astryx": {
+      "repo": "meta/astryx",
+      "stars": 38251,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 13,
+      "externalClosed14d": 13,
+      "externalMergeRate": 1,
+      "medianMergeHours": 91,
+      "score": 93,
       "verdict": "HIGH"
     },
     "pingdotgg/t3code": {
       "repo": "pingdotgg/t3code",
-      "stars": 116249,
+      "stars": 117087,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 12,
-      "externalClosed14d": 18,
-      "externalMergeRate": 0.67,
-      "medianMergeHours": 4.8,
-      "score": 90,
+      "externalMerged14d": 6,
+      "externalClosed14d": 14,
+      "externalMergeRate": 0.43,
+      "medianMergeHours": 8.1,
+      "score": 83,
       "verdict": "HIGH"
     },
     "makecindy/cindy": {
       "repo": "makecindy/cindy",
-      "stars": 11763,
+      "stars": 11780,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 11,
-      "externalClosed14d": 11,
+      "externalMerged14d": 17,
+      "externalClosed14d": 17,
       "externalMergeRate": 1,
-      "medianMergeHours": 3.9,
+      "medianMergeHours": 33,
       "score": 100,
       "verdict": "HIGH"
     },
     "morluto/rea": {
       "repo": "morluto/rea",
-      "stars": 514931,
+      "stars": 515612,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 5,
-      "externalClosed14d": 5,
+      "externalMerged14d": 2,
+      "externalClosed14d": 2,
       "externalMergeRate": 1,
-      "medianMergeHours": 2.3,
-      "score": 100,
+      "medianMergeHours": 22.6,
+      "score": 79,
       "verdict": "HIGH"
     },
     "openbot-hub/openbot": {
       "repo": "openbot-hub/openbot",
-      "stars": 20226,
+      "stars": 20406,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 4,
-      "externalClosed14d": 4,
-      "externalMergeRate": 1,
-      "medianMergeHours": 17.5,
-      "score": 93,
-      "verdict": "HIGH"
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
     },
     "twentyhq/twenty": {
       "repo": "twentyhq/twenty",
-      "stars": 62927,
+      "stars": 62939,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 1,
-      "externalClosed14d": 1,
+      "externalMerged14d": 3,
+      "externalClosed14d": 3,
       "externalMergeRate": 1,
-      "medianMergeHours": 307.5,
-      "score": 57,
-      "verdict": "MEDIUM"
+      "medianMergeHours": 4.5,
+      "score": 86,
+      "verdict": "HIGH"
     },
     "antares-sql/antares": {
       "repo": "antares-sql/antares",
@@ -1199,29 +1324,29 @@
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 16,
-      "externalClosed14d": 16,
+      "externalMerged14d": 17,
+      "externalClosed14d": 17,
       "externalMergeRate": 1,
-      "medianMergeHours": 7.4,
+      "medianMergeHours": 7,
       "score": 100,
       "verdict": "HIGH"
     },
     "mvschwarz/openrig": {
       "repo": "mvschwarz/openrig",
-      "stars": 9205,
+      "stars": 9212,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 14,
-      "externalClosed14d": 15,
-      "externalMergeRate": 0.93,
-      "medianMergeHours": 148.2,
-      "score": 91,
+      "externalMerged14d": 8,
+      "externalClosed14d": 8,
+      "externalMergeRate": 1,
+      "medianMergeHours": 132.8,
+      "score": 93,
       "verdict": "HIGH"
     },
     "anywhere-labs/Agents-Anywhere": {
       "repo": "anywhere-labs/Agents-Anywhere",
-      "stars": 4380,
+      "stars": 4389,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1247,33 +1372,7 @@
     },
     "koala73/worldmonitor": {
       "repo": "koala73/worldmonitor",
-      "stars": 96409,
-      "archived": false,
-      "externalPrsAllowed": true,
-      "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 3,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
-    },
-    "cheaper-inference/OmniRoute": {
-      "repo": "cheaper-inference/OmniRoute",
-      "stars": 97537,
-      "archived": false,
-      "externalPrsAllowed": true,
-      "blockReason": null,
-      "externalMerged14d": 8,
-      "externalClosed14d": 9,
-      "externalMergeRate": 0.89,
-      "medianMergeHours": 18.5,
-      "score": 97,
-      "verdict": "HIGH"
-    },
-    "QwenLM/qwen-code": {
-      "repo": "QwenLM/qwen-code",
-      "stars": 31668,
+      "stars": 96457,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1283,6 +1382,32 @@
       "medianMergeHours": null,
       "score": 20,
       "verdict": "LOW"
+    },
+    "cheaper-inference/OmniRoute": {
+      "repo": "cheaper-inference/OmniRoute",
+      "stars": 97719,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 13,
+      "externalClosed14d": 13,
+      "externalMergeRate": 1,
+      "medianMergeHours": 3.2,
+      "score": 100,
+      "verdict": "HIGH"
+    },
+    "QwenLM/qwen-code": {
+      "repo": "QwenLM/qwen-code",
+      "stars": 31678,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 1,
+      "externalClosed14d": 1,
+      "externalMergeRate": 1,
+      "medianMergeHours": 2.4,
+      "score": 72,
+      "verdict": "HIGH"
     },
     "ParadevAI/Paradev": {
       "repo": "ParadevAI/Paradev",
@@ -1312,20 +1437,20 @@
     },
     "langwatch/langwatch": {
       "repo": "langwatch/langwatch",
-      "stars": 5113,
+      "stars": 5115,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 10,
-      "externalClosed14d": 18,
-      "externalMergeRate": 0.56,
-      "medianMergeHours": 23.4,
+      "externalMerged14d": 11,
+      "externalClosed14d": 20,
+      "externalMergeRate": 0.55,
+      "medianMergeHours": 18.5,
       "score": 87,
       "verdict": "HIGH"
     },
     "chibisafe/chibisafe": {
       "repo": "chibisafe/chibisafe",
-      "stars": 2833,
+      "stars": 2832,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1351,15 +1476,15 @@
     },
     "paperclipai/paperclip": {
       "repo": "paperclipai/paperclip",
-      "stars": 125128,
+      "stars": 125277,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 3,
-      "externalClosed14d": 4,
-      "externalMergeRate": 0.75,
+      "externalMerged14d": 17,
+      "externalClosed14d": 18,
+      "externalMergeRate": 0.94,
       "medianMergeHours": 0.3,
-      "score": 79,
+      "score": 98,
       "verdict": "HIGH"
     },
     "lidge-jun/opencodex": {
@@ -1390,15 +1515,15 @@
     },
     "elie222/rakazo": {
       "repo": "elie222/rakazo",
-      "stars": 12814,
+      "stars": 12839,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 1,
-      "externalClosed14d": 1,
+      "externalMerged14d": 14,
+      "externalClosed14d": 14,
       "externalMergeRate": 1,
-      "medianMergeHours": 0.1,
-      "score": 72,
+      "medianMergeHours": 19.7,
+      "score": 100,
       "verdict": "HIGH"
     },
     "kriasoft/react-starter-kit": {
@@ -1407,11 +1532,11 @@
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 4,
-      "externalClosed14d": 5,
-      "externalMergeRate": 0.8,
-      "medianMergeHours": 5.5,
-      "score": 87,
+      "externalMerged14d": 1,
+      "externalClosed14d": 1,
+      "externalMergeRate": 1,
+      "medianMergeHours": 29.2,
+      "score": 72,
       "verdict": "HIGH"
     },
     "mattpocock/sandcastle": {
@@ -1429,15 +1554,15 @@
     },
     "TanStack/router": {
       "repo": "TanStack/router",
-      "stars": 15508,
+      "stars": 15511,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 2,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
+      "externalMerged14d": 1,
+      "externalClosed14d": 6,
+      "externalMergeRate": 0.17,
+      "medianMergeHours": 185.9,
+      "score": 32,
       "verdict": "LOW"
     },
     "TanStack/form": {
@@ -1473,15 +1598,15 @@
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 2,
-      "externalClosed14d": 3,
-      "externalMergeRate": 0.67,
+      "externalClosed14d": 2,
+      "externalMergeRate": 1,
       "medianMergeHours": 357.4,
-      "score": 54,
+      "score": 64,
       "verdict": "MEDIUM"
     },
     "shadcn-ui/ui": {
       "repo": "shadcn-ui/ui",
-      "stars": 131935,
+      "stars": 131983,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1494,25 +1619,25 @@
     },
     "chakra-ui/chakra-ui": {
       "repo": "chakra-ui/chakra-ui",
-      "stars": 40846,
+      "stars": 40845,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 12,
-      "externalClosed14d": 17,
-      "externalMergeRate": 0.71,
-      "medianMergeHours": 29.7,
-      "score": 91,
+      "externalMerged14d": 5,
+      "externalClosed14d": 10,
+      "externalMergeRate": 0.5,
+      "medianMergeHours": 3.2,
+      "score": 85,
       "verdict": "HIGH"
     },
     "excalidraw/excalidraw": {
       "repo": "excalidraw/excalidraw",
-      "stars": 138290,
+      "stars": 138307,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 17,
+      "externalClosed14d": 20,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -1520,59 +1645,59 @@
     },
     "lucide-icons/lucide": {
       "repo": "lucide-icons/lucide",
-      "stars": 26841,
+      "stars": 26849,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 6,
-      "externalClosed14d": 9,
-      "externalMergeRate": 0.67,
+      "externalMerged14d": 11,
+      "externalClosed14d": 18,
+      "externalMergeRate": 0.61,
       "medianMergeHours": 20.5,
-      "score": 90,
+      "score": 88,
       "verdict": "HIGH"
     },
     "storybookjs/storybook": {
       "repo": "storybookjs/storybook",
-      "stars": 92123,
+      "stars": 92110,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 18,
-      "externalClosed14d": 20,
-      "externalMergeRate": 0.9,
+      "externalClosed14d": 22,
+      "externalMergeRate": 0.82,
       "medianMergeHours": 562,
-      "score": 82,
+      "score": 80,
       "verdict": "HIGH"
     },
     "supabase/supabase": {
       "repo": "supabase/supabase",
-      "stars": 116587,
+      "stars": 116603,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 2,
-      "externalClosed14d": 11,
-      "externalMergeRate": 0.18,
-      "medianMergeHours": 1412.3,
-      "score": 39,
-      "verdict": "LOW"
+      "externalMerged14d": 5,
+      "externalClosed14d": 10,
+      "externalMergeRate": 0.5,
+      "medianMergeHours": 13.8,
+      "score": 85,
+      "verdict": "HIGH"
     },
     "trpc/trpc": {
       "repo": "trpc/trpc",
-      "stars": 41148,
+      "stars": 41143,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 14,
-      "externalClosed14d": 21,
-      "externalMergeRate": 0.67,
-      "medianMergeHours": 79.8,
+      "externalMerged14d": 15,
+      "externalClosed14d": 22,
+      "externalMergeRate": 0.68,
+      "medianMergeHours": 77.6,
       "score": 83,
       "verdict": "HIGH"
     },
     "pmndrs/zustand": {
       "repo": "pmndrs/zustand",
-      "stars": 59177,
+      "stars": 59164,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1585,7 +1710,7 @@
     },
     "vitejs/vite": {
       "repo": "vitejs/vite",
-      "stars": 85123,
+      "stars": 85125,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1598,33 +1723,33 @@
     },
     "vitest-dev/vitest": {
       "repo": "vitest-dev/vitest",
-      "stars": 17707,
+      "stars": 17694,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 1,
-      "externalClosed14d": 6,
-      "externalMergeRate": 0.17,
+      "externalMerged14d": 4,
+      "externalClosed14d": 7,
+      "externalMergeRate": 0.57,
       "medianMergeHours": 66.2,
-      "score": 40,
-      "verdict": "MEDIUM"
+      "score": 73,
+      "verdict": "HIGH"
     },
     "withastro/astro": {
       "repo": "withastro/astro",
-      "stars": 64991,
+      "stars": 65010,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 8,
-      "externalClosed14d": 17,
-      "externalMergeRate": 0.47,
-      "medianMergeHours": 139.8,
-      "score": 77,
+      "externalMerged14d": 9,
+      "externalClosed14d": 18,
+      "externalMergeRate": 0.5,
+      "medianMergeHours": 7.5,
+      "score": 85,
       "verdict": "HIGH"
     },
     "vercel/ai": {
       "repo": "vercel/ai",
-      "stars": 28786,
+      "stars": 28793,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1637,7 +1762,7 @@
     },
     "triggerdotdev/trigger.dev": {
       "repo": "triggerdotdev/trigger.dev",
-      "stars": 17038,
+      "stars": 17040,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1696,8 +1821,8 @@
       "externalMerged14d": 24,
       "externalClosed14d": 25,
       "externalMergeRate": 0.96,
-      "medianMergeHours": 51.2,
-      "score": 92,
+      "medianMergeHours": 6.8,
+      "score": 99,
       "verdict": "HIGH"
     },
     "TanStack/ranger": {
@@ -1715,7 +1840,7 @@
     },
     "radix-ui/primitives": {
       "repo": "radix-ui/primitives",
-      "stars": 19907,
+      "stars": 19944,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1728,12 +1853,12 @@
     },
     "mui/base-ui": {
       "repo": "mui/base-ui",
-      "stars": 11770,
+      "stars": 11782,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 19,
-      "externalClosed14d": 22,
+      "externalMerged14d": 18,
+      "externalClosed14d": 21,
       "externalMergeRate": 0.86,
       "medianMergeHours": 26.1,
       "score": 96,
@@ -1741,7 +1866,7 @@
     },
     "pacocoursey/cmdk": {
       "repo": "pacocoursey/cmdk",
-      "stars": 13560,
+      "stars": 13583,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1754,7 +1879,7 @@
     },
     "emilkowalski/sonner": {
       "repo": "emilkowalski/sonner",
-      "stars": 13856,
+      "stars": 13859,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1767,7 +1892,7 @@
     },
     "emilkowalski/vaul": {
       "repo": "emilkowalski/vaul",
-      "stars": 8899,
+      "stars": 8901,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1780,7 +1905,7 @@
     },
     "tailwindlabs/tailwindcss": {
       "repo": "tailwindlabs/tailwindcss",
-      "stars": 99344,
+      "stars": 99345,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1806,7 +1931,7 @@
     },
     "supabase/agent-skills": {
       "repo": "supabase/agent-skills",
-      "stars": 3307,
+      "stars": 3313,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1819,7 +1944,7 @@
     },
     "supabase/mcp": {
       "repo": "supabase/mcp",
-      "stars": 3076,
+      "stars": 3077,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1832,28 +1957,28 @@
     },
     "openclaw/openclaw": {
       "repo": "openclaw/openclaw",
-      "stars": 397012,
+      "stars": 397049,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 3,
-      "externalClosed14d": 3,
-      "externalMergeRate": 1,
-      "medianMergeHours": 53,
-      "score": 79,
+      "externalMerged14d": 7,
+      "externalClosed14d": 10,
+      "externalMergeRate": 0.7,
+      "medianMergeHours": 58.5,
+      "score": 84,
       "verdict": "HIGH"
     },
     "thedotmack/claude-mem": {
       "repo": "thedotmack/claude-mem",
-      "stars": 124494,
+      "stars": 124557,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 3,
-      "externalClosed14d": 3,
+      "externalMerged14d": 20,
+      "externalClosed14d": 20,
       "externalMergeRate": 1,
-      "medianMergeHours": 0.9,
-      "score": 86,
+      "medianMergeHours": 0.8,
+      "score": 100,
       "verdict": "HIGH"
     },
     "bytebase/dbhub": {
@@ -1871,7 +1996,7 @@
     },
     "happier-dev/happier": {
       "repo": "happier-dev/happier",
-      "stars": 2937,
+      "stars": 2947,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
@@ -1884,16 +2009,16 @@
     },
     "agentes-chat/agentes-chat": {
       "repo": "agentes-chat/agentes-chat",
-      "stars": 2509,
+      "stars": 2516,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 5,
-      "externalClosed14d": 5,
-      "externalMergeRate": 1,
-      "medianMergeHours": 1.5,
-      "score": 100,
-      "verdict": "HIGH"
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
     },
     "deepseek-ai/deepseek-harness": {
       "repo": "deepseek-ai/deepseek-harness",
@@ -1910,12 +2035,12 @@
     },
     "OrchestratorInc/agent-orchestrator": {
       "repo": "OrchestratorInc/agent-orchestrator",
-      "stars": 16289,
+      "stars": 16307,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
       "externalMerged14d": 0,
-      "externalClosed14d": 2,
+      "externalClosed14d": 4,
       "externalMergeRate": 0,
       "medianMergeHours": null,
       "score": 20,
@@ -1923,28 +2048,28 @@
     },
     "nexu-io/opentv": {
       "repo": "nexu-io/opentv",
-      "stars": 2825,
+      "stars": 2868,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 20,
-      "externalClosed14d": 21,
-      "externalMergeRate": 0.95,
-      "medianMergeHours": 6,
-      "score": 99,
+      "externalMerged14d": 16,
+      "externalClosed14d": 18,
+      "externalMergeRate": 0.89,
+      "medianMergeHours": 1.2,
+      "score": 97,
       "verdict": "HIGH"
     },
     "n8n-io/n8n": {
       "repo": "n8n-io/n8n",
-      "stars": 215922,
+      "stars": 215971,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 8,
-      "externalClosed14d": 9,
-      "externalMergeRate": 0.89,
-      "medianMergeHours": 165.9,
-      "score": 90,
+      "externalMerged14d": 14,
+      "externalClosed14d": 19,
+      "externalMergeRate": 0.74,
+      "medianMergeHours": 132.7,
+      "score": 85,
       "verdict": "HIGH"
     },
     "remotion-dev/remotion": {
@@ -1962,42 +2087,42 @@
     },
     "openobserve/openobserve": {
       "repo": "openobserve/openobserve",
-      "stars": 23546,
+      "stars": 23551,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 20,
-      "externalClosed14d": 21,
-      "externalMergeRate": 0.95,
-      "medianMergeHours": 22.1,
+      "externalMerged14d": 22,
+      "externalClosed14d": 23,
+      "externalMergeRate": 0.96,
+      "medianMergeHours": 32.6,
       "score": 99,
       "verdict": "HIGH"
     },
     "l0ng-ai/openidea": {
       "repo": "l0ng-ai/openidea",
-      "stars": 17828,
+      "stars": 17867,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 24,
-      "externalClosed14d": 24,
+      "externalMerged14d": 17,
+      "externalClosed14d": 17,
       "externalMergeRate": 1,
-      "medianMergeHours": 2.2,
+      "medianMergeHours": 0.6,
       "score": 100,
       "verdict": "HIGH"
     },
     "code-yeongyu/oh-my-openagent": {
       "repo": "code-yeongyu/oh-my-openagent",
-      "stars": 71669,
+      "stars": 71673,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 0,
-      "externalClosed14d": 0,
-      "externalMergeRate": 0,
-      "medianMergeHours": null,
-      "score": 20,
-      "verdict": "LOW"
+      "externalMerged14d": 3,
+      "externalClosed14d": 13,
+      "externalMergeRate": 0.23,
+      "medianMergeHours": 0.9,
+      "score": 63,
+      "verdict": "MEDIUM"
     },
     "web-infra-dev/midscene": {
       "repo": "web-infra-dev/midscene",
@@ -2053,15 +2178,15 @@
     },
     "milind-soni/OpenMausBot": {
       "repo": "milind-soni/OpenMausBot",
-      "stars": 33517,
+      "stars": 33548,
       "archived": false,
       "externalPrsAllowed": true,
       "blockReason": null,
-      "externalMerged14d": 7,
-      "externalClosed14d": 9,
-      "externalMergeRate": 0.78,
-      "medianMergeHours": 17.3,
-      "score": 93,
+      "externalMerged14d": 19,
+      "externalClosed14d": 19,
+      "externalMergeRate": 1,
+      "medianMergeHours": 6.3,
+      "score": 100,
       "verdict": "HIGH"
     },
     "e2e-inc/e2e": {
@@ -2076,6 +2201,201 @@
       "medianMergeHours": null,
       "score": 20,
       "verdict": "LOW"
+    },
+    "microsoft/rushstack": {
+      "repo": "microsoft/rushstack",
+      "stars": 6518,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 5,
+      "externalClosed14d": 5,
+      "externalMergeRate": 1,
+      "medianMergeHours": 28.6,
+      "score": 100,
+      "verdict": "HIGH"
+    },
+    "melgarafael/DeskcommCRM": {
+      "repo": "melgarafael/DeskcommCRM",
+      "stars": 5867,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 19,
+      "externalClosed14d": 19,
+      "externalMergeRate": 1,
+      "medianMergeHours": 22.1,
+      "score": 100,
+      "verdict": "HIGH"
+    },
+    "nexu-io/open-design": {
+      "repo": "nexu-io/open-design",
+      "stars": 114026,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 21,
+      "externalClosed14d": 21,
+      "externalMergeRate": 1,
+      "medianMergeHours": 6.7,
+      "score": 100,
+      "verdict": "HIGH"
+    },
+    "bcherny/json-schema-to-typescript": {
+      "repo": "bcherny/json-schema-to-typescript",
+      "stars": 3369,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "deepcoldy/botmux": {
+      "repo": "deepcoldy/botmux",
+      "stars": 2567,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 12,
+      "externalClosed14d": 12,
+      "externalMergeRate": 1,
+      "medianMergeHours": 0.8,
+      "score": 100,
+      "verdict": "HIGH"
+    },
+    "heygen-com/hyperframes": {
+      "repo": "heygen-com/hyperframes",
+      "stars": 116351,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 10,
+      "externalClosed14d": 11,
+      "externalMergeRate": 0.91,
+      "medianMergeHours": 123.9,
+      "score": 90,
+      "verdict": "HIGH"
+    },
+    "pulumi/examples": {
+      "repo": "pulumi/examples",
+      "stars": 2585,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 25,
+      "externalClosed14d": 25,
+      "externalMergeRate": 1,
+      "medianMergeHours": 0.6,
+      "score": 100,
+      "verdict": "HIGH"
+    },
+    "cloudflare/kitesurf": {
+      "repo": "cloudflare/kitesurf",
+      "stars": 3028,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 0,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "get-bb/bb": {
+      "repo": "get-bb/bb",
+      "stars": 7192,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 1,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "47ng/nuqs": {
+      "repo": "47ng/nuqs",
+      "stars": 10938,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 1,
+      "externalClosed14d": 2,
+      "externalMergeRate": 0.5,
+      "medianMergeHours": 1.6,
+      "score": 57,
+      "verdict": "MEDIUM"
+    },
+    "NangoHQ/nango": {
+      "repo": "NangoHQ/nango",
+      "stars": 13574,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 9,
+      "externalClosed14d": 24,
+      "externalMergeRate": 0.38,
+      "medianMergeHours": 1.1,
+      "score": 81,
+      "verdict": "HIGH"
+    },
+    "CodebuffAI/freebuff": {
+      "repo": "CodebuffAI/freebuff",
+      "stars": 15252,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 9,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "Lin-arm/GKD_subscription": {
+      "repo": "Lin-arm/GKD_subscription",
+      "stars": 8570,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 4,
+      "externalClosed14d": 4,
+      "externalMergeRate": 1,
+      "medianMergeHours": 36.6,
+      "score": 93,
+      "verdict": "HIGH"
+    },
+    "generalaction/emdash": {
+      "repo": "generalaction/emdash",
+      "stars": 6422,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 0,
+      "externalClosed14d": 1,
+      "externalMergeRate": 0,
+      "medianMergeHours": null,
+      "score": 20,
+      "verdict": "LOW"
+    },
+    "CopilotKit/OpenBot": {
+      "repo": "CopilotKit/OpenBot",
+      "stars": 17093,
+      "archived": false,
+      "externalPrsAllowed": true,
+      "blockReason": null,
+      "externalMerged14d": 21,
+      "externalClosed14d": 21,
+      "externalMergeRate": 1,
+      "medianMergeHours": 1.6,
+      "score": 100,
+      "verdict": "HIGH"
     }
   },
   "issueSnapshots": {
@@ -5169,51 +5489,1841 @@
       "commentsCount": 0,
       "hasClaimComment": false,
       "alertedAt": "2026-12-29T18:58:47.068Z"
+    },
+    "l0ng-ai/openidea#15005": {
+      "repo": "l0ng-ai/openidea",
+      "number": 15005,
+      "labels": [
+        "bug",
+        "needs-info"
+      ],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27919": {
+      "repo": "paperclipai/paperclip",
+      "number": 27919,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#15056": {
+      "repo": "l0ng-ai/openidea",
+      "number": 15056,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7381": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7381,
+      "labels": [
+        "bug",
+        "area/canal"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10412": {
+      "repo": "nexu-io/open-design",
+      "number": 10412,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10343": {
+      "repo": "nexu-io/open-design",
+      "number": 10343,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10194": {
+      "repo": "nexu-io/open-design",
+      "number": 10194,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug"
+      ],
+      "commentsCount": 4,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "openclaw/openclaw#235877": {
+      "repo": "openclaw/openclaw",
+      "number": 235877,
+      "labels": [
+        "P2",
+        "clawsweeper:needs-info",
+        "impact:session-state",
+        "issue-rating: 🦪 silver shellfish"
+      ],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "morluto/rea#26582": {
+      "repo": "morluto/rea",
+      "number": 26582,
+      "labels": [
+        "bug",
+        "area: mcp",
+        "triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "elie222/rakazo#11310": {
+      "repo": "elie222/rakazo",
+      "number": 11310,
+      "labels": [
+        "bug",
+        "size:large"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "happier-dev/happier#1344": {
+      "repo": "happier-dev/happier",
+      "number": 1344,
+      "labels": [
+        "type: bug",
+        "needs:maintainer"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#14991": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14991,
+      "labels": [
+        "enhancement",
+        "triage:done"
+      ],
+      "maintainerConfirmed": true,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10413": {
+      "repo": "nexu-io/open-design",
+      "number": 10413,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10214": {
+      "repo": "nexu-io/open-design",
+      "number": 10214,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10211": {
+      "repo": "nexu-io/open-design",
+      "number": 10211,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10210": {
+      "repo": "nexu-io/open-design",
+      "number": 10210,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 8,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10209": {
+      "repo": "nexu-io/open-design",
+      "number": 10209,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 9,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "heygen-com/hyperframes#11228": {
+      "repo": "heygen-com/hyperframes",
+      "number": 11228,
+      "labels": [
+        "bug",
+        "triage/needs-triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pulumi/examples#1728": {
+      "repo": "pulumi/examples",
+      "number": 1728,
+      "labels": [
+        "impact/flaky-test",
+        "Bug",
+        "pulumi/examples"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "mui/base-ui#6751": {
+      "repo": "mui/base-ui",
+      "number": 6751,
+      "labels": [
+        "status: waiting for maintainer"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "supabase/mcp#800": {
+      "repo": "supabase/mcp",
+      "number": 800,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "openclaw/openclaw#235904": {
+      "repo": "openclaw/openclaw",
+      "number": 235904,
+      "labels": [
+        "P2",
+        "clawsweeper:no-new-fix-pr",
+        "clawsweeper:needs-maintainer-review",
+        "clawsweeper:needs-product-decision",
+        "clawsweeper:needs-info",
+        "impact:auth-provider"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "openclaw/openclaw#235900": {
+      "repo": "openclaw/openclaw",
+      "number": 235900,
+      "labels": [
+        "no-stale",
+        "P2",
+        "clawsweeper:fix-shape-clear",
+        "clawsweeper:queueable-fix",
+        "clawsweeper:source-repro",
+        "impact:session-state"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "vitest-dev/vitest#12450": {
+      "repo": "vitest-dev/vitest",
+      "number": 12450,
+      "labels": [
+        "enhancement: pending triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "typescript",
+        "next",
+        "vitest",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "stablyai/orca#94036": {
+      "repo": "stablyai/orca",
+      "number": 94036,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pingdotgg/t3code#68913": {
+      "repo": "pingdotgg/t3code",
+      "number": 68913,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pingdotgg/t3code#68905": {
+      "repo": "pingdotgg/t3code",
+      "number": 68905,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pingdotgg/t3code#68876": {
+      "repo": "pingdotgg/t3code",
+      "number": 68876,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pingdotgg/t3code#68868": {
+      "repo": "pingdotgg/t3code",
+      "number": 68868,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pingdotgg/t3code#68863": {
+      "repo": "pingdotgg/t3code",
+      "number": 68863,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#15070": {
+      "repo": "l0ng-ai/openidea",
+      "number": 15070,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#15069": {
+      "repo": "l0ng-ai/openidea",
+      "number": 15069,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#15042": {
+      "repo": "l0ng-ai/openidea",
+      "number": 15042,
+      "labels": [
+        "enhancement",
+        "needs-decision"
+      ],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10208": {
+      "repo": "nexu-io/open-design",
+      "number": 10208,
+      "labels": [
+        "documentation",
+        "enhancement",
+        "needs-product-direction"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 4,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10193": {
+      "repo": "nexu-io/open-design",
+      "number": 10193,
+      "labels": [
+        "bug"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 19,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "deepcoldy/botmux#6793": {
+      "repo": "deepcoldy/botmux",
+      "number": 6793,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "deepcoldy/botmux#6787": {
+      "repo": "deepcoldy/botmux",
+      "number": 6787,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "vitest"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pulumi/examples#3016": {
+      "repo": "pulumi/examples",
+      "number": 3016,
+      "labels": [
+        "Bug",
+        "pulumi/examples"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34644": {
+      "repo": "twentyhq/twenty",
+      "number": 34644,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34588": {
+      "repo": "twentyhq/twenty",
+      "number": 34588,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34543": {
+      "repo": "twentyhq/twenty",
+      "number": 34543,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34507": {
+      "repo": "twentyhq/twenty",
+      "number": 34507,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "bug"
+      ],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "CopilotKit/OpenBot#4591": {
+      "repo": "CopilotKit/OpenBot",
+      "number": 4591,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "supabase/mcp#806": {
+      "repo": "supabase/mcp",
+      "number": 806,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "openclaw/openclaw#235895": {
+      "repo": "openclaw/openclaw",
+      "number": 235895,
+      "labels": [
+        "P2",
+        "clawsweeper:needs-info",
+        "issue-rating: 🦪 silver shellfish",
+        "impact:ux-friction"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "react"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "openclaw/openclaw#235864": {
+      "repo": "openclaw/openclaw",
+      "number": 235864,
+      "labels": [
+        "P2",
+        "clawsweeper:no-new-fix-pr",
+        "clawsweeper:needs-maintainer-review",
+        "clawsweeper:needs-product-decision",
+        "clawsweeper:source-repro",
+        "impact:message-loss"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pingdotgg/t3code#68884": {
+      "repo": "pingdotgg/t3code",
+      "number": 68884,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pingdotgg/t3code#68875": {
+      "repo": "pingdotgg/t3code",
+      "number": 68875,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "anywhere-labs/Agents-Anywhere#1480": {
+      "repo": "anywhere-labs/Agents-Anywhere",
+      "number": 1480,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27963": {
+      "repo": "paperclipai/paperclip",
+      "number": 27963,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27934": {
+      "repo": "paperclipai/paperclip",
+      "number": 27934,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27910": {
+      "repo": "paperclipai/paperclip",
+      "number": 27910,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#15057": {
+      "repo": "l0ng-ai/openidea",
+      "number": 15057,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "milind-soni/OpenMausBot#11139": {
+      "repo": "milind-soni/OpenMausBot",
+      "number": 11139,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7392": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7392,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7386": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7386,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7380": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7380,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "deepcoldy/botmux#6784": {
+      "repo": "deepcoldy/botmux",
+      "number": 6784,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "heygen-com/hyperframes#11151": {
+      "repo": "heygen-com/hyperframes",
+      "number": 11151,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34579": {
+      "repo": "twentyhq/twenty",
+      "number": 34579,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34538": {
+      "repo": "twentyhq/twenty",
+      "number": 34538,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34509": {
+      "repo": "twentyhq/twenty",
+      "number": 34509,
+      "labels": [
+        "prio: low"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34508": {
+      "repo": "twentyhq/twenty",
+      "number": 34508,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34506": {
+      "repo": "twentyhq/twenty",
+      "number": 34506,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34505": {
+      "repo": "twentyhq/twenty",
+      "number": 34505,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "twentyhq/twenty#34456": {
+      "repo": "twentyhq/twenty",
+      "number": 34456,
+      "labels": [
+        "prio: medium"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8624": {
+      "repo": "NangoHQ/nango",
+      "number": 8624,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "openclaw/openclaw#235875": {
+      "repo": "openclaw/openclaw",
+      "number": 235875,
+      "labels": [
+        "P2",
+        "clawsweeper:no-new-fix-pr",
+        "clawsweeper:needs-maintainer-review",
+        "clawsweeper:needs-product-decision",
+        "clawsweeper:needs-live-repro",
+        "issue-rating: 🐚 platinum hermit"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "mvschwarz/openrig#5798": {
+      "repo": "mvschwarz/openrig",
+      "number": 5798,
+      "labels": [],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 2,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27964": {
+      "repo": "paperclipai/paperclip",
+      "number": 27964,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27961": {
+      "repo": "paperclipai/paperclip",
+      "number": 27961,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27913": {
+      "repo": "paperclipai/paperclip",
+      "number": 27913,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27911": {
+      "repo": "paperclipai/paperclip",
+      "number": 27911,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27909": {
+      "repo": "paperclipai/paperclip",
+      "number": 27909,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/open-design#10349": {
+      "repo": "nexu-io/open-design",
+      "number": 10349,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "deepcoldy/botmux#6808": {
+      "repo": "deepcoldy/botmux",
+      "number": 6808,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pulumi/examples#3003": {
+      "repo": "pulumi/examples",
+      "number": 3003,
+      "labels": [
+        "Task",
+        "pulumi/examples"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "typescript"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8828": {
+      "repo": "NangoHQ/nango",
+      "number": 8828,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "bug"
+      ],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8813": {
+      "repo": "NangoHQ/nango",
+      "number": 8813,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8804": {
+      "repo": "NangoHQ/nango",
+      "number": 8804,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8800": {
+      "repo": "NangoHQ/nango",
+      "number": 8800,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 3,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8623": {
+      "repo": "NangoHQ/nango",
+      "number": 8623,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "vercel/ai#26921": {
+      "repo": "vercel/ai",
+      "number": 26921,
+      "labels": [
+        "task-identify-issue-type-done",
+        "factory-active",
+        "task-identify-harness-labels-done"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "typescript",
+        "next"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "stablyai/orca#94010": {
+      "repo": "stablyai/orca",
+      "number": 94010,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next",
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "microsoft/rushstack#6237": {
+      "repo": "microsoft/rushstack",
+      "number": 6237,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8812": {
+      "repo": "NangoHQ/nango",
+      "number": 8812,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8782": {
+      "repo": "NangoHQ/nango",
+      "number": 8782,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": true,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "supabase/supabase#56080": {
+      "repo": "supabase/supabase",
+      "number": 56080,
+      "labels": [
+        "external-issue",
+        "to-triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "supabase/supabase#56078": {
+      "repo": "supabase/supabase",
+      "number": 56078,
+      "labels": [
+        "external-issue",
+        "to-triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "openclaw/openclaw#235874": {
+      "repo": "openclaw/openclaw",
+      "number": 235874,
+      "labels": [
+        "P2",
+        "clawsweeper:no-new-fix-pr",
+        "clawsweeper:needs-maintainer-review",
+        "clawsweeper:needs-product-decision",
+        "clawsweeper:needs-live-repro",
+        "impact:auth-provider"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "stablyai/orca#94019": {
+      "repo": "stablyai/orca",
+      "number": 94019,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "stablyai/orca#94011": {
+      "repo": "stablyai/orca",
+      "number": 94011,
+      "labels": [
+        "enhancement"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27962": {
+      "repo": "paperclipai/paperclip",
+      "number": 27962,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "next"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27935": {
+      "repo": "paperclipai/paperclip",
+      "number": 27935,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27912": {
+      "repo": "paperclipai/paperclip",
+      "number": 27912,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "nexu-io/opentv#1256": {
+      "repo": "nexu-io/opentv",
+      "number": 1256,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#15068": {
+      "repo": "l0ng-ai/openidea",
+      "number": 15068,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#15043": {
+      "repo": "l0ng-ai/openidea",
+      "number": 15043,
+      "labels": [
+        "enhancement",
+        "needs-decision",
+        "planned"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7393": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7393,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7391": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7391,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7390": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7390,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7388": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7388,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7384": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7384,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7383": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7383,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7382": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7382,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7378": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7378,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "deepcoldy/botmux#6791": {
+      "repo": "deepcoldy/botmux",
+      "number": 6791,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "heygen-com/hyperframes#11126": {
+      "repo": "heygen-com/hyperframes",
+      "number": 11126,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "pulumi/examples#2189": {
+      "repo": "pulumi/examples",
+      "number": 2189,
+      "labels": [
+        "kind/enhancement",
+        "pulumi/examples",
+        "Feature"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "react",
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "NangoHQ/nango#8901": {
+      "repo": "NangoHQ/nango",
+      "number": 8901,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [
+        "ui"
+      ],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "supabase/supabase#56058": {
+      "repo": "supabase/supabase",
+      "number": 56058,
+      "labels": [
+        "external-issue",
+        "to-triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 1,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "paperclipai/paperclip#27965": {
+      "repo": "paperclipai/paperclip",
+      "number": 27965,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "l0ng-ai/openidea#14929": {
+      "repo": "l0ng-ai/openidea",
+      "number": 14929,
+      "labels": [
+        "needs-decision"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7394": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7394,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7385": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7385,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "melgarafael/DeskcommCRM#7379": {
+      "repo": "melgarafael/DeskcommCRM",
+      "number": 7379,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "deepcoldy/botmux#6861": {
+      "repo": "deepcoldy/botmux",
+      "number": 6861,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "deepcoldy/botmux#6825": {
+      "repo": "deepcoldy/botmux",
+      "number": 6825,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "heygen-com/hyperframes#11167": {
+      "repo": "heygen-com/hyperframes",
+      "number": 11167,
+      "labels": [
+        "enhancement",
+        "triage/needs-triage"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "CopilotKit/OpenBot#4594": {
+      "repo": "CopilotKit/OpenBot",
+      "number": 4594,
+      "labels": [
+        "flaky-test"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "CopilotKit/OpenBot#4574": {
+      "repo": "CopilotKit/OpenBot",
+      "number": 4574,
+      "labels": [
+        "flaky-test"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "CopilotKit/OpenBot#4573": {
+      "repo": "CopilotKit/OpenBot",
+      "number": 4573,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "CopilotKit/OpenBot#4564": {
+      "repo": "CopilotKit/OpenBot",
+      "number": 4564,
+      "labels": [
+        "flaky-test"
+      ],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "microsoft/rushstack#6192": {
+      "repo": "microsoft/rushstack",
+      "number": 6192,
+      "labels": [],
+      "maintainerConfirmed": false,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 0,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
+    },
+    "Lin-arm/GKD_subscription#529": {
+      "repo": "Lin-arm/GKD_subscription",
+      "number": 529,
+      "labels": [
+        "问题"
+      ],
+      "maintainerConfirmed": true,
+      "hasReproHints": false,
+      "keywordMatches": [],
+      "commentsCount": 62,
+      "hasClaimComment": false,
+      "alertedAt": "2026-12-30T00:06:39.117Z"
     }
   },
   "consecutiveLowRepoRuns": {
     "TanStack/query": 0,
-    "TanStack/table": 1,
+    "TanStack/table": 2,
     "TanStack/virtual": 0,
     "TanStack/cli": 0,
-    "TanStack/router": 1,
+    "TanStack/router": 2,
     "TanStack/form": 0,
-    "TanStack/db": 1,
+    "TanStack/db": 2,
     "TanStack/pacer": 0,
     "TanStack/store": 0,
     "TanStack/charts": 0,
     "TanStack/ai": 0,
-    "TanStack/ranger": 1,
-    "hoppscotch/hoppscotch": 1,
-    "refinedev/refine": 1,
-    "mantinedev/mantine": 1,
-    "calcom/cal.com": 1,
+    "TanStack/ranger": 2,
+    "hoppscotch/hoppscotch": 2,
+    "refinedev/refine": 2,
+    "mantinedev/mantine": 0,
+    "calcom/cal.com": 2,
     "medusajs/medusa": 0,
-    "shadcn-ui/ui": 1,
+    "shadcn-ui/ui": 2,
     "radix-ui/primitives": 0,
     "mui/base-ui": 0,
-    "pacocoursey/cmdk": 1,
-    "emilkowalski/sonner": 1,
-    "emilkowalski/vaul": 1,
-    "tailwindlabs/tailwindcss": 1,
+    "pacocoursey/cmdk": 2,
+    "emilkowalski/sonner": 2,
+    "emilkowalski/vaul": 2,
+    "tailwindlabs/tailwindcss": 2,
     "chakra-ui/chakra-ui": 0,
-    "excalidraw/excalidraw": 1,
+    "excalidraw/excalidraw": 2,
     "lucide-icons/lucide": 0,
     "storybookjs/storybook": 0,
-    "supabase/supabase": 1,
+    "supabase/supabase": 0,
     "supabase/supabase-js": 0,
-    "supabase/agent-skills": 1,
+    "supabase/agent-skills": 2,
     "supabase/mcp": 0,
     "openclaw/openclaw": 0,
     "thedotmack/claude-mem": 0,
     "trpc/trpc": 0,
-    "pmndrs/zustand": 1,
+    "pmndrs/zustand": 2,
     "vitejs/vite": 0,
     "vitest-dev/vitest": 0,
     "withastro/astro": 0,
     "vercel/ai": 0,
-    "triggerdotdev/trigger.dev": 1,
-    "dubinc/dub": 1,
+    "triggerdotdev/trigger.dev": 2,
+    "dubinc/dub": 2,
     "stablyai/orca": 0,
     "meta/astryx": 0,
     "pingdotgg/t3code": 0,
@@ -5222,21 +7332,31 @@
     "antares-sql/antares": 0,
     "mvschwarz/openrig": 0,
     "anywhere-labs/Agents-Anywhere": 0,
-    "koala73/worldmonitor": 1,
+    "koala73/worldmonitor": 2,
     "cheaper-inference/OmniRoute": 0,
-    "QwenLM/qwen-code": 1,
+    "QwenLM/qwen-code": 0,
     "langwatch/langwatch": 0,
     "chibisafe/chibisafe": 0,
     "paperclipai/paperclip": 0,
     "elie222/rakazo": 0,
     "kriasoft/react-starter-kit": 0,
     "happier-dev/happier": 0,
-    "agentes-chat/agentes-chat": 0,
+    "agentes-chat/agentes-chat": 1,
     "nexu-io/opentv": 0,
     "n8n-io/n8n": 0,
     "openobserve/openobserve": 0,
     "l0ng-ai/openidea": 0,
     "milind-soni/OpenMausBot": 0,
-    "openbot-hub/openbot": 0
+    "openbot-hub/openbot": 1,
+    "microsoft/rushstack": 0,
+    "melgarafael/DeskcommCRM": 0,
+    "nexu-io/open-design": 0,
+    "deepcoldy/botmux": 0,
+    "heygen-com/hyperframes": 0,
+    "pulumi/examples": 0,
+    "twentyhq/twenty": 0,
+    "NangoHQ/nango": 0,
+    "Lin-arm/GKD_subscription": 0,
+    "CopilotKit/OpenBot": 0
   }
 }

@@ -81,6 +81,16 @@
     "openobserve/openobserve",
     "l0ng-ai/openidea",
     "milind-soni/OpenMausBot",
-    "openbot-hub/openbot"
+    "openbot-hub/openbot",
+    "microsoft/rushstack",
+    "melgarafael/DeskcommCRM",
+    "nexu-io/open-design",
+    "deepcoldy/botmux",
+    "heygen-com/hyperframes",
+    "pulumi/examples",
+    "twentyhq/twenty",
+    "NangoHQ/nango",
+    "Lin-arm/GKD_subscription",
+    "CopilotKit/OpenBot"
   ]
 }
