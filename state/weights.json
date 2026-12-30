@@ -14,7 +14,7 @@
   "repoOutcomes": {},
   "processedPrOutcomes": {},
   "health": {
-    "totalAlerted": 406,
+    "totalAlerted": 502,
     "totalMergedPrs": 0,
     "totalClosedPrs": 0,
     "attributedOutcomes": 0,
