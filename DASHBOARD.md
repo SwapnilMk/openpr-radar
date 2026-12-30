@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-30T00:06:40.512Z_
+_Last updated: 2026-12-30T06:09:14.855Z_
 
 ## Repo Mergeability Scores
 
@@ -119,20 +119,19 @@ _Last updated: 2026-12-30T00:06:40.512Z_
 | ---: | :--- | :--- | :--- | ---: | :--- | :--- |
 | 100/100 | [thedotmack/claude-mem#6908: Windows: worker stuck on "Service initializing" — setup page can't save, hooks report worker unreachable](https://github.com/thedotmack/claude-mem/issues/6908) | bug, onboarding | bug, ui | 4 | Yes | Yes |
 | 100/100 | [cheaper-inference/OmniRoute#24118: fix(): Previously saved provider authentications and API keys intermittently disappear after restarting OmniRoute](https://github.com/cheaper-inference/OmniRoute/issues/24118) | bug | next, bug, ui | 1 | Yes | Yes |
-| 100/100 | [cheaper-inference/OmniRoute#24117: fix(): ChatGPT OAuth sign-in flow does not open or work](https://github.com/cheaper-inference/OmniRoute/issues/24117) | bug | next, bug, ui | 1 | Yes | Yes |
-| 100/100 | [l0ng-ai/openidea#15005: Scrolling with mouse wheel in git diff view causes text "ghosting"](https://github.com/l0ng-ai/openidea/issues/15005) | bug, needs-info | bug, ui | 3 | Yes | Yes |
+| 100/100 | [nexu-io/opentv#1205: Home composer edits made during startup can disappear after reopening the app](https://github.com/nexu-io/opentv/issues/1205) | bug, help wanted | react, bug | 5 | No | Yes |
 | 90/100 | [medusajs/medusa#18652: [Bug]: Several admin dashboard texts are hardcoded in English and not translated](https://github.com/medusajs/medusa/issues/18652) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18644: [Bug]: Admin order list "Order Total" excludes gift card / store credit, and shows "-" for orders fully covered by credit lines](https://github.com/medusajs/medusa/issues/18644) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
-| 90/100 | [paperclipai/paperclip#27919: Managed checkout clone fails with "Invalid username or token" on self-hosted instance migrated from Cloud, while the same GitHub connection works for API calls](https://github.com/paperclipai/paperclip/issues/27919) | bug | next, bug, ui | 0 | No | Yes |
-| 90/100 | [l0ng-ai/openidea#15056: entry.setDeviceCode(status);  deviceCode is String . 不提示](https://github.com/l0ng-ai/openidea/issues/15056) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [vercel/ai#26938: Missing package metadata under strict pnpm linker: @types/json-schema in @ai-sdk/provider and zod peer in @ai-sdk/react](https://github.com/vercel/ai/issues/26938) | task-identify-issue-type-done, factory-active, factory-waiting-on-user, task-identify-harness-labels-done, task-identify-bug-discovery-awaiting-author | typescript, react, bug, ui | 2 | No | Yes |
+| 90/100 | [makecindy/cindy#28784: bug: 群聊中后台任务完成自动回传的汇报消息未解析 @伙伴名（mentions 为空），导致无法唤醒下一位伙伴](https://github.com/makecindy/cindy/issues/28784) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [makecindy/cindy#28770: Bash console tool displays no output while running and hangs/times out](https://github.com/makecindy/cindy/issues/28770) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#15165: CodeBuddy 远端的不能登录](https://github.com/l0ng-ai/openidea/issues/15165) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#15147: 控制台中无法通过点击缩写包名的链接跳转到对应的类文件](https://github.com/l0ng-ai/openidea/issues/15147) | bug | bug, ui | 0 | No | Yes |
 | 90/100 | [milind-soni/OpenMausBot#11101: Links to another bot’s chat in replies fail on mobile and sometimes on desktop](https://github.com/milind-soni/OpenMausBot/issues/11101) | bug | bug, ui | 1 | No | Yes |
-| 90/100 | [melgarafael/DeskcommCRM#7381: WhatsApp pelo Zernio: mensagem que só traz um anexo sem link não aparece na conversa](https://github.com/melgarafael/DeskcommCRM/issues/7381) | bug, area/canal | bug, ui | 1 | No | Yes |
-| 90/100 | [nexu-io/open-design#10412: [Bug]: Top toolbar "Export" button does nothing on a deck project (Windows desktop, 0.27.4)](https://github.com/nexu-io/open-design/issues/10412) | bug | bug, ui | 1 | No | Yes |
 | 90/100 | [nexu-io/open-design#10343: [Bug]: High CPU usage and system lag during Pi tasks on macOS](https://github.com/nexu-io/open-design/issues/10343) | bug | bug, ui | 1 | No | Yes |
-| 90/100 | [nexu-io/open-design#10194: [Bug]: /v1/responses returns 400 unsupported_tool for kimi-k3.2-flash with Codex tool payload (same model returns 200 from Claude Desktop on /v1/messages)](https://github.com/nexu-io/open-design/issues/10194) | bug | next, bug | 4 | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
 | 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | bug, ui | 2 | No | Yes |
 | 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | bug, ui | 4 | No | Yes |
@@ -142,8 +141,9 @@ _Last updated: 2026-12-30T00:06:40.512Z_
 | 85/100 | [medusajs/medusa#18247: [Bug]: Redis workflow engine checkpoint inconsistency breaks resume-by-transactionId after SIGKILL](https://github.com/medusajs/medusa/issues/18247) | type: bug, requires-team | bug, ui | 1 | No | Yes |
 | 85/100 | [medusajs/medusa#18200: [Bug]: Nested parent_category.parent_category loads only one level since the BALANCED load strategy](https://github.com/medusajs/medusa/issues/18200) | type: bug, requires-team | bug, ui | 2 | No | Yes |
 | 85/100 | [medusajs/medusa#18171: `@medusajs/test-utils` requires `--experimental-vm-modules`, which makes Jest heap grow ~100 MB per integration test file](https://github.com/medusajs/medusa/issues/18171) | type: bug, requires-team | bug, ui | 1 | No | Yes |
+| 85/100 | [mui/base-ui#6722: [dialog] Dragging non-scrollable content moves the page behind a modal Dialog while the iOS keyboard is open](https://github.com/mui/base-ui/issues/6722) | has workaround | bug, ui | 1 | Yes | Yes |
 
 ## Self-Learning & Radar Health
 
-- **Personal PR Merge Rate:** 0/0 (n/a) | **Attributed Issues:** 0 | **Total Alerted:** 337
+- **Personal PR Merge Rate:** 0/0 (n/a) | **Attributed Issues:** 0 | **Total Alerted:** 406
 - **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5
