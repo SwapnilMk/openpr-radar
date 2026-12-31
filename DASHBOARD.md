@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-30T20:45:19.159Z_
+_Last updated: 2026-12-31T01:21:22.772Z_
 
 ## Repo Mergeability Scores
 
@@ -110,6 +110,7 @@ _Last updated: 2026-12-30T20:45:19.159Z_
 
 | PR | State | Review | Action | Comments |
 | :--- | :--- | :--- | :--- | ---: |
+| [medusajs/medusa#18699: fix(dashboard): replace hardcoded English strings with i18n keys](https://github.com/medusajs/medusa/pull/18699) | CLOSED | REVIEW_REQUIRED | — | 2 |
 | [openclaw/openclaw#234707: fix: pass direct Telegram DM origin to before_prompt_build hooks](https://github.com/openclaw/openclaw/pull/234707) | OPEN | PENDING | — | 3 |
 | [TanStack/table#6752: fix(table-core): return empty array from getPageOptions for non-finite pageCount](https://github.com/TanStack/table/pull/6752) | OPEN | PENDING | — | 3 |
 
@@ -118,19 +119,22 @@ _Last updated: 2026-12-30T20:45:19.159Z_
 | Score | Issue | Labels | Keywords | Comments | Confirmed | Repro |
 | ---: | :--- | :--- | :--- | ---: | :--- | :--- |
 | 100/100 | [thedotmack/claude-mem#6908: Windows: worker stuck on "Service initializing" — setup page can't save, hooks report worker unreachable](https://github.com/thedotmack/claude-mem/issues/6908) | bug, onboarding | bug, ui | 4 | Yes | Yes |
-| 100/100 | [l0ng-ai/openidea#15223: 代码变更异常](https://github.com/l0ng-ai/openidea/issues/15223) | bug, needs-info | bug, ui | 2 | Yes | Yes |
+| 100/100 | [mvschwarz/openrig#5885: Install script fails on linux](https://github.com/mvschwarz/openrig/issues/5885) | bug | bug | 3 | Yes | Yes |
+| 100/100 | [cheaper-inference/OmniRoute#24941: fix(providers): anthropic models disappear from kiro.dev pro account over time](https://github.com/cheaper-inference/OmniRoute/issues/24941) | bug | bug | 1 | Yes | Yes |
 | 100/100 | [melgarafael/DeskcommCRM#7489: Assinatura do ChatGPT: chamadas simultâneas durante a renovação saem com o token vencido e recebem 400 (sem nova tentativa)](https://github.com/melgarafael/DeskcommCRM/issues/7489) | bug | bug, ui | 2 | Yes | Yes |
+| 90/100 | [medusajs/medusa#18700: [Bug]: Order cancel answers 200 when the provider refuses the refund, and the refund can never be repeated afterwards](https://github.com/medusajs/medusa/issues/18700) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18659: [Bug]: Dashboard Simplified Chinese (zhCN) translations are out of sync with en.json](https://github.com/medusajs/medusa/issues/18659) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18652: [Bug]: Several admin dashboard texts are hardcoded in English and not translated](https://github.com/medusajs/medusa/issues/18652) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
-| 90/100 | [medusajs/medusa#18644: [Bug]: Admin order list "Order Total" excludes gift card / store credit, and shows "-" for orders fully covered by credit lines](https://github.com/medusajs/medusa/issues/18644) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 1 | No | Yes |
+| 90/100 | [medusajs/medusa#18644: [Bug]: Admin order list "Order Total" excludes gift card / store credit, and shows "-" for orders fully covered by credit lines](https://github.com/medusajs/medusa/issues/18644) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
-| 90/100 | [lucide-icons/lucide#5545: @lucide/svelte v1.97.0 type declarations are somehow broken](https://github.com/lucide-icons/lucide/issues/5545) | 🐛 bug | typescript, react, next, bug | 1 | No | Yes |
 | 90/100 | [storybookjs/storybook#38564: [Bug]: Vitest skips node_modules stories that are listed explicitly in main.js](https://github.com/storybookjs/storybook/issues/38564) | bug, sev:S3, addon: vitest | react, next, vitest, bug, ui | 1 | No | Yes |
-| 90/100 | [stablyai/orca#96700: [Bug]: Opening a running Look around on the phone leaves a tab on the desktop](https://github.com/stablyai/orca/issues/96700) | bug, mobile | next, bug, ui | 0 | No | Yes |
-| 90/100 | [stablyai/orca#96679: [Bug]: Changing a repeating automation to run once deletes it before its time](https://github.com/stablyai/orca/issues/96679) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [makecindy/cindy#29014: [Bug][Windows] read_sheet 读取大 Excel 触发 worker OOM 后主线程卡死，残留标记在下次重启误报异常退出](https://github.com/makecindy/cindy/issues/29014) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [openclaw/openclaw#236719: [Bug]: Reload-safe plugin updates still stall on a continuously busy Gateway after #234264](https://github.com/openclaw/openclaw/issues/236719) | bug, clawsweeper:intake:bug | next, bug, ui | 1 | No | Yes |
+| 90/100 | [stablyai/orca#97274: [Bug]: Commit & Force Push can erase a commit someone else pushed while the commit hook was running](https://github.com/stablyai/orca/issues/97274) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [makecindy/cindy#29045: [Bug] Pi 长任务换模型后能继续，切回原模型并压缩多次后仍反复超限](https://github.com/makecindy/cindy/issues/29045) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [happier-dev/happier#1352: Custom ACP backends: images the agent sends are dropped](https://github.com/happier-dev/happier/issues/1352) | type: bug, stage:source | bug, ui | 1 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#15658: 热更新总是打开运行窗口](https://github.com/l0ng-ai/openidea/issues/15658) | bug | bug, ui | 0 | No | Yes |
 | 90/100 | [milind-soni/OpenMausBot#11101: Links to another bot’s chat in replies fail on mobile and sometimes on desktop](https://github.com/milind-soni/OpenMausBot/issues/11101) | bug | bug, ui | 1 | No | Yes |
 | 90/100 | [nexu-io/open-design#10343: [Bug]: High CPU usage and system lag during Pi tasks on macOS](https://github.com/nexu-io/open-design/issues/10343) | bug | bug, ui | 1 | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
@@ -138,12 +142,9 @@ _Last updated: 2026-12-30T20:45:19.159Z_
 | 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 85/100 | [medusajs/medusa#18259: [Bug]: Skipping a `when` branch reverses the compensation order of two dependent steps](https://github.com/medusajs/medusa/issues/18259) | type: bug, requires-team | bug, ui | 3 | No | Yes |
-| 85/100 | [medusajs/medusa#18258: [Bug]: An interrupted draft conversion can leave a captured payment on a draft with no reservation](https://github.com/medusajs/medusa/issues/18258) | type: bug, requires-team | bug, ui | 1 | No | Yes |
-| 85/100 | [medusajs/medusa#18247: [Bug]: Redis workflow engine checkpoint inconsistency breaks resume-by-transactionId after SIGKILL](https://github.com/medusajs/medusa/issues/18247) | type: bug, requires-team | bug, ui | 1 | No | Yes |
 | 85/100 | [mui/base-ui#6751: [csp] Server-rendered `style` attributes are blocked by `style-src-attr 'none'` (hidden inputs, Collapsible/Accordion panels)](https://github.com/mui/base-ui/issues/6751) | status: waiting for maintainer, has workaround, scope: all components | react, next, ui | 2 | Yes | Yes |
-| 85/100 | [mui/base-ui#6722: [dialog] Dragging non-scrollable content moves the page behind a modal Dialog while the iOS keyboard is open](https://github.com/mui/base-ui/issues/6722) | has workaround | bug, ui | 1 | Yes | Yes |
 
 ## Self-Learning & Radar Health
 
-- **Personal PR Merge Rate:** 0/0 (n/a) | **Attributed Issues:** 0 | **Total Alerted:** 587
+- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 651
 - **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5

@@ -11,13 +11,20 @@
     "highCommentsPenalty": -15,
     "claimCommentPenalty": -25
   },
-  "repoOutcomes": {},
-  "processedPrOutcomes": {},
+  "repoOutcomes": {
+    "medusajs/medusa": {
+      "merged": 0,
+      "closed": 1
+    }
+  },
+  "processedPrOutcomes": {
+    "medusajs/medusa#18699": "CLOSED"
+  },
   "health": {
-    "totalAlerted": 587,
+    "totalAlerted": 651,
     "totalMergedPrs": 0,
-    "totalClosedPrs": 0,
-    "attributedOutcomes": 0,
-    "lastLearnedAt": ""
+    "totalClosedPrs": 1,
+    "attributedOutcomes": 1,
+    "lastLearnedAt": "2026-12-31T01:21:21.625Z"
   }
 }
