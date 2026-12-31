@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-31T01:21:22.772Z_
+_Last updated: 2026-12-31T08:09:13.295Z_
 
 ## Repo Mergeability Scores
 
@@ -122,6 +122,7 @@ _Last updated: 2026-12-31T01:21:22.772Z_
 | 100/100 | [mvschwarz/openrig#5885: Install script fails on linux](https://github.com/mvschwarz/openrig/issues/5885) | bug | bug | 3 | Yes | Yes |
 | 100/100 | [cheaper-inference/OmniRoute#24941: fix(providers): anthropic models disappear from kiro.dev pro account over time](https://github.com/cheaper-inference/OmniRoute/issues/24941) | bug | bug | 1 | Yes | Yes |
 | 100/100 | [melgarafael/DeskcommCRM#7489: Assinatura do ChatGPT: chamadas simultâneas durante a renovação saem com o token vencido e recebem 400 (sem nova tentativa)](https://github.com/melgarafael/DeskcommCRM/issues/7489) | bug | bug, ui | 2 | Yes | Yes |
+| 90/100 | [medusajs/medusa#18707: [Bug]: Two "mark as paid" requests at once capture the payment twice](https://github.com/medusajs/medusa/issues/18707) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, next, bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18700: [Bug]: Order cancel answers 200 when the provider refuses the refund, and the refund can never be repeated afterwards](https://github.com/medusajs/medusa/issues/18700) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18659: [Bug]: Dashboard Simplified Chinese (zhCN) translations are out of sync with en.json](https://github.com/medusajs/medusa/issues/18659) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18652: [Bug]: Several admin dashboard texts are hardcoded in English and not translated](https://github.com/medusajs/medusa/issues/18652) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
@@ -129,22 +130,21 @@ _Last updated: 2026-12-31T01:21:22.772Z_
 | 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
-| 90/100 | [storybookjs/storybook#38564: [Bug]: Vitest skips node_modules stories that are listed explicitly in main.js](https://github.com/storybookjs/storybook/issues/38564) | bug, sev:S3, addon: vitest | react, next, vitest, bug, ui | 1 | No | Yes |
-| 90/100 | [openclaw/openclaw#236719: [Bug]: Reload-safe plugin updates still stall on a continuously busy Gateway after #234264](https://github.com/openclaw/openclaw/issues/236719) | bug, clawsweeper:intake:bug | next, bug, ui | 1 | No | Yes |
-| 90/100 | [stablyai/orca#97274: [Bug]: Commit & Force Push can erase a commit someone else pushed while the commit hook was running](https://github.com/stablyai/orca/issues/97274) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [makecindy/cindy#29045: [Bug] Pi 长任务换模型后能继续，切回原模型并压缩多次后仍反复超限](https://github.com/makecindy/cindy/issues/29045) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [lucide-icons/lucide#5545: @lucide/svelte v1.97.0 type declarations are somehow broken](https://github.com/lucide-icons/lucide/issues/5545) | 🐛 bug | typescript, react, next, bug | 1 | No | Yes |
+| 90/100 | [stablyai/orca#98212: [Bug]: Deleting a bot from a paired remote host permanently deletes it on the remote machine](https://github.com/stablyai/orca/issues/98212) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [makecindy/cindy#29267: bug: [Windows] Cindy 0.1.212 主进程在 V8 垃圾回收期间发生 0xC0000005 崩溃](https://github.com/makecindy/cindy/issues/29267) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [elie222/rakazo#11578: Windows auto-update silently fails (NSIS exit code 2): DllHost.exe (COM Surrogate) locks files in install dir; silent mode gives no diagnostics](https://github.com/elie222/rakazo/issues/11578) | bug, size:medium | bug, ui | 0 | No | Yes |
 | 90/100 | [happier-dev/happier#1352: Custom ACP backends: images the agent sends are dropped](https://github.com/happier-dev/happier/issues/1352) | type: bug, stage:source | bug, ui | 1 | No | Yes |
-| 90/100 | [l0ng-ai/openidea#15658: 热更新总是打开运行窗口](https://github.com/l0ng-ai/openidea/issues/15658) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#15782: [Bug]: 撤销提交后再编辑，提交只带上了暂存区的旧内容；把工作区改回原样后文件仍留在「更改」列表，差异视图却是空的](https://github.com/l0ng-ai/openidea/issues/15782) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#15775: Remote SSH configurations disappear after reopening SSH configuration dialog](https://github.com/l0ng-ai/openidea/issues/15775) | bug | bug, ui | 1 | No | Yes |
 | 90/100 | [milind-soni/OpenMausBot#11101: Links to another bot’s chat in replies fail on mobile and sometimes on desktop](https://github.com/milind-soni/OpenMausBot/issues/11101) | bug | bug, ui | 1 | No | Yes |
 | 90/100 | [nexu-io/open-design#10343: [Bug]: High CPU usage and system lag during Pi tasks on macOS](https://github.com/nexu-io/open-design/issues/10343) | bug | bug, ui | 1 | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
 | 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | bug, ui | 2 | No | Yes |
 | 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | typescript, react, bug, ui | 2 | No | Yes |
-| 85/100 | [medusajs/medusa#18259: [Bug]: Skipping a `when` branch reverses the compensation order of two dependent steps](https://github.com/medusajs/medusa/issues/18259) | type: bug, requires-team | bug, ui | 3 | No | Yes |
-| 85/100 | [mui/base-ui#6751: [csp] Server-rendered `style` attributes are blocked by `style-src-attr 'none'` (hidden inputs, Collapsible/Accordion panels)](https://github.com/mui/base-ui/issues/6751) | status: waiting for maintainer, has workaround, scope: all components | react, next, ui | 2 | Yes | Yes |
 
 ## Self-Learning & Radar Health
 
-- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 651
+- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 724
 - **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5
