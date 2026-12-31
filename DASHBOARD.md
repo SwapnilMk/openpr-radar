@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2026-12-31T16:21:34.706Z_
+_Last updated: 2026-12-31T22:01:01.665Z_
 
 ## Repo Mergeability Scores
 
@@ -125,26 +125,26 @@ _Last updated: 2026-12-31T16:21:34.706Z_
 | 100/100 | [melgarafael/DeskcommCRM#7489: Assinatura do ChatGPT: chamadas simultâneas durante a renovação saem com o token vencido e recebem 400 (sem nova tentativa)](https://github.com/melgarafael/DeskcommCRM/issues/7489) | bug, area/api | bug, ui | 2 | Yes | Yes |
 | 90/100 | [medusajs/medusa#18707: [Bug]: Two "mark as paid" requests at once capture the payment twice](https://github.com/medusajs/medusa/issues/18707) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, next, bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18700: [Bug]: Order cancel answers 200 when the provider refuses the refund, and the refund can never be repeated afterwards](https://github.com/medusajs/medusa/issues/18700) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 1 | No | Yes |
-| 90/100 | [medusajs/medusa#18659: [Bug]: Dashboard Simplified Chinese (zhCN) translations are out of sync with en.json](https://github.com/medusajs/medusa/issues/18659) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18652: [Bug]: Several admin dashboard texts are hardcoded in English and not translated](https://github.com/medusajs/medusa/issues/18652) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18644: [Bug]: Admin order list "Order Total" excludes gift card / store credit, and shows "-" for orders fully covered by credit lines](https://github.com/medusajs/medusa/issues/18644) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
 | 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
 | 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [medusajs/medusa#18576: [Bug]: Editing an order removes its promotion when the promotion's campaign budget is used up](https://github.com/medusajs/medusa/issues/18576) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
 | 90/100 | [lucide-icons/lucide#5545: @lucide/svelte v1.97.0 type declarations are somehow broken](https://github.com/lucide-icons/lucide/issues/5545) | 🐛 bug | typescript, react, next, bug | 1 | No | Yes |
-| 90/100 | [stablyai/orca#99242: [Bug]: Local desktop OAuth popup (popup-N) is created hidden/behind and orca browser tab switch --page popup-N --focus reports success without showing it](https://github.com/stablyai/orca/issues/99242) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [makecindy/cindy#29413: macOS 更新器（0.1.216 起）在替换前被 loginwindow unloadJobs 终止：jobScript EXIT trap 自杀导致永远停留在旧版本](https://github.com/makecindy/cindy/issues/29413) | bug | bug, ui | 1 | No | Yes |
-| 90/100 | [elie222/rakazo#11578: Windows auto-update silently fails (NSIS exit code 2): DllHost.exe (COM Surrogate) locks files in install dir; silent mode gives no diagnostics](https://github.com/elie222/rakazo/issues/11578) | bug, size:medium | bug, ui | 0 | No | Yes |
+| 90/100 | [storybookjs/storybook#38587: [Bug]: `useState` from `storybook/preview-api` does not re-render the story in Vitest story tests](https://github.com/storybookjs/storybook/issues/38587) | bug, preview-api, sev:S3, portable stories, addon: vitest | react, vitest, bug | 1 | No | Yes |
+| 90/100 | [stablyai/orca#99981: [Bug]: Devin ACP Stop-hook continuation folds the finished pre-hook reply](https://github.com/stablyai/orca/issues/99981) | bug | vitest, bug, ui | 0 | No | Yes |
+| 90/100 | [makecindy/cindy#29487: macOS 更新替换应用包后钥匙串访问失效：保存的登录凭据无法解密，需重启电脑才能恢复登录](https://github.com/makecindy/cindy/issues/29487) | bug | bug, ui | 1 | No | Yes |
 | 90/100 | [nexu-io/opentv#1202: An older web client can clear an upstream change warning while recovering an image or video](https://github.com/nexu-io/opentv/issues/1202) | bug | bug, ui | 3 | No | Yes |
-| 90/100 | [l0ng-ai/openidea#15935: feat(notebook) Copy a cell's output in Jupyter Notebook](https://github.com/l0ng-ai/openidea/issues/15935) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#15935: feat(notebook) Copy a cell's output in Jupyter Notebook](https://github.com/l0ng-ai/openidea/issues/15935) | bug | bug, ui | 1 | No | Yes |
 | 90/100 | [nexu-io/open-design#10343: [Bug]: High CPU usage and system lag during Pi tasks on macOS](https://github.com/nexu-io/open-design/issues/10343) | bug | bug, ui | 1 | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
 | 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | bug, ui | 2 | No | Yes |
 | 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 85/100 | [medusajs/medusa#18259: [Bug]: Skipping a `when` branch reverses the compensation order of two dependent steps](https://github.com/medusajs/medusa/issues/18259) | type: bug, requires-team | bug, ui | 3 | No | Yes |
+| 85/100 | [medusajs/medusa#18258: [Bug]: An interrupted draft conversion can leave a captured payment on a draft with no reservation](https://github.com/medusajs/medusa/issues/18258) | type: bug, requires-team | bug, ui | 1 | No | Yes |
 
 ## Self-Learning & Radar Health
 
-- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 807
+- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 854
 - **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5
