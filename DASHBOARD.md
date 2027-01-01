@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2027-01-01T02:42:24.000Z_
+_Last updated: 2027-01-01T10:14:21.070Z_
 
 ## Repo Mergeability Scores
 
@@ -118,23 +118,20 @@ _Last updated: 2027-01-01T02:42:24.000Z_
 
 | Score | Issue | Labels | Keywords | Comments | Confirmed | Repro |
 | ---: | :--- | :--- | :--- | ---: | :--- | :--- |
-| 100/100 | [thedotmack/claude-mem#6908: Windows: worker stuck on "Service initializing" — setup page can't save, hooks report worker unreachable](https://github.com/thedotmack/claude-mem/issues/6908) | bug, onboarding | bug, ui | 4 | Yes | Yes |
 | 100/100 | [mvschwarz/openrig#5885: Install script fails on linux](https://github.com/mvschwarz/openrig/issues/5885) | bug | bug | 3 | Yes | Yes |
-| 100/100 | [l0ng-ai/openidea#15960: [Bug] WXML 连字符 class 的 ⌘ 悬停导航只高亮子词，无法指定完整源范围](https://github.com/l0ng-ai/openidea/issues/15960) | bug | bug | 2 | Yes | Yes |
+| 100/100 | [l0ng-ai/openidea#15960: [Bug] WXML 连字符 class 的 ⌘ 悬停导航只高亮子词，无法指定完整源范围](https://github.com/l0ng-ai/openidea/issues/15960) | bug, planned | bug | 3 | Yes | Yes |
 | 100/100 | [melgarafael/DeskcommCRM#7512: Inbox: no modo "Os seus e os do seu setor", o Atendente não consegue devolver ao automático a conversa sem responsável da fila do setor](https://github.com/melgarafael/DeskcommCRM/issues/7512) | bug, area/schema | bug, ui | 2 | Yes | Yes |
-| 100/100 | [melgarafael/DeskcommCRM#7489: Assinatura do ChatGPT: chamadas simultâneas durante a renovação saem com o token vencido e recebem 400 (sem nova tentativa)](https://github.com/melgarafael/DeskcommCRM/issues/7489) | bug, area/api | bug, ui | 2 | Yes | Yes |
 | 90/100 | [medusajs/medusa#18707: [Bug]: Two "mark as paid" requests at once capture the payment twice](https://github.com/medusajs/medusa/issues/18707) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, next, bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18700: [Bug]: Order cancel answers 200 when the provider refuses the refund, and the refund can never be repeated afterwards](https://github.com/medusajs/medusa/issues/18700) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18652: [Bug]: Several admin dashboard texts are hardcoded in English and not translated](https://github.com/medusajs/medusa/issues/18652) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18644: [Bug]: Admin order list "Order Total" excludes gift card / store credit, and shows "-" for orders fully covered by credit lines](https://github.com/medusajs/medusa/issues/18644) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
-| 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
+| 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [lucide-icons/lucide#5545: @lucide/svelte v1.97.0 type declarations are somehow broken](https://github.com/lucide-icons/lucide/issues/5545) | 🐛 bug | typescript, react, next, bug | 1 | No | Yes |
 | 90/100 | [storybookjs/storybook#38587: [Bug]: `useState` from `storybook/preview-api` does not re-render the story in Vitest story tests](https://github.com/storybookjs/storybook/issues/38587) | bug, preview-api, sev:S3, portable stories, addon: vitest | react, vitest, bug | 1 | No | Yes |
-| 90/100 | [openclaw/openclaw#238142: [Bug]: Antigravity chats stay broken after agy deletes the conversation (resume fails on every message)](https://github.com/openclaw/openclaw/issues/238142) | clawsweeper:intake:bug | next, bug, ui | 1 | No | Yes |
-| 90/100 | [stablyai/orca#100401: [Bug]: Resumed Codex Bot Home chat stays working without a first reply through repeated WebSocket disconnects and HTTPS fallback](https://github.com/stablyai/orca/issues/100401) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [makecindy/cindy#29569: [Bug][iOS] 伙伴切换主力电脑后，列表无法打开会话，消息仍投递至原电脑并触发 PRECONDITION_FAILED](https://github.com/makecindy/cindy/issues/29569) | bug | next, bug, ui | 1 | No | Yes |
-| 90/100 | [makecindy/cindy#29487: macOS 更新替换应用包后钥匙串访问失效：保存的登录凭据无法解密，需重启电脑才能恢复登录](https://github.com/makecindy/cindy/issues/29487) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [openclaw/openclaw#238371: [Bug]: Matrix OTK upload loops with 400 "One time key ... already exists"](https://github.com/openclaw/openclaw/issues/238371) | bug, bug:behavior, P2, clawsweeper:no-new-fix-pr, clawsweeper:needs-security-review, clawsweeper:needs-info | bug, ui | 1 | No | Yes |
+| 90/100 | [stablyai/orca#101289: [Bug]: Released git-worktree bot worker tabs reappear via apply_layout and cannot be closed via CLI](https://github.com/stablyai/orca/issues/101289) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#16099: Kotlin Generate popup hides some actions even when there is room on Windows](https://github.com/l0ng-ai/openidea/issues/16099) | bug | bug, ui | 0 | No | Yes |
 | 90/100 | [l0ng-ai/openidea#15935: feat(notebook) Copy a cell's output in Jupyter Notebook](https://github.com/l0ng-ai/openidea/issues/15935) | bug | bug, ui | 1 | No | Yes |
 | 90/100 | [nexu-io/open-design#10343: [Bug]: High CPU usage and system lag during Pi tasks on macOS](https://github.com/nexu-io/open-design/issues/10343) | bug | bug, ui | 1 | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
@@ -143,8 +140,11 @@ _Last updated: 2027-01-01T02:42:24.000Z_
 | 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 85/100 | [mui/base-ui#6787: [number field] "12,5" in an English field and "12.5" in a German field is silently read as 125](https://github.com/mui/base-ui/issues/6787) | status: waiting for maintainer, has workaround | bug, ui | 1 | Yes | Yes |
 | 85/100 | [mui/base-ui#6751: [csp] Server-rendered `style` attributes are blocked by `style-src-attr 'none'` (hidden inputs, Collapsible/Accordion panels)](https://github.com/mui/base-ui/issues/6751) | status: waiting for maintainer, has workaround, scope: all components | react, next, ui | 2 | Yes | Yes |
+| 85/100 | [mui/base-ui#6722: [dialog] Dragging non-scrollable content moves the page behind a modal Dialog while the iOS keyboard is open](https://github.com/mui/base-ui/issues/6722) | has workaround | bug, ui | 1 | Yes | Yes |
+| 85/100 | [supabase/supabase#56240: 有錯誤](https://github.com/supabase/supabase/issues/56240) | bug, external-issue, to-triage | bug | 2 | No | Yes |
+| 85/100 | [makecindy/cindy#29642: authManager 锁死导致多模型不可用：ghost-skill-projection-boundary candidate 文件未清理](https://github.com/makecindy/cindy/issues/29642) | bug | bug | 1 | No | Yes |
 
 ## Self-Learning & Radar Health
 
-- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 890
+- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 970
 - **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5

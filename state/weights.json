@@ -21,7 +21,7 @@
     "medusajs/medusa#18699": "CLOSED"
   },
   "health": {
-    "totalAlerted": 890,
+    "totalAlerted": 970,
     "totalMergedPrs": 0,
     "totalClosedPrs": 1,
     "attributedOutcomes": 1,
