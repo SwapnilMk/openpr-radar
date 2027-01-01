@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2027-01-01T10:14:21.070Z_
+_Last updated: 2027-01-01T18:13:10.418Z_
 
 ## Repo Mergeability Scores
 
@@ -118,21 +118,23 @@ _Last updated: 2027-01-01T10:14:21.070Z_
 
 | Score | Issue | Labels | Keywords | Comments | Confirmed | Repro |
 | ---: | :--- | :--- | :--- | ---: | :--- | :--- |
-| 100/100 | [mvschwarz/openrig#5885: Install script fails on linux](https://github.com/mvschwarz/openrig/issues/5885) | bug | bug | 3 | Yes | Yes |
-| 100/100 | [l0ng-ai/openidea#15960: [Bug] WXML 连字符 class 的 ⌘ 悬停导航只高亮子词，无法指定完整源范围](https://github.com/l0ng-ai/openidea/issues/15960) | bug, planned | bug | 3 | Yes | Yes |
-| 100/100 | [melgarafael/DeskcommCRM#7512: Inbox: no modo "Os seus e os do seu setor", o Atendente não consegue devolver ao automático a conversa sem responsável da fila do setor](https://github.com/melgarafael/DeskcommCRM/issues/7512) | bug, area/schema | bug, ui | 2 | Yes | Yes |
-| 90/100 | [medusajs/medusa#18707: [Bug]: Two "mark as paid" requests at once capture the payment twice](https://github.com/medusajs/medusa/issues/18707) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, next, bug, ui | 1 | No | Yes |
+| 100/100 | [openclaw/openclaw#238499: [Bug]: Ollama app and Messages directly to agent by wsl work fine, but when I use openclaw ui, gpu drivers crash and no answer comes back](https://github.com/openclaw/openclaw/issues/238499) | bug, bug:crash, P2, clawsweeper:needs-info, impact:crash-loop, issue-rating: 🦪 silver shellfish | bug, ui | 4 | Yes | Yes |
+| 100/100 | [l0ng-ai/openidea#16155: Database: Compare Structure writes generated and identity columns as plain columns](https://github.com/l0ng-ai/openidea/issues/16155) | bug, planned | bug, ui | 2 | Yes | Yes |
+| 100/100 | [heygen-com/hyperframes#11326: request to compress skill folder](https://github.com/heygen-com/hyperframes/issues/11326) | bug, triage/needs-triage | bug, ui | 2 | Yes | Yes |
+| 90/100 | [medusajs/medusa#18735: [Bug]: Croatian "Cancel" button is confusing in cancellation dialogs](https://github.com/medusajs/medusa/issues/18735) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, tailwind, ui | 5 | No | Yes |
+| 90/100 | [medusajs/medusa#18707: [Bug]: Two "mark as paid" requests at once capture the payment twice](https://github.com/medusajs/medusa/issues/18707) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, next, bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18700: [Bug]: Order cancel answers 200 when the provider refuses the refund, and the refund can never be repeated afterwards](https://github.com/medusajs/medusa/issues/18700) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 1 | No | Yes |
 | 90/100 | [medusajs/medusa#18652: [Bug]: Several admin dashboard texts are hardcoded in English and not translated](https://github.com/medusajs/medusa/issues/18652) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18644: [Bug]: Admin order list "Order Total" excludes gift card / store credit, and shows "-" for orders fully covered by credit lines](https://github.com/medusajs/medusa/issues/18644) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
 | 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [lucide-icons/lucide#5545: @lucide/svelte v1.97.0 type declarations are somehow broken](https://github.com/lucide-icons/lucide/issues/5545) | 🐛 bug | typescript, react, next, bug | 1 | No | Yes |
-| 90/100 | [storybookjs/storybook#38587: [Bug]: `useState` from `storybook/preview-api` does not re-render the story in Vitest story tests](https://github.com/storybookjs/storybook/issues/38587) | bug, preview-api, sev:S3, portable stories, addon: vitest | react, vitest, bug | 1 | No | Yes |
-| 90/100 | [openclaw/openclaw#238371: [Bug]: Matrix OTK upload loops with 400 "One time key ... already exists"](https://github.com/openclaw/openclaw/issues/238371) | bug, bug:behavior, P2, clawsweeper:no-new-fix-pr, clawsweeper:needs-security-review, clawsweeper:needs-info | bug, ui | 1 | No | Yes |
-| 90/100 | [stablyai/orca#101289: [Bug]: Released git-worktree bot worker tabs reappear via apply_layout and cannot be closed via CLI](https://github.com/stablyai/orca/issues/101289) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [l0ng-ai/openidea#16099: Kotlin Generate popup hides some actions even when there is room on Windows](https://github.com/l0ng-ai/openidea/issues/16099) | bug | bug, ui | 0 | No | Yes |
-| 90/100 | [l0ng-ai/openidea#15935: feat(notebook) Copy a cell's output in Jupyter Notebook](https://github.com/l0ng-ai/openidea/issues/15935) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [makecindy/cindy#29782: [Bug] Pi 长会话超限后手动压缩无明确反馈，会话锁两次占用达 300 秒，压缩接口报 SIGTERM](https://github.com/makecindy/cindy/issues/29782) | bug | next, bug, ui | 1 | No | Yes |
+| 90/100 | [morluto/rea#27113: [Bug] analyze_javascript_application reports complete coverage for HTML with unread event handler attributes](https://github.com/morluto/rea/issues/27113) | bug, area: evidence | bug, ui | 0 | No | Yes |
+| 90/100 | [anywhere-labs/Agents-Anywhere#1505: 选择 300MB+ 视频上传云盘后无任何提示](https://github.com/anywhere-labs/Agents-Anywhere/issues/1505) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [langwatch/langwatch#11623: Retention drift check reports raised Growth plans as errors once the rewrite hold is off](https://github.com/langwatch/langwatch/issues/11623) | bug, P3 - low, post-deploy-verifier, F12:infra-clickhouse | bug, ui | 0 | No | Yes |
+| 90/100 | [langwatch/langwatch#11622: A Growth plan that pays after a long failed payment stays on 49 days of storage](https://github.com/langwatch/langwatch/issues/11622) | bug, P3 - low, post-deploy-verifier, F11:billing | bug, ui | 0 | No | Yes |
+| 90/100 | [happier-dev/happier#1354: Keep the Navigate reading position when a new turn arrives in Safari 26](https://github.com/happier-dev/happier/issues/1354) | type: bug, stage:dev | react, bug | 1 | No | Yes |
 | 90/100 | [nexu-io/open-design#10343: [Bug]: High CPU usage and system lag during Pi tasks on macOS](https://github.com/nexu-io/open-design/issues/10343) | bug | bug, ui | 1 | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
 | 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | bug, ui | 2 | No | Yes |
@@ -141,10 +143,8 @@ _Last updated: 2027-01-01T10:14:21.070Z_
 | 85/100 | [mui/base-ui#6787: [number field] "12,5" in an English field and "12.5" in a German field is silently read as 125](https://github.com/mui/base-ui/issues/6787) | status: waiting for maintainer, has workaround | bug, ui | 1 | Yes | Yes |
 | 85/100 | [mui/base-ui#6751: [csp] Server-rendered `style` attributes are blocked by `style-src-attr 'none'` (hidden inputs, Collapsible/Accordion panels)](https://github.com/mui/base-ui/issues/6751) | status: waiting for maintainer, has workaround, scope: all components | react, next, ui | 2 | Yes | Yes |
 | 85/100 | [mui/base-ui#6722: [dialog] Dragging non-scrollable content moves the page behind a modal Dialog while the iOS keyboard is open](https://github.com/mui/base-ui/issues/6722) | has workaround | bug, ui | 1 | Yes | Yes |
-| 85/100 | [supabase/supabase#56240: 有錯誤](https://github.com/supabase/supabase/issues/56240) | bug, external-issue, to-triage | bug | 2 | No | Yes |
-| 85/100 | [makecindy/cindy#29642: authManager 锁死导致多模型不可用：ghost-skill-projection-boundary candidate 文件未清理](https://github.com/makecindy/cindy/issues/29642) | bug | bug | 1 | No | Yes |
 
 ## Self-Learning & Radar Health
 
-- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 970
+- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 1053
 - **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5
