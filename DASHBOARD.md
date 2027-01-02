@@ -1,6 +1,6 @@
 # OpenPR Radar Dashboard
 
-_Last updated: 2027-01-02T03:41:58.121Z_
+_Last updated: 2027-01-02T10:50:31.448Z_
 
 ## Repo Mergeability Scores
 
@@ -119,32 +119,32 @@ _Last updated: 2027-01-02T03:41:58.121Z_
 | Score | Issue | Labels | Keywords | Comments | Confirmed | Repro |
 | ---: | :--- | :--- | :--- | ---: | :--- | :--- |
 | 100/100 | [mvschwarz/openrig#5885: Install script fails on linux](https://github.com/mvschwarz/openrig/issues/5885) | bug | bug | 5 | Yes | Yes |
-| 90/100 | [medusajs/medusa#18735: [Bug]: Croatian "Cancel" button is confusing in cancellation dialogs](https://github.com/medusajs/medusa/issues/18735) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, tailwind, ui | 6 | No | Yes |
+| 100/100 | [l0ng-ai/openidea#16220: flutter项目没有热重载相关按钮](https://github.com/l0ng-ai/openidea/issues/16220) | bug, needs-info | bug, ui | 1 | Yes | Yes |
+| 100/100 | [heygen-com/hyperframes#10458: An MP4 one frame short of the planned count usually passes artifact validation](https://github.com/heygen-com/hyperframes/issues/10458) | bug, difficulty/medium, triage/ready | bug, ui | 2 | Yes | Yes |
+| 90/100 | [medusajs/medusa#18735: [Bug]: Croatian "Cancel" button is confusing in cancellation dialogs](https://github.com/medusajs/medusa/issues/18735) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, tailwind, ui | 9 | No | Yes |
 | 90/100 | [medusajs/medusa#18707: [Bug]: Two "mark as paid" requests at once capture the payment twice](https://github.com/medusajs/medusa/issues/18707) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, next, bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18700: [Bug]: Order cancel answers 200 when the provider refuses the refund, and the refund can never be repeated afterwards](https://github.com/medusajs/medusa/issues/18700) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18652: [Bug]: Several admin dashboard texts are hardcoded in English and not translated](https://github.com/medusajs/medusa/issues/18652) | type: bug, status: needs triaging, version: 2.0, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 90/100 | [medusajs/medusa#18644: [Bug]: Admin order list "Order Total" excludes gift card / store credit, and shows "-" for orders fully covered by credit lines](https://github.com/medusajs/medusa/issues/18644) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 3 | No | Yes |
 | 90/100 | [medusajs/medusa#18629: [Bug]: Product CSV import deletes existing image metadata](https://github.com/medusajs/medusa/issues/18629) | type: bug, status: needs triaging, version: 2.0, requires-team | bug, ui | 4 | No | Yes |
 | 90/100 | [medusajs/medusa#18593: [Bug]: Stripe refundPayment marks a refund succeeded without reading Stripe's refund status](https://github.com/medusajs/medusa/issues/18593) | type: bug, requires-team | bug, ui | 4 | No | Yes |
-| 90/100 | [lucide-icons/lucide#5545: @lucide/svelte v1.97.0 type declarations are somehow broken](https://github.com/lucide-icons/lucide/issues/5545) | 🐛 bug | typescript, react, next, bug | 1 | No | Yes |
+| 90/100 | [makecindy/cindy#29903: bug(mobile): Android 打开高频更新的 Orca 长会话经常停在对话中间，需手动点击「跳到底部」](https://github.com/makecindy/cindy/issues/29903) | bug | bug, ui | 1 | No | Yes |
+| 90/100 | [makecindy/cindy#29884: ACP 插件引擎创建的子代理（Subagent）无法统计和展示模型、耗时、工具次数与 Token 消耗](https://github.com/makecindy/cindy/issues/29884) | bug | bug, ui | 1 | No | Yes |
 | 90/100 | [anywhere-labs/Agents-Anywhere#1505: 选择 300MB+ 视频上传云盘后无任何提示](https://github.com/anywhere-labs/Agents-Anywhere/issues/1505) | bug | bug, ui | 0 | No | Yes |
 | 90/100 | [langwatch/langwatch#11623: Retention drift check reports raised Growth plans as errors once the rewrite hold is off](https://github.com/langwatch/langwatch/issues/11623) | bug, P3 - low, post-deploy-verifier, F12:infra-clickhouse | bug, ui | 0 | No | Yes |
 | 90/100 | [langwatch/langwatch#11622: A Growth plan that pays after a long failed payment stays on 49 days of storage](https://github.com/langwatch/langwatch/issues/11622) | bug, P3 - low, post-deploy-verifier, F11:billing | bug, ui | 0 | No | Yes |
 | 90/100 | [elie222/rakazo#12006: [Bug]: Desktop browser routing fails on docker provider with restricted egress: bot computer cannot reach the relay on the host's own IP](https://github.com/elie222/rakazo/issues/12006) | bug, size:large | bug, ui | 0 | No | Yes |
 | 90/100 | [happier-dev/happier#1386: A sent message with a file attachment gets a far too tall bubble that covers other messages](https://github.com/happier-dev/happier/issues/1386) | type: bug, stage:dev | react, bug | 1 | No | Yes |
 | 90/100 | [happier-dev/happier#1385: Opening the provider usage popover leaves the context usage popover open behind it](https://github.com/happier-dev/happier/issues/1385) | type: bug, stage:dev | next, bug | 1 | No | Yes |
-| 90/100 | [happier-dev/happier#1354: Keep the Navigate reading position when a new turn arrives in Safari 26](https://github.com/happier-dev/happier/issues/1354) | type: bug, stage:dev | react, bug | 1 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#16235: [Bug] Gradle daemons started by OpenIDEA keep running after the IDE exits](https://github.com/l0ng-ai/openidea/issues/16235) | bug | bug, ui | 0 | No | Yes |
+| 90/100 | [l0ng-ai/openidea#16233: [Bug] java-analyzer ignores the project JDK on Gradle reload and starts a second daemon on another JDK](https://github.com/l0ng-ai/openidea/issues/16233) | bug | bug, ui | 0 | No | Yes |
 | 90/100 | [nexu-io/open-design#10343: [Bug]: High CPU usage and system lag during Pi tasks on macOS](https://github.com/nexu-io/open-design/issues/10343) | bug | bug, ui | 1 | No | Yes |
-| 90/100 | [twentyhq/twenty#34870: AI Chat fails with OpenAI-compatible Qwen models due to multiple system messages](https://github.com/twentyhq/twenty/issues/34870) | prio: medium, type: bug | bug, ui | 1 | No | Yes |
 | 85/100 | [medusajs/medusa#18443: [Bug]: New defaultVisible computed columns never appear in an existing system default view (view_configurations)](https://github.com/medusajs/medusa/issues/18443) | type: bug, requires-team | bug, ui | 3 | No | Yes |
 | 85/100 | [medusajs/medusa#18439: [Bug]: Refund recovery can leave missing credit lines and incorrect pending differences after interrupted workflows](https://github.com/medusajs/medusa/issues/18439) | type: bug, requires-team | bug, ui | 2 | No | Yes |
 | 85/100 | [medusajs/medusa#18435: [Bug]: Guest carts: findOrCreateCustomerStep refuses parallel carts with one new email, and its compensation deletes a guest that another cart uses](https://github.com/medusajs/medusa/issues/18435) | type: bug, requires-team | bug, ui | 4 | No | Yes |
-| 85/100 | [medusajs/medusa#18408: [Bug]: Products linked to a global option load every value of the option, so reads and batch updates slow down as the option grows](https://github.com/medusajs/medusa/issues/18408) | type: bug, requires-team | typescript, react, bug, ui | 2 | No | Yes |
 | 85/100 | [mui/base-ui#6787: [number field] "12,5" in an English field and "12.5" in a German field is silently read as 125](https://github.com/mui/base-ui/issues/6787) | status: waiting for maintainer, has workaround | bug, ui | 1 | Yes | Yes |
-| 85/100 | [mui/base-ui#6751: [csp] Server-rendered `style` attributes are blocked by `style-src-attr 'none'` (hidden inputs, Collapsible/Accordion panels)](https://github.com/mui/base-ui/issues/6751) | status: waiting for maintainer, has workaround, scope: all components | react, next, ui | 2 | Yes | Yes |
-| 85/100 | [mui/base-ui#6722: [dialog] Dragging non-scrollable content moves the page behind a modal Dialog while the iOS keyboard is open](https://github.com/mui/base-ui/issues/6722) | has workaround | bug, ui | 1 | Yes | Yes |
 
 ## Self-Learning & Radar Health
 
-- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 1148
+- **Personal PR Merge Rate:** 0/1 (0%) | **Attributed Issues:** 1 | **Total Alerted:** 1212
 - **Active Weights:** base=40, bug=20, goodFirst=15, confirmed=15, repro=15, kw=5, fresh=5
